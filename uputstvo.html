@@ -236,6 +236,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Language and script</h3>
 <ul>
 <li><b>💬 Reply language:</b> language and script of the reply. If the ticket has a customer-language field, it is picked automatically.</li>
+<li><b>🔤 One language (View group):</b> for agents who work in one language. One click hides the language tools (⌨ keyboard, Lat ⇄ Ћир, Translate, Reply in, template names, interface language); <b>Show:</b> next to it brings back any of them (e.g. only the keyboard). Saved per agent. If the admin has locked it (🔒 Total admin control), the button is grey with the note “Set by your Jira administrator”.</li>
 <li><b>⌨ ENG / LAT / ЋИР:</b> in ЋИР mode a Latin keyboard types Cyrillic (nj → њ, dž → џ). The button cycles ENG → LAT → Cyrillic for each keyboard the admin turned on: ЋИР · SR (also Bosnian and Montenegrin), КИР · MK, RU, UK, BE, BG, UZ, KK, AZ, plus ΕΛ · EL (Greek), ქარ · KA (Georgian), ՀԱՅ · HY (Armenian). By default the button shows the keyboards of the languages turned on for templates. Admin: Features &amp; permissions → Keyboards on the ⌨ button.</li>
 <li><b>Lat ⇄ Ћир:</b> converts the selection or the whole text. Links, e-mail addresses, numbers, variables and product names stay as they are.</li>
 <li><b>🌐 Translate:</b> translates the selection or the whole text. A second click restores the original.</li>
@@ -289,6 +290,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Agents:</b> pick, fill, convert, translate and send replies.</li>
 <li><b>Jira administrators:</b> additionally manage templates, lists, settings and translations.</li>
 <li><b>Features &amp; permissions (admin page → 🔐):</b> switch each feature on or off (ticket received, conversation, work log time, reply without a template, Latin ⇄ Cyrillic, translation, Attach, field layout and analysis, right-side panel) and choose Jira groups for: using the app, managing templates and lists in tickets, logging time, field tools. No group selected = default (shown in the field). Jira administrators always have everything. By default everything is on.</li>
+<li><b>🔒 Total admin control (Features &amp; permissions):</b> off by default, so every agent sets up their own tools. When on, the admin creates named agent groups (e.g. “Serbian team”, “EN only”), picks the agents with the Jira user picker and optionally Jira groups, and sets every option (One language, keyboard, Lat ⇄ Ћир, translation, language pickers, every feature and permission) to Always on, Always off or Agent decides. Agents in no group fall under the Default group. An agent in several groups gets the first group’s rules. Jira administrators are never restricted.</li>
 </ul>
 <h2 id="en-5">Languages</h2>
 <ul>
@@ -415,6 +417,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Jezik i pismo</h3>
 <ul>
 <li><b>💬 Jezik odgovora:</b> jezik i pismo odgovora. Ako tiket ima polje sa jezikom klijenta, bira se sam.</li>
+<li><b>🔤 Jedan jezik (grupa Prikaz):</b> za agente koji rade na jednom jeziku. Jedan klik sakriva alate za jezike (⌨ tastatura, Lat ⇄ Ћир, prevod, Odgovor na, nazivi šablona, jezik interfejsa); <b>Prikaži:</b> pored dugmeta vraća bilo koji od njih (npr. samo tastaturu). Čuva se za svakog agenta. Ako ga je admin zaključao (🔒 Potpuna kontrola admina), dugme je sivo uz napomenu „Podesio Jira administrator”.</li>
 <li><b>⌨ ENG / LAT / ЋИР:</b> u ЋИР režimu latinična tastatura kuca ćirilicu (nj → њ, dž → џ). Dugme ide redom ENG → LAT → ćirilica za svaku tastaturu koju je admin uključio: ЋИР · SR (i bosanski i crnogorski), КИР · MK, RU, UK, BE, BG, UZ, KK, AZ, pa ΕΛ · EL (grčki), ქარ · KA (gruzijski), ՀԱՅ · HY (jermenski). Podrazumevano dugme nudi tastature jezika uključenih za šablone. Admin: Funkcije i dozvole → Tastature na dugmetu ⌨.</li>
 <li><b>Lat ⇄ Ћир:</b> preslovljava označeni deo ili ceo tekst. Linkovi, e-mail adrese, brojevi, promenljive i nazivi proizvoda ostaju netaknuti.</li>
 <li><b>🌐 Prevedi:</b> prevodi označeni deo ili ceo tekst. Drugi klik vraća original.</li>
@@ -468,6 +471,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Agenti:</b> biraju, popunjavaju, preslovljavaju, prevode i šalju odgovore.</li>
 <li><b>Jira administratori:</b> dodatno uređuju šablone, liste, podešavanja i prevode.</li>
 <li><b>Funkcije i dozvole (admin stranica → 🔐):</b> svaku funkciju uključite ili isključite (tiket primljen, prepiska, utrošeno vreme, odgovor bez šablona, latinica ⇄ ćirilica, prevod, prilozi, raspored i analiza polja, desni panel) i izaberite Jira grupe za: korišćenje aplikacije, upravljanje šablonima i listama na tiketu, upis vremena, alate za polja. Bez izabrane grupe = podrazumevano (piše u polju). Jira administratori uvek imaju sve. Podrazumevano je sve uključeno.</li>
+<li><b>🔒 Potpuna kontrola admina (Funkcije i dozvole):</b> podrazumevano isključena, pa svaki agent sam podešava svoje alate. Kad je uključena, admin pravi imenovane grupe agenata (npr. „Srpski tim”, „Samo EN”), bira agente iz Jire i po želji Jira grupe, i svaku opciju (Jedan jezik, tastatura, Lat ⇄ Ћир, prevod, izbori jezika, sve funkcije i dozvole) postavlja na Uvek uključeno, Uvek isključeno ili Bira agent. Agenti van grupa spadaju u Podrazumevanu grupu. Agent u više grupa dobija pravila prve grupe. Jira administratori nikad nisu ograničeni.</li>
 </ul>
 <h2 id="sr-Latn-5">Jezici</h2>
 <ul>
@@ -511,7 +515,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>🔤 Два писма, један клик · Ново</h3>
 <p>За српски и друге језике који се пишу и латиницом и ћирилицом.</p>
 <ul>
-<li>Пребаците избор или цео одговор између латинице и ћирилице; линкови, е-маил адресе и бројеви предмета остају нетакнути.</li>
+<li>Пребаците избор или цео одговор између латинице и ћирилице; линкови, e-mail адресе и бројеви предмета остају нетакнути.</li>
 <li>Куцајте ћирилицу, грчки, грузијски или јерменски на обичној латиничној тастатури дугметом ⌨.</li>
 <li>Администратори бирају које тастатуре су на дугмету ⌨.</li>
 <li>Називи шаблона могу бити латиницом, ћирилицом или на другом језику.</li>
@@ -528,7 +532,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <p>Из тикета право на подешавање које вам треба.</p>
 <ul>
 <li>Једним кликом на страницу подешавања апликације.</li>
-<li>Отворите распоред поља (work item layout) да прикажете или сакријете поља.</li>
+<li>Отворите распоред поља (work итем layout) да прикажете или сакријете поља.</li>
 <li>Погледајте која поља се ретко попуњавају у последњих 200 тикета, па их сакријте.</li>
 <li>Пошаљите предлог или пријавите грешку из апликације.</li>
 </ul>
@@ -594,7 +598,8 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Језик и писмо</h3>
 <ul>
 <li><b>💬 Језик одговора:</b> језик и писмо одговора. Ако тикет има поље са језиком клијента, бира се сам.</li>
-<li><b>⌨ ENG / LAT / ЋИР:</b> у ЋИР режиму латинична тастатура куца ћирилицу (nj → њ, dž → џ). Дугме иде редом ENG → LAT → ћирилица за сваку тастатуру коју је админ укључио: ЋИР · СР (и босански и црногорски), КИР · МК, РУ, УК, БЕ, БГ, УЗ, КК, АЗ, па ΕΛ · ЕЛ (грчки), ქარ · КА (грузијски), ՀԱՅ · HY (јерменски). Подразумевано дугме нуди тастатуре језика укључених за шаблоне. Админ: Функције и дозволе → Тастатуре на дугмету ⌨.</li>
+<li><b>🔤 Један језик (група Приказ):</b> за агенте који раде на једном језику. Један клик сакрива алате за језике (⌨ тастатура, Lat ⇄ Ћир, превод, Одговор на, називи шаблона, језик интерфејса); <b>Прикажи:</b> поред дугмета враћа било који од њих (нпр. само тастатуру). Чува се за сваког агента. Ако га је админ закључао (🔒 Потпуна контрола админа), дугме је сиво уз напомену „Подесио Jira администратор”.</li>
+<li><b>⌨ ENG / LAT / ЋИР:</b> у ЋИР режиму латинична тастатура куца ћирилицу (њ → њ, џ → џ). Дугме иде редом ENG → LAT → ћирилица за сваку тастатуру коју је админ укључио: ЋИР · СР (и босански и црногорски), КИР · МК, РУ, УК, БЕ, БГ, УЗ, КК, АЗ, па ΕΛ · ЕЛ (грчки), ქარ · КА (грузијски), ՀԱՅ · HY (јерменски). Подразумевано дугме нуди тастатуре језика укључених за шаблоне. Админ: Функције и дозволе → Тастатуре на дугмету ⌨.</li>
 <li><b>Lat ⇄ Ћир:</b> пресловљава означени део или цео текст. Линкови, e-mail адресе, бројеви, променљиве и називи производа остају нетакнути.</li>
 <li><b>🌐 Преведи:</b> преводи означени део или цео текст. Други клик враћа оригинал.</li>
 <li><b>💾 Запамти исправку:</b> кад ручно исправите превод, апликација га памти и следећи пут користи вашу верзију.</li>
@@ -647,6 +652,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Агенти:</b> бирају, попуњавају, пресловљавају, преводе и шаљу одговоре.</li>
 <li><b>Jira администратори:</b> додатно уређују шаблоне, листе, подешавања и преводе.</li>
 <li><b>Функције и дозволе (админ страница → 🔐):</b> сваку функцију укључите или искључите (тикет примљен, преписка, утрошено време, одговор без шаблона, латиница ⇄ ћирилица, превод, прилози, распоред и анализа поља, десни панел) и изаберите Jira групе за: коришћење апликације, управљање шаблонима и листама на тикету, упис времена, алате за поља. Без изабране групе = подразумевано (пише у пољу). Jira администратори увек имају све. Подразумевано је све укључено.</li>
+<li><b>🔒 Потпуна контрола админа (Функције и дозволе):</b> подразумевано искључена, па сваки агент сам подешава своје алате. Кад је укључена, админ прави именоване групе агената (нпр. „Српски тим”, „Само ЕН”), бира агенте из Јире и по жељи Jira групе, и сваку опцију (Један језик, тастатура, Lat ⇄ Ћир, превод, избори језика, све функције и дозволе) поставља на Увек укључено, Увек искључено или Бира агент. Агенти ван група спадају у Подразумевану групу. Агент у више група добија правила прве групе. Jira администратори никад нису ограничени.</li>
 </ul>
 <h2 id="sr-Cyrl-5">Језици</h2>
 <ul>
@@ -773,6 +779,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Jezik i pismo</h3>
 <ul>
 <li><b>💬 Jezik odgovora:</b> jezik i pismo odgovora. Ako tiket ima polje sa jezikom klijenta, bira se samo.</li>
+<li><b>🔤 Jedan jezik (grupa Prikaz):</b> za agente koji rade na jednom jeziku. Jedan klik sakriva alate za jezike (⌨ tastatura, Lat ⇄ Ћир, prevod, Odgovor na, nazivi šablona, jezik interfejsa); <b>Prikaži:</b> pored dugmeta vraća bilo koji od njih (npr. samo tastaturu). Čuva se za svakog agenta. Ako ga je admin zaključao (🔒 Potpuna kontrola admina), dugme je sivo uz napomenu „Podesio Jira administrator”.</li>
 <li><b>⌨ ENG / LAT / ЋИР:</b> u režimu ЋИР latinična tastatura kuca ćirilicu (nj → њ, dž → џ). Dugme ide redom ENG → LAT → ćirilica za svaku tastaturu koju je admin uključio: ЋИР · BS (isto kao srpska), КИР · MK, RU, UK, BE, BG, UZ, KK, AZ, te ΕΛ · EL (grčki), ქარ · KA (gruzijski), ՀԱՅ · HY (armenski). Podrazumijevano dugme nudi tastature jezika uključenih za šablone. Admin: Funkcije i dozvole → Tastature na dugmetu ⌨.</li>
 <li><b>Lat ⇄ Ћир:</b> preslovljava označeni dio ili cijeli tekst. Linkovi, e-mail adrese, brojevi, varijable i nazivi proizvoda ostaju netaknuti.</li>
 <li><b>🌐 Prevedi:</b> prevodi označeni dio ili cijeli tekst. Drugi klik vraća original.</li>
@@ -826,6 +833,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Agenti:</b> biraju, popunjavaju, preslovljavaju, prevode i šalju odgovore.</li>
 <li><b>Jira administratori:</b> dodatno uređuju šablone, liste, postavke i prijevode.</li>
 <li><b>Funkcije i dozvole (admin stranica → 🔐):</b> svaku funkciju uključite ili isključite (tiket primljen, prepiska, utrošeno vrijeme, odgovor bez šablona, latinica ⇄ ćirilica, prijevod, prilozi, raspored i analiza polja, desni panel) i izaberite Jira grupe za: korištenje aplikacije, upravljanje šablonima i listama na tiketu, upis vremena, alate za polja. Bez izabrane grupe = zadano (piše u polju). Jira administratori uvijek imaju sve. Zadano je sve uključeno.</li>
+<li><b>🔒 Potpuna kontrola admina (Funkcije i dozvole):</b> podrazumijevano isključena, pa svaki agent sam podešava svoje alate. Kad je uključena, admin pravi imenovane grupe agenata (npr. „Srpski tim”, „Samo EN”), bira agente iz Jire i po želji Jira grupe, i svaku opciju (Jedan jezik, tastatura, Lat ⇄ Ћир, prevod, izbori jezika, sve funkcije i dozvole) postavlja na Uvijek uključeno, Uvijek isključeno ili Bira agent. Agenti van grupa spadaju u Podrazumevanu grupu. Agent u više grupa dobija pravila prve grupe. Jira administratori nikad nisu ograničeni.</li>
 </ul>
 <h2 id="bs-Latn-5">Jezici</h2>
 <ul>
@@ -869,7 +877,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>🔤 Два писма, један клик · Ново</h3>
 <p>За српски и друге језике који се пишу и латиницом и ћирилицом.</p>
 <ul>
-<li>Пребаците избор или цијели одговор између латинице и ћирилице; линкови, е-маил адресе и бројеви предмета остају нетакнути.</li>
+<li>Пребаците избор или цијели одговор између латинице и ћирилице; линкови, e-mail адресе и бројеви предмета остају нетакнути.</li>
 <li>Куцајте ћирилицу, грчки, грузијски или јерменски на обичној латиничној тастатури дугметом ⌨.</li>
 <li>Администратори бирају које тастатуре су на дугмету ⌨.</li>
 <li>Називи шаблона могу бити латиницом, ћирилицом или на другом језику.</li>
@@ -886,7 +894,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <p>Из тикета право на подешавање које вам треба.</p>
 <ul>
 <li>Једним кликом на страницу подешавања апликације.</li>
-<li>Отворите распоред поља (work item layout) да прикажете или сакријете поља.</li>
+<li>Отворите распоред поља (work итем layout) да прикажете или сакријете поља.</li>
 <li>Погледајте која поља се ријетко попуњавају у посљедњих 200 тикета, па их сакријте.</li>
 <li>Пошаљите предлог или пријавите грешку из апликације.</li>
 </ul>
@@ -952,7 +960,8 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Језик и писмо</h3>
 <ul>
 <li><b>💬 Језик одговора:</b> језик и писмо одговора. Ако тикет има поље са језиком клијента, бира се само.</li>
-<li><b>⌨ ENG / LAT / ЋИР:</b> у режиму ЋИР латинична тастатура куца ћирилицу (nj → њ, dž → џ). Дугме иде редом ENG → LAT → ћирилица за сваку тастатуру коју је админ укључио: ЋИР · БС (исто као српска), КИР · МК, РУ, УК, БЕ, БГ, УЗ, КК, АЗ, те ΕΛ · ЕЛ (грчки), ქარ · КА (грузијски), ՀԱՅ · HY (арменски). Подразумијевано дугме нуди тастатуре језика укључених за шаблоне. Админ: Функције и дозволе → Тастатуре на дугмету ⌨.</li>
+<li><b>🔤 Један језик (група Приказ):</b> за агенте који раде на једном језику. Један клик сакрива алате за језике (⌨ тастатура, Lat ⇄ Ћир, превод, Одговор на, називи шаблона, језик интерфејса); <b>Прикажи:</b> поред дугмета враћа било који од њих (нпр. само тастатуру). Чува се за сваког агента. Ако га је админ закључао (🔒 Потпуна контрола админа), дугме је сиво уз напомену „Подесио Jira администратор”.</li>
+<li><b>⌨ ENG / LAT / ЋИР:</b> у режиму ЋИР латинична тастатура куца ћирилицу (њ → њ, џ → џ). Дугме иде редом ENG → LAT → ћирилица за сваку тастатуру коју је админ укључио: ЋИР · БС (исто као српска), КИР · МК, РУ, УК, БЕ, БГ, УЗ, КК, АЗ, те ΕΛ · ЕЛ (грчки), ქარ · КА (грузијски), ՀԱՅ · HY (арменски). Подразумијевано дугме нуди тастатуре језика укључених за шаблоне. Админ: Функције и дозволе → Тастатуре на дугмету ⌨.</li>
 <li><b>Lat ⇄ Ћир:</b> пресловљава означени дио или цијели текст. Линкови, e-mail адресе, бројеви, варијабле и називи производа остају нетакнути.</li>
 <li><b>🌐 Преведи:</b> преводи означени дио или цијели текст. Други клик враћа оригинал.</li>
 <li><b>💾 Запамти исправку:</b> кад ручно исправите пријевод, апликација га памти и сљедећи пут користи вашу верзију.</li>
@@ -1005,6 +1014,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Агенти:</b> бирају, попуњавају, пресловљавају, преводе и шаљу одговоре.</li>
 <li><b>Jira администратори:</b> додатно уређују шаблоне, листе, поставке и пријеводе.</li>
 <li><b>Функције и дозволе (админ страница → 🔐):</b> сваку функцију укључите или искључите (тикет примљен, преписка, утрошено вријеме, одговор без шаблона, латиница ⇄ ћирилица, пријевод, прилози, распоред и анализа поља, десни панел) и изаберите Jira групе за: кориштење апликације, управљање шаблонима и листама на тикету, упис времена, алате за поља. Без изабране групе = задано (пише у пољу). Jira администратори увијек имају све. Задано је све укључено.</li>
+<li><b>🔒 Потпуна контрола админа (Функције и дозволе):</b> подразумијевано искључена, па сваки агент сам подешава своје алате. Кад је укључена, админ прави именоване групе агената (нпр. „Српски тим”, „Само ЕН”), бира агенте из Јире и по жељи Jira групе, и сваку опцију (Један језик, тастатура, Lat ⇄ Ћир, превод, избори језика, све функције и дозволе) поставља на Увијек укључено, Увијек искључено или Бира агент. Агенти ван група спадају у Подразумевану групу. Агент у више група добија правила прве групе. Jira администратори никад нису ограничени.</li>
 </ul>
 <h2 id="bs-Cyrl-5">Језици</h2>
 <ul>
@@ -1131,6 +1141,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Jezik i pismo</h3>
 <ul>
 <li><b>💬 Jezik odgovora:</b> jezik i pismo odgovora. Ako tiket ima polje sa jezikom klijenta, bira se samo.</li>
+<li><b>🔤 Jedan jezik (grupa Prikaz):</b> za agente koji rade na jednom jeziku. Jedan klik sakriva alate za jezike (⌨ tastatura, Lat ⇄ Ћир, prevod, Odgovor na, nazivi šablona, jezik interfejsa); <b>Prikaži:</b> pored dugmeta vraća bilo koji od njih (npr. samo tastaturu). Čuva se za svakog agenta. Ako ga je admin zaključao (🔒 Potpuna kontrola admina), dugme je sivo uz napomenu „Podesio Jira administrator”.</li>
 <li><b>⌨ ENG / LAT / ЋИР:</b> u režimu ЋИР latinična tastatura kuca ćirilicu (nj → њ, dž → џ). Dugme ide redom ENG → LAT → ćirilica za svaku tastaturu koju je admin uključio: ЋИР · CNR (isto kao srpska), КИР · MK, RU, UK, BE, BG, UZ, KK, AZ, te ΕΛ · EL (grčki), ქარ · KA (gruzijski), ՀԱՅ · HY (armenski). Podrazumijevano dugme nudi tastature jezika uključenih za šablone. Admin: Funkcije i dozvole → Tastature na dugmetu ⌨.</li>
 <li><b>Lat ⇄ Ћир:</b> preslovljava označeni dio ili cijeli tekst. Linkovi, e-mail adrese, brojevi, varijable i nazivi proizvoda ostaju netaknuti.</li>
 <li><b>🌐 Prevedi:</b> prevodi označeni dio ili cijeli tekst. Drugi klik vraća original.</li>
@@ -1184,6 +1195,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Agenti:</b> biraju, popunjavaju, preslovljavaju, prevode i šalju odgovore.</li>
 <li><b>Jira administratori:</b> dodatno uređuju šablone, liste, postavke i prijevode.</li>
 <li><b>Funkcije i dozvole (admin stranica → 🔐):</b> svaku funkciju uključite ili isključite (tiket primljen, prepiska, utrošeno vrijeme, odgovor bez šablona, latinica ⇄ ćirilica, prevod, prilozi, raspored i analiza polja, desni panel) i izaberite Jira grupe za: korišćenje aplikacije, upravljanje šablonima i listama na tiketu, upis vremena, alate za polja. Bez izabrane grupe = podrazumijevano (piše u polju). Jira administratori uvijek imaju sve. Podrazumijevano je sve uključeno.</li>
+<li><b>🔒 Potpuna kontrola admina (Funkcije i dozvole):</b> podrazumijevano isključena, pa svaki agent sam podešava svoje alate. Kad je uključena, admin pravi imenovane grupe agenata (npr. „Srpski tim”, „Samo EN”), bira agente iz Jire i po želji Jira grupe, i svaku opciju (Jedan jezik, tastatura, Lat ⇄ Ћир, prevod, izbori jezika, sve funkcije i dozvole) postavlja na Uvijek uključeno, Uvijek isključeno ili Bira agent. Agenti van grupa spadaju u Podrazumevanu grupu. Agent u više grupa dobija pravila prve grupe. Jira administratori nikad nisu ograničeni.</li>
 </ul>
 <h2 id="cnr-Latn-5">Jezici</h2>
 <ul>
@@ -1227,7 +1239,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>🔤 Два писма, један клик · Ново</h3>
 <p>За српски и друге језике који се пишу и латиницом и ћирилицом.</p>
 <ul>
-<li>Пребаците избор или цијели одговор између латинице и ћирилице; линкови, е-маил адресе и бројеви предмета остају нетакнути.</li>
+<li>Пребаците избор или цијели одговор између латинице и ћирилице; линкови, e-mail адресе и бројеви предмета остају нетакнути.</li>
 <li>Куцајте ћирилицу, грчки, грузијски или јерменски на обичној латиничној тастатури дугметом ⌨.</li>
 <li>Администратори бирају које тастатуре су на дугмету ⌨.</li>
 <li>Називи шаблона могу бити латиницом, ћирилицом или на другом језику.</li>
@@ -1244,7 +1256,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <p>Из тикета право на подешавање које вам треба.</p>
 <ul>
 <li>Једним кликом на страницу подешавања апликације.</li>
-<li>Отворите распоред поља (work item layout) да прикажете или сакријете поља.</li>
+<li>Отворите распоред поља (work итем layout) да прикажете или сакријете поља.</li>
 <li>Погледајте која поља се ријетко попуњавају у посљедњих 200 тикета, па их сакријте.</li>
 <li>Пошаљите предлог или пријавите грешку из апликације.</li>
 </ul>
@@ -1310,7 +1322,8 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Језик и писмо</h3>
 <ul>
 <li><b>💬 Језик одговора:</b> језик и писмо одговора. Ако тикет има поље са језиком клијента, бира се само.</li>
-<li><b>⌨ ENG / LAT / ЋИР:</b> у режиму ЋИР латинична тастатура куца ћирилицу (nj → њ, dž → џ). Дугме иде редом ENG → LAT → ћирилица за сваку тастатуру коју је админ укључио: ЋИР · ЦНР (исто као српска), КИР · МК, РУ, УК, БЕ, БГ, УЗ, КК, АЗ, те ΕΛ · ЕЛ (грчки), ქარ · КА (грузијски), ՀԱՅ · HY (арменски). Подразумијевано дугме нуди тастатуре језика укључених за шаблоне. Админ: Функције и дозволе → Тастатуре на дугмету ⌨.</li>
+<li><b>🔤 Један језик (група Приказ):</b> за агенте који раде на једном језику. Један клик сакрива алате за језике (⌨ тастатура, Lat ⇄ Ћир, превод, Одговор на, називи шаблона, језик интерфејса); <b>Прикажи:</b> поред дугмета враћа било који од њих (нпр. само тастатуру). Чува се за сваког агента. Ако га је админ закључао (🔒 Потпуна контрола админа), дугме је сиво уз напомену „Подесио Jira администратор”.</li>
+<li><b>⌨ ENG / LAT / ЋИР:</b> у режиму ЋИР латинична тастатура куца ћирилицу (њ → њ, џ → џ). Дугме иде редом ENG → LAT → ћирилица за сваку тастатуру коју је админ укључио: ЋИР · ЦНР (исто као српска), КИР · МК, РУ, УК, БЕ, БГ, УЗ, КК, АЗ, те ΕΛ · ЕЛ (грчки), ქარ · КА (грузијски), ՀԱՅ · HY (арменски). Подразумијевано дугме нуди тастатуре језика укључених за шаблоне. Админ: Функције и дозволе → Тастатуре на дугмету ⌨.</li>
 <li><b>Lat ⇄ Ћир:</b> пресловљава означени дио или цијели текст. Линкови, e-mail адресе, бројеви, варијабле и називи производа остају нетакнути.</li>
 <li><b>🌐 Преведи:</b> преводи означени дио или цијели текст. Други клик враћа оригинал.</li>
 <li><b>💾 Запамти исправку:</b> кад ручно исправите пријевод, апликација га памти и сљедећи пут користи вашу верзију.</li>
@@ -1363,6 +1376,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Агенти:</b> бирају, попуњавају, пресловљавају, преводе и шаљу одговоре.</li>
 <li><b>Jira администратори:</b> додатно уређују шаблоне, листе, поставке и пријеводе.</li>
 <li><b>Функције и дозволе (админ страница → 🔐):</b> сваку функцију укључите или искључите (тикет примљен, преписка, утрошено вријеме, одговор без шаблона, латиница ⇄ ћирилица, превод, прилози, распоред и анализа поља, десни панел) и изаберите Jira групе за: коришћење апликације, управљање шаблонима и листама на тикету, упис времена, алате за поља. Без изабране групе = подразумијевано (пише у пољу). Jira администратори увијек имају све. Подразумијевано је све укључено.</li>
+<li><b>🔒 Потпуна контрола админа (Функције и дозволе):</b> подразумијевано искључена, па сваки агент сам подешава своје алате. Кад је укључена, админ прави именоване групе агената (нпр. „Српски тим”, „Само ЕН”), бира агенте из Јире и по жељи Jira групе, и сваку опцију (Један језик, тастатура, Lat ⇄ Ћир, превод, избори језика, све функције и дозволе) поставља на Увијек укључено, Увијек искључено или Бира агент. Агенти ван група спадају у Подразумевану групу. Агент у више група добија правила прве групе. Jira администратори никад нису ограничени.</li>
 </ul>
 <h2 id="cnr-Cyrl-5">Језици</h2>
 <ul>
@@ -1489,6 +1503,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Jezik i pismo</h3>
 <ul>
 <li><b>💬 Jezik odgovora:</b> jezik i pismo odgovora. Ako tiket ima polje s jezikom klijenta, odabire se samo.</li>
+<li><b>🔤 Jedan jezik (grupa Prikaz):</b> za agente koji rade na jednom jeziku. Jedan klik skriva alate za jezike (⌨ tipkovnica, Lat ⇄ Ћир, prijevod, Odgovor na, nazivi predložaka, jezik sučelja); <b>Prikaži:</b> pokraj gumba vraća bilo koji od njih (npr. samo tipkovnicu). Sprema se za svakog agenta. Ako ga je administrator zaključao (🔒 Potpuna kontrola administratora), gumb je siv uz napomenu „Postavio Jira administrator”.</li>
 <li><b>⌨ ENG / LAT / ЋИР:</b> u načinu ЋИР latinična tipkovnica piše ćirilicu (nj → њ, dž → џ). Gumb ide redom ENG → LAT → ćirilica za svaku tipkovnicu koju je admin uključio: ЋИР · SR, КИР · MK, RU, UK, BE, BG, UZ, KK, AZ, te ΕΛ · EL (grčki), ქარ · KA (gruzijski), ՀԱՅ · HY (armenski). Zadano gumb nudi tipkovnice jezika uključenih za predloške. Admin: Funkcije i dozvole → Tastature na dugmetu ⌨.</li>
 <li><b>Lat ⇄ Ћир:</b> preslovljava označeni dio ili cijeli tekst. Poveznice, e-mail adrese, brojevi, varijable i nazivi proizvoda ostaju netaknuti.</li>
 <li><b>🌐 Prevedi:</b> prevodi označeni dio ili cijeli tekst. Drugi klik vraća original.</li>
@@ -1542,6 +1557,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Agenti:</b> odabiru, popunjavaju, preslovljavaju, prevode i šalju odgovore.</li>
 <li><b>Jira administratori:</b> dodatno uređuju predloške, popise, postavke i prijevode.</li>
 <li><b>Funkcije i dozvole (admin stranica → 🔐):</b> svaku funkciju uključite ili isključite (tiket primljen, prepiska, utrošeno vrijeme, odgovor bez predloška, latinica ⇄ ćirilica, prijevod, privitci, raspored i analiza polja, desni panel) i odaberite Jira grupe za: korištenje aplikacije, upravljanje predlošcima i popisima na tiketu, upis vremena, alate za polja. Bez odabrane grupe = zadano (piše u polju). Jira administratori uvijek imaju sve. Zadano je sve uključeno.</li>
+<li><b>🔒 Potpuna kontrola administratora (Funkcije i dozvole):</b> zadano isključena, pa svaki agent sam postavlja svoje alate. Kad je uključena, administrator stvara imenovane grupe agenata, bira agente iz Jire i po želji Jira grupe, te svaku opciju (Jedan jezik, tipkovnica, Lat ⇄ Ћир, prijevod, odabir jezika, sve funkcije i dozvole) postavlja na Uvijek uključeno, Uvijek isključeno ili Bira agent. Agenti izvan grupa pripadaju Zadanoj grupi. Agent u više grupa dobiva pravila prve grupe. Jira administratori nikad nisu ograničeni.</li>
 </ul>
 <h2 id="hr-5">Jezici</h2>
 <ul>
@@ -1668,6 +1684,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Јазик и писмо</h3>
 <ul>
 <li><b>💬 Јазик на одговорот:</b> јазик и писмо на одговорот. Ако тикетот има поле со јазикот на клиентот, се избира само.</li>
+<li><b>🔤 Еден јазик (група Приказ):</b> за агенти што работат на еден јазик. Еден клик ги крие алатките за јазици (⌨ тастатура, Lat ⇄ Ћир, превод, Одговор на, имиња на шаблони, јазик на интерфејсот); <b>Прикажи:</b> до копчето враќа која било од нив (на пр. само тастатурата). Се памти за секој агент. Ако админот го заклучил (🔒 Целосна контрола на админот), копчето е сиво со белешка „Поставено од Jira администраторот“.</li>
 <li><b>⌨ ENG / LAT / КИР:</b> во режимот КИР латиничната тастатура пишува кирилица (nj → њ, dž → џ). Копчето оди по ред ENG → LAT → кирилица за секоја тастатура што ја вклучил админот: ЋИР · SR, КИР · MK, RU, UK, BE, BG, UZ, KK, AZ, и ΕΛ · EL (грчки), ქარ · KA (грузиски), ՀԱՅ · HY (ерменски). Стандардно копчето нуди тастатури на јазиците вклучени за шаблони. Админ: Функции и дозволи → Тастатури на копчето ⌨.</li>
 <li><b>Lat ⇄ Кир:</b> го пресловува означениот дел или целиот текст. Врските, е-пошта, броевите, променливите и имињата на производите остануваат исти.</li>
 <li><b>🌐 Преведи:</b> го преведува означениот дел или целиот текст. Втор клик го враќа оригиналот.</li>
@@ -1721,6 +1738,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Агенти:</b> избираат, пополнуваат, пресловуваат, преведуваат и испраќаат одговори.</li>
 <li><b>Jira администратори:</b> дополнително уредуваат шаблони, листи, поставки и преводи.</li>
 <li><b>Функции и дозволи (админ страница → 🔐):</b> секоја функција вклучете ја или исклучете ја (тикетот примен, преписка, потрошено време, одговор без шаблон, латиница ⇄ кирилица, превод, прилози, распоред и анализа на полиња, десен панел) и изберете Jira групи за: користење на апликацијата, управување со шаблони и листи на тикетот, внес на време, алатки за полиња. Без избрана група = стандардно (пишува во полето). Jira администраторите секогаш имаат сè. Стандардно сè е вклучено.</li>
+<li><b>🔒 Целосна контрола на админот (Функции и дозволи):</b> стандардно исклучена, па секој агент сам ги поставува своите алатки. Кога е вклучена, админот прави именувани групи агенти, ги избира агентите од Jira и по желба Jira групи, и секоја опција (Еден јазик, тастатура, Lat ⇄ Ћир, превод, избор на јазик, сите функции и дозволи) ја поставува на Секогаш вклучено, Секогаш исклучено или Избира агентот. Агентите надвор од групите се во Стандардната група. Агент во повеќе групи ги добива правилата на првата група. Jira администраторите никогаш не се ограничени.</li>
 </ul>
 <h2 id="mk-5">Јазици</h2>
 <ul>
@@ -1847,6 +1865,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Jezik in pisava</h3>
 <ul>
 <li><b>💬 Jezik odgovora:</b> jezik in pisava odgovora. Če ima zahtevek polje z jezikom stranke, se izbere samodejno.</li>
+<li><b>🔤 En jezik (skupina Prikaz):</b> za agente, ki delajo v enem jeziku. En klik skrije orodja za jezike (⌨ tipkovnica, Lat ⇄ Ћир, prevod, Odgovor v, imena predlog, jezik vmesnika); <b>Prikaži:</b> ob gumbu vrne katero koli od njih. Shrani se za vsakega agenta. Če ga je skrbnik zaklenil (🔒 Popoln nadzor skrbnika), je gumb siv z opombo »Nastavil skrbnik Jira«.</li>
 <li><b>⌨ ENG / LAT / ЋИР:</b> v načinu ЋИР latinična tipkovnica piše cirilico. Gumb gre po vrsti ENG → LAT → cirilica za vsako tipkovnico, ki jo je vklopil skrbnik: ЋИР · SR, КИР · MK, RU, UK, BE, BG, UZ, KK, AZ ter ΕΛ · EL, ქარ · KA, ՀԱՅ · HY.</li>
 <li><b>Lat ⇄ Ћир:</b> prečrka označeni del ali celotno besedilo. Povezave, e-poštni naslovi, številke, spremenljivke in imena izdelkov ostanejo nespremenjeni.</li>
 <li><b>🌐 Prevedi:</b> prevede označeni del ali celotno besedilo. Drugi klik vrne izvirnik.</li>
@@ -1900,6 +1919,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Agenti:</b> izbirajo, izpolnjujejo, prečrkujejo, prevajajo in pošiljajo odgovore.</li>
 <li><b>Skrbniki Jire:</b> dodatno urejajo predloge, sezname, nastavitve in prevode.</li>
 <li><b>Features &amp; permissions (skrbniška stran → 🔐):</b> vsako funkcijo vklopite ali izklopite in izberite Jira skupine za: uporabo aplikacije, upravljanje predlog in seznamov v zahtevku, beleženje časa, orodja za polja. Brez skupine = privzeto. Jira skrbniki imajo vedno vse. Privzeto je vse vklopljeno.</li>
+<li><b>🔒 Popoln nadzor skrbnika (Funkcije in dovoljenja):</b> privzeto izklopljen, zato vsak agent sam nastavi svoja orodja. Ko je vklopljen, skrbnik ustvari poimenovane skupine agentov, izbere agente iz Jire in po želji skupine Jira ter vsako možnost (En jezik, tipkovnica, Lat ⇄ Ћир, prevod, izbira jezika, vse funkcije in dovoljenja) nastavi na Vedno vklopljeno, Vedno izklopljeno ali Izbere agent. Agenti zunaj skupin spadajo v Privzeto skupino. Skrbniki Jira niso nikoli omejeni.</li>
 </ul>
 <h2 id="sl-5">Jeziki</h2>
 <ul>
@@ -2026,6 +2046,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Език и писменост</h3>
 <ul>
 <li><b>💬 Език на отговора:</b> език и писменост на отговора. Ако тикетът има поле с езика на клиента, той се избира автоматично.</li>
+<li><b>🔤 Един език (група Изглед):</b> за агенти, които работят на един език. Едно щракване скрива инструментите за езици (⌨ клавиатура, Lat ⇄ Ћир, превод, Отговор на, имена на шаблони, език на интерфейса); <b>Покажи:</b> до бутона връща всеки от тях. Запазва се за всеки агент. Ако администраторът го е заключил (🔒 Пълен контрол на администратора), бутонът е сив с бележка „Зададено от администратора на Jira“.</li>
 <li><b>⌨ ENG / LAT / КИР:</b> в режим КИР латинската клавиатура пише на кирилица. Бутонът минава последователно ENG → LAT → кирилица за всяка клавиатура, включена от администратора: ЋИР · SR, КИР · MK, RU, UK, BE, BG, UZ, KK, AZ, както и ΕΛ · EL, ქარ · KA, ՀԱՅ · HY.</li>
 <li><b>Lat ⇄ Кир:</b> транслитерира маркираната част или целия текст. Връзки, имейл адреси, числа, променливи и имена на продукти остават непроменени.</li>
 <li><b>🌐 Преведи:</b> превежда маркираната част или целия текст. Второ щракване връща оригинала.</li>
@@ -2079,6 +2100,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Агенти:</b> избират, попълват, транслитерират, превеждат и изпращат отговори.</li>
 <li><b>Администратори на Jira:</b> допълнително управляват шаблони, списъци, настройки и преводи.</li>
 <li><b>Features &amp; permissions (админ страница → 🔐):</b> включвайте и изключвайте всяка функция и изберете Jira групи за: използване на приложението, управление на шаблони и списъци в тикета, отчитане на време, инструменти за полета. Без група = по подразбиране. Jira администраторите винаги имат всичко. По подразбиране всичко е включено.</li>
+<li><b>🔒 Пълен контрол на администратора (Функции и разрешения):</b> по подразбиране изключен, така че всеки агент сам настройва инструментите си. Когато е включен, администраторът създава именувани групи агенти, избира агентите от Jira и по желание групи в Jira и задава всяка опция (Един език, клавиатура, Lat ⇄ Ћир, превод, избор на език, всички функции и разрешения) на Винаги включено, Винаги изключено или Избира агентът. Агентите извън групи попадат в Групата по подразбиране. Администраторите на Jira никога не са ограничени.</li>
 </ul>
 <h2 id="bg-5">Езици</h2>
 <ul>
@@ -2205,6 +2227,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Gjuha dhe alfabeti</h3>
 <ul>
 <li><b>💬 Gjuha e përgjigjes:</b> gjuha dhe alfabeti i përgjigjes. Nëse bileta ka fushë me gjuhën e klientit, zgjidhet automatikisht.</li>
+<li><b>🔤 Një gjuhë (grupi Pamja):</b> për agjentët që punojnë në një gjuhë. Një klikim fsheh mjetet e gjuhës (⌨ tastiera, Lat ⇄ Ћир, përkthimi, Përgjigju në, emrat e shablloneve, gjuha e ndërfaqes); <b>Shfaq:</b> pranë butonit kthen cilindo prej tyre. Ruhet për çdo agjent. Nëse administratori e ka kyçur (🔒 Kontrolli i plotë i administratorit), butoni është gri me shënimin „Caktuar nga administratori i Jira”.</li>
 <li><b>⌨ ENG / LAT / ЋИР:</b> në modalitetin ЋИР tastiera latine shkruan cirilikisht. Butoni kalon me radhë ENG → LAT → cirilikë për çdo tastierë që ka aktivizuar administratori: ЋИР · SR, КИР · MK, RU, UK, BE, BG, UZ, KK, AZ, si dhe ΕΛ · EL, ქარ · KA, ՀԱՅ · HY.</li>
 <li><b>Lat ⇄ Ћир:</b> shndërron pjesën e shënuar ose gjithë tekstin. Lidhjet, adresat e postës elektronike, numrat, ndryshoret dhe emrat e produkteve mbeten të paprekura.</li>
 <li><b>🌐 Përkthe:</b> përkthen pjesën e shënuar ose gjithë tekstin. Klikimi i dytë rikthen origjinalin.</li>
@@ -2258,6 +2281,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Agjentët:</b> zgjedhin, plotësojnë, shndërrojnë, përkthejnë dhe dërgojnë përgjigje.</li>
 <li><b>Administratorët e Jira:</b> gjithashtu menaxhojnë shabllonet, listat, cilësimet dhe përkthimet.</li>
 <li><b>Features &amp; permissions (faqja e administrimit → 🔐):</b> ndizni ose fikni çdo funksion dhe zgjidhni grupe Jira për: përdorimin e aplikacionit, menaxhimin e shablloneve dhe listave në tiket, regjistrimin e kohës, mjetet e fushave. Pa grup = parazgjedhja. Administratorët e Jira kanë gjithmonë gjithçka. Si parazgjedhje gjithçka është e ndezur.</li>
+<li><b>🔒 Kontrolli i plotë i administratorit (Funksionet dhe lejet):</b> i fikur si parazgjedhje, kështu që çdo agjent i rregullon vetë mjetet. Kur ndizet, administratori krijon grupe agjentësh me emër, zgjedh agjentët nga Jira dhe sipas dëshirës grupe Jira, dhe çdo opsion (Një gjuhë, tastiera, Lat ⇄ Ћир, përkthimi, zgjedhja e gjuhës, të gjitha funksionet dhe lejet) e vendos Gjithmonë ndezur, Gjithmonë fikur ose Vendos agjenti. Agjentët jashtë grupeve bien në Grupin e parazgjedhur. Administratorët e Jira nuk kufizohen kurrë.</li>
 </ul>
 <h2 id="sq-5">Gjuhët</h2>
 <ul>
@@ -2384,6 +2408,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Til va yozuv</h3>
 <ul>
 <li><b>💬 Javob tili:</b> javobning tili va yozuvi. Tiketda mijoz tili maydoni boʻlsa, avtomatik tanlanadi.</li>
+<li><b>🔤 Bitta til (Koʻrinish guruhi):</b> bitta tilda ishlaydigan agentlar uchun. Bir bosish til vositalarini yashiradi (⌨ klaviatura, Lat ⇄ Ћир, tarjima, Javob tili, shablon nomlari, interfeys tili); tugma yonidagi <b>Koʻrsatish:</b> istalganini qaytaradi. Har bir agent uchun saqlanadi. Admin qulflagan boʻlsa (🔒 Admin toʻliq nazorati), tugma kulrang va „Jira administratori tomonidan oʻrnatilgan” yozuvi bilan.</li>
 <li><b>⌨ ENG / LAT / КИР:</b> КИР rejimida lotin klaviaturasi kirill harflarini yozadi. Tugma ENG → LAT → admin yoqqan har bir klaviatura uchun kirill tartibida almashadi: ЋИР · SR, КИР · MK, RU, UK, BE, BG, UZ, KK, AZ, shuningdek ΕΛ · EL, ქარ · KA, ՀԱՅ · HY.</li>
 <li><b>Lat ⇄ Кир:</b> belgilangan qismni yoki butun matnni boshqa yozuvga oʻgiradi. Havolalar, e-pochta manzillari, raqamlar, oʻzgaruvchilar va mahsulot nomlari oʻzgarmaydi. Oʻzbek tilida gʻ, oʻ, sh, ch toʻgʻri oʻgiriladi.</li>
 <li><b>🌐 Tarjima:</b> belgilangan qismni yoki butun matnni tarjima qiladi. Ikkinchi bosish asl matnni qaytaradi.</li>
@@ -2437,6 +2462,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Agentlar:</b> javoblarni tanlaydi, toʻldiradi, yozuvini oʻgiradi, tarjima qiladi va yuboradi.</li>
 <li><b>Jira administratorlari:</b> qoʻshimcha ravishda shablonlar, roʻyxatlar, sozlamalar va tarjimalarni boshqaradi.</li>
 <li><b>Features &amp; permissions (admin sahifasi → 🔐):</b> har bir funksiyani yoqing yoki o‘chiring va Jira guruhlarini tanlang: ilovadan foydalanish, chiptada shablon va ro‘yxatlarni boshqarish, vaqt yozish, maydon vositalari. Guruh tanlanmasa = standart. Jira administratorlari doim hamma narsaga ega. Standart holatda hammasi yoqilgan.</li>
+<li><b>🔒 Admin toʻliq nazorati (Funksiyalar va ruxsatlar):</b> standart holatda oʻchirilgan. Yoqilganda admin nomlangan agent guruhlarini yaratadi, agentlarni Jira’dan va xohlasa Jira guruhlarini tanlaydi, har bir variantni Doim yoqilgan, Doim oʻchirilgan yoki Agent tanlaydi qilib belgilaydi. Guruhsiz agentlar Standart guruhga tushadi. Jira administratorlari hech qachon cheklanmaydi.</li>
 </ul>
 <h2 id="uz-Latn-5">Tillar</h2>
 <ul>
@@ -2466,7 +2492,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <ul>
 <li>Доимий майдонлар: <code>{polje:Ish raqami}</code> тикетдан автоматик тўлдирилади.</li>
 <li>Ўзгарувчан майдонлар: <code>{izbor:Ish holatlari}</code> қўйишда рўйхат таклиф қилади, масалан Қабул қилинди, Ишланмоқда, Ҳал қилинди.</li>
-<li>Майдон йўқ бўлса, барча тикет майдонларидан қидиринг ва тўғрисини барча шаблонлар учун еслаб қолинг.</li>
+<li>Майдон ёʻқ бўлса, барча тикет майдонларидан қидиринг ва тўғрисини барча шаблонлар учун еслаб қолинг.</li>
 <li>Категориялар бўйича шаблонлар, бир босиш, енг кўп ишлатиладиганлари биринчи.</li>
 </ul>
 <h3>🌐 Мижоз тилида жавоб беринг · Янги</h3>
@@ -2480,7 +2506,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>🔤 Икки ёзув, бир босиш · Янги</h3>
 <p>Ўзбек, серб ва лотин ҳамда кириллда ёзиладиган бошқа тиллар учун.</p>
 <ul>
-<li>Танланган матн ёки бутун жавобни лотин ва кирилл орасида алмаштиринг; ҳаволалар, е-маил ва рақамлар ўзгармайди.</li>
+<li>Танланган матн ёки бутун жавобни лотин ва кирилл орасида алмаштиринг; ҳаволалар, e-mail ва рақамлар ўзгармайди.</li>
 <li>⌨ тугмаси билан оддий лотин клавиатурасида кирилл, юнон, грузин ёки арман ҳарфларида ёзинг.</li>
 <li>Администраторлар ⌨ тугмасидаги клавиатураларни танлайди.</li>
 <li>Шаблон номлари лотин, кирилл ёки бошқа тилда бўлиши мумкин.</li>
@@ -2497,7 +2523,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <p>Тикетдан тўғридан-тўғри керакли созламага.</p>
 <ul>
 <li>Бир босишда илова созламалари саҳифасини очинг.</li>
-<li>Майдонларни кўрсатиш ёки яшириш учун майдонлар тартибини (work item layout) очинг.</li>
+<li>Майдонларни кўрсатиш ёки яшириш учун майдонлар тартибини (wорк итем лаёут) очинг.</li>
 <li>Охирги 200 тикетда қайси майдонлар кам тўлдирилишини кўринг ва уларни яширинг.</li>
 <li>Иловадан таклиф юборинг ёки хато ҳақида хабар беринг.</li>
 </ul>
@@ -2563,6 +2589,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Тил ва ёзув</h3>
 <ul>
 <li><b>💬 Жавоб тили:</b> жавобнинг тили ва ёзуви. Тикетда мижоз тили майдони бўлса, автоматик танланади.</li>
+<li><b>🔤 Битта тил (Кўриниш гуруҳи):</b> битта тилда ишлайдиган агентлар учун. Бир босиш тил воситаларини яширади (⌨ клавиатура, Lat ⇄ Ћир, таржима, Жавоб тили, шаблон номлари, интерфейс тили); тугма ёнидаги <b>Кўрсатиш:</b> исталганини қайтаради. Ҳар бир агент учун сақланади. Админ қулфлаган бўлса (🔒 Админ тўлиқ назорати), тугма кулранг ва „Jira администратори томонидан ўрнатилган” ёзуви билан.</li>
 <li><b>⌨ ENG / LAT / КИР:</b> КИР режимида лотин клавиатураси кирилл ҳарфларини ёзади. Тугма ENG → LAT → админ ёққан ҳар бир клавиатура учун кирилл тартибида алмашади: ЋИР · СР, КИР · МК, РУ, УК, БЕ, БГ, УЗ, КК, АЗ, шунингдек ΕΛ · ЕЛ, ქარ · КА, ՀԱՅ · ҲЙ.</li>
 <li><b>Lat ⇄ Кир:</b> белгиланган қисмни ёки бутун матнни бошқа ёзувга ўгиради. Ҳаволалар, е-почта манзиллари, рақамлар, ўзгарувчилар ва маҳсулот номлари ўзгармайди. Ўзбек тилида ғ, ў, ш, ч тўғри ўгирилади.</li>
 <li><b>🌐 Таржима:</b> белгиланган қисмни ёки бутун матнни таржима қилади. Иккинчи босиш асл матнни қайтаради.</li>
@@ -2616,6 +2643,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Агентлар:</b> жавобларни танлайди, тўлдиради, ёзувини ўгиради, таржима қилади ва юборади.</li>
 <li><b>Jira администраторлари:</b> қўшимча равишда шаблонлар, рўйхатлар, созламалар ва таржималарни бошқаради.</li>
 <li><b>Features &amp; permissions (админ саҳифаси → 🔐):</b> ҳар бир функсияни ёқинг ёки о‘чиринг ва Jira гуруҳларини танланг: иловадан фойдаланиш, чиптада шаблон ва ро‘йхатларни бошқариш, вақт ёзиш, майдон воситалари. Гуруҳ танланмаса = стандарт. Jira администраторлари доим ҳамма нарсага ега. Стандарт ҳолатда ҳаммаси ёқилган.</li>
+<li><b>🔒 Админ тўлиқ назорати (Функсиялар ва рухсатлар):</b> стандарт ҳолатда ўчирилган. Ёқилганда админ номланган агент гуруҳларини яратади, агентларни Jira’дан ва хоҳласа Jira гуруҳларини танлайди, ҳар бир вариантни Доим ёқилган, Доим ўчирилган ёки Агент танлайди қилиб белгилайди. Гуруҳсиз агентлар Стандарт гуруҳга тушади. Jira администраторлари ҳеч қачон чекланмайди.</li>
 </ul>
 <h2 id="uz-Cyrl-5">Тиллар</h2>
 <ul>
@@ -2742,6 +2770,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Тіл мен жазу</h3>
 <ul>
 <li><b>💬 Жауап тілі:</b> жауаптың тілі мен жазуы. Тикетте клиент тілі өрісі болса, автоматты таңдалады.</li>
+<li><b>🔤 Бір тіл (Көрініс тобы):</b> бір тілде жұмыс істейтін агенттерге. Бір басу тіл құралдарын жасырады (⌨ пернетақта, Lat ⇄ Ћир, аударма, Жауап тілі, үлгі атаулары, интерфейс тілі); түйме жанындағы <b>Көрсету:</b> кез келгенін қайтарады. Әр агент үшін сақталады. Әкімші құлыптаса (🔒 Админнің толық бақылауы), түйме сұр және «Jira әкімшісі орнатқан» деген белгімен.</li>
 <li><b>⌨ ENG / LAT / КИР:</b> КИР режимінде латын пернетақтасы кириллицамен жазады. Түйме ENG → LAT → әкімші қосқан әр пернетақта үшін кирилл ретімен ауысады: ЋИР · SR, КИР · MK, RU, UK, BE, BG, UZ, KK, AZ, сондай-ақ ΕΛ · EL, ქარ · KA, ՀԱՅ · HY.</li>
 <li><b>Lat ⇄ Кир:</b> белгіленген бөлікті немесе бүкіл мәтінді басқа жазуға аударады. Сілтемелер, электрондық пошта мекенжайлары, сандар, айнымалылар мен өнім атаулары өзгермейді. Қазақ латын жазуы 2021 жылғы әліпби бойынша.</li>
 <li><b>🌐 Аудару:</b> белгіленген бөлікті немесе бүкіл мәтінді аударады. Екінші басу түпнұсқаны қайтарады.</li>
@@ -2795,6 +2824,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Агенттер:</b> жауаптарды таңдайды, толтырады, жазуын ауыстырады, аударады және жібереді.</li>
 <li><b>Jira әкімшілері:</b> қосымша үлгілерді, тізімдерді, баптауларды және аудармаларды басқарады.</li>
 <li><b>Features &amp; permissions (әкімші беті → 🔐):</b> әр функцияны қосыңыз немесе өшіріңіз және Jira топтарын таңдаңыз: қолданбаны пайдалану, билетте үлгілер мен тізімдерді басқару, уақыт жазу, өріс құралдары. Топ таңдалмаса = әдепкі. Jira әкімшілерінде әрқашан бәрі бар. Әдепкі бойынша бәрі қосулы.</li>
+<li><b>🔒 Админнің толық бақылауы (Функциялар мен рұқсаттар):</b> әдепкі бойынша өшірулі. Қосылғанда әкімші аталған агент топтарын жасайды, агенттерді Jira-дан және қаласа Jira топтарын таңдайды, әр опцияны Әрқашан қосулы, Әрқашан өшірулі немесе Агент таңдайды деп белгілейді. Топсыз агенттер Әдепкі топқа түседі. Jira әкімшілері ешқашан шектелмейді.</li>
 </ul>
 <h2 id="kk-Cyrl-5">Тілдер</h2>
 <ul>
@@ -2921,6 +2951,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Tıl men jazu</h3>
 <ul>
 <li><b>💬 Jauap tılı:</b> jauaptyñ tılı men jazuy. Tikette klient tılı örısı bolsa, avtomatty tañdalady.</li>
+<li><b>🔤 Bır tıl (Körınıs toby):</b> bır tılde jūmys ısteitın agentterge. Bır basu tıl qūraldaryn jasyrady (⌨ pernetaqta, Lat ⇄ Ћir, audarma, Jauap tılı, ülgı ataulary, interfeis tılı); tüime janyndağy <b>Körsetu:</b> kez kelgenın qaitarady. Är agent üşın saqtalady. Äkımşı qūlyptasa (🔒 Adminnıñ tolyq baqylauy), tüime sūr jäne «Jira äkımşısı ornatqan» degen belgımen.</li>
 <li><b>⌨ ENG / LAT / KİR:</b> KİR rejimınde latyn pernetaqtasy kirillitsamen jazady. Tüime ENG → LAT → äkımşı qosqan är pernetaqta üşın kirill retımen auysady: ЋİR · SR, KİR · MK, RU, UK, BE, BG, UZ, KK, AZ, sondai-aq ΕΛ · EL, ქარ · KA, ՀԱՅ · HY.</li>
 <li><b>Lat ⇄ Kir:</b> belgılengen bölıktı nemese bükıl mätındı basqa jazuğa audarady. Sıltemeler, elektrondyq poşta mekenjailary, sandar, ainymalylar men önım ataulary özgermeidı. Qazaq latyn jazuy 2021 jylğy älıpbi boiynşa.</li>
 <li><b>🌐 Audaru:</b> belgılengen bölıktı nemese bükıl mätındı audarady. Ekınşı basu tüpnūsqany qaitarady.</li>
@@ -2974,6 +3005,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Agentter:</b> jauaptardy tañdaidy, toltyrady, jazuyn auystyrady, audarady jäne jıberedı.</li>
 <li><b>Jira äkımşılerı:</b> qosymşa ülgılerdı, tızımderdı, baptaulardy jäne audarmalardy basqarady.</li>
 <li><b>Features &amp; permissions (äkımşı betı → 🔐):</b> är funktsiiany qosyñyz nemese öşırıñız jäne Jira toptaryn tañdañyz: qoldanbany paidalanu, bilette ülgıler men tızımderdı basqaru, uaqyt jazu, örıs qūraldary. Top tañdalmasa = ädepkı. Jira äkımşılerınde ärqaşan bärı bar. Ädepkı boiynşa bärı qosuly.</li>
+<li><b>🔒 Adminnıñ tolyq baqylauy (Funktsiialar men rūqsattar):</b> ädepkı boiynşa öşırulı. Qosylğanda äkımşı atalğan agent toptaryn jasaidy, agentterdı Jira-dan jäne qalasa Jira toptaryn tañdaidy, är optsiiany Ärqaşan qosuly, Ärqaşan öşırulı nemese Agent tañdaidy dep belgıleidı. Topsyz agentter Ädepkı topqa tüsedı. Jira äkımşılerı eşqaşan şektelmeidı.</li>
 </ul>
 <h2 id="kk-Latn-5">Tılder</h2>
 <ul>
@@ -3100,6 +3132,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Dil və əlifba</h3>
 <ul>
 <li><b>💬 Cavab dili:</b> cavabın dili və əlifbası. Tiketdə müştəri dili sahəsi varsa, avtomatik seçilir.</li>
+<li><b>🔤 Bir dil (Görünüş qrupu):</b> bir dildə işləyən agentlər üçün. Bir klik dil alətlərini gizlədir (⌨ klaviatura, Lat ⇄ Ћир, tərcümə, Cavab dili, şablon adları, interfeys dili); düymənin yanındakı <b>Göstər:</b> istənilənini qaytarır. Hər agent üçün saxlanılır. Admin kilidləyibsə (🔒 Adminin tam nəzarəti), düymə boz və „Jira administratoru təyin edib” qeydi ilədir.</li>
 <li><b>⌨ ENG / LAT / КИР:</b> КИР rejimində latın klaviaturası kiril hərfləri ilə yazır. Düymə ENG → LAT → admin yandırdığı hər klaviatura üçün kiril ardıcıllığı ilə dəyişir: ЋИР · SR, КИР · MK, RU, UK, BE, BG, UZ, KK, AZ, həmçinin ΕΛ · EL, ქარ · KA, ՀԱՅ · HY.</li>
 <li><b>Lat ⇄ Кир:</b> seçilmiş hissəni və ya bütün mətni digər əlifbaya çevirir. Keçidlər, e-poçt ünvanları, rəqəmlər, dəyişənlər və məhsul adları dəyişmir.</li>
 <li><b>🌐 Tərcümə et:</b> seçilmiş hissəni və ya bütün mətni tərcümə edir. İkinci klik orijinalı qaytarır.</li>
@@ -3153,6 +3186,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Agentlər:</b> cavabları seçir, doldurur, əlifbasını dəyişir, tərcümə edir və göndərir.</li>
 <li><b>Jira administratorları:</b> əlavə olaraq şablonları, siyahıları, parametrləri və tərcümələri idarə edir.</li>
 <li><b>Features &amp; permissions (admin səhifəsi → 🔐):</b> hər funksiyanı açın və ya söndürün və Jira qruplarını seçin: tətbiqdən istifadə, biletdə şablon və siyahıların idarəsi, vaxt yazmaq, sahə alətləri. Qrup seçilməsə = standart. Jira administratorlarının həmişə hər şeyi var. Standart olaraq hər şey açıqdır.</li>
+<li><b>🔒 Adminin tam nəzarəti (Funksiyalar və icazələr):</b> standart olaraq bağlıdır. Açıldıqda admin adlı agent qrupları yaradır, agentləri Jira-dan və istəsə Jira qruplarını seçir, hər seçimi Həmişə açıq, Həmişə bağlı və ya Agent seçir kimi təyin edir. Qrupsuz agentlər Standart qrupa düşür. Jira administratorları heç vaxt məhdudlaşdırılmır.</li>
 </ul>
 <h2 id="az-Latn-5">Dillər</h2>
 <ul>
@@ -3196,7 +3230,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>🔤 Ики әлифба, бир клик · Јени</h3>
 <p>Азәрбајҹан, серб вә латын вә кириллә јазылан диҝәр дилләр үчүн.</p>
 <ul>
-<li>Сечилмиш мәтни вә ја бүтүн ҹавабы латын вә кирил арасында дәјишин; кечидләр, е-маил вә нөмрәләр тохунулмаз галыр.</li>
+<li>Сечилмиш мәтни вә ја бүтүн ҹавабы латын вә кирил арасында дәјишин; кечидләр, e-mail вә нөмрәләр тохунулмаз галыр.</li>
 <li>⌨ дүјмәси илә ади латын клавиатурасында кирил, јунан, ҝүрҹү вә ја ермәни һәрфләри илә јазын.</li>
 <li>Администраторлар ⌨ дүјмәсиндәки клавиатуралары сечир.</li>
 <li>Шаблон адлары латын, кирил вә ја башга дилдә ола биләр.</li>
@@ -3213,7 +3247,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <p>Тикетдән бирбаша лазым олан ајара.</p>
 <ul>
 <li>Тәтбигин ајарлар сәһифәсини бир кликлә ачын.</li>
-<li>Саһәләри ҝөстәрмәк вә ја ҝизләтмәк үчүн саһәләрин дүзүлүшүнү (work item layout) ачын.</li>
+<li>Саһәләри ҝөстәрмәк вә ја ҝизләтмәк үчүн саһәләрин дүзүлүшүнү (wорк итем лајоут) ачын.</li>
 <li>Сон 200 тикетдә һансы саһәләрин надир долдурулдуғуна бахын вә онлары ҝизләдин.</li>
 <li>Тәтбигдән тәклиф ҝөндәрин вә ја хәта билдирин.</li>
 </ul>
@@ -3279,6 +3313,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <h3>Дил вә әлифба</h3>
 <ul>
 <li><b>💬 Ҹаваб дили:</b> ҹавабын дили вә әлифбасы. Тикетдә мүштәри дили саһәси варса, автоматик сечилир.</li>
+<li><b>🔤 Бир дил (Ҝөрүнүш групу):</b> бир дилдә ишләјән аҝентләр үчүн. Бир клик дил аләтләрини ҝизләдир (⌨ клавиатура, Lat ⇄ Ћир, тәрҹүмә, Ҹаваб дили, шаблон адлары, интерфејс дили); дүјмәнин јанындакы <b>Ҝөстәр:</b> истәниләнини гајтарыр. Һәр аҝент үчүн сахланылыр. Админ килидләјибсә (🔒 Админин там нәзарәти), дүјмә боз вә „Jira администратору тәјин едиб” гејди иләдир.</li>
 <li><b>⌨ ENG / LAT / КИР:</b> КИР режиминдә латын клавиатурасы кирил һәрфләри илә јазыр. Дүјмә ENG → LAT → админ јандырдығы һәр клавиатура үчүн кирил ардыҹыллығы илә дәјишир: ЋИР · СР, КИР · МК, РУ, УК, БЕ, БҜ, УЗ, КК, АЗ, һәмчинин ΕΛ · ЕЛ, ქარ · КА, ՀԱՅ · ҺЈ.</li>
 <li><b>Lat ⇄ Кир:</b> сечилмиш һиссәни вә ја бүтүн мәтни диҝәр әлифбаја чевирир. Кечидләр, е-почт үнванлары, рәгәмләр, дәјишәнләр вә мәһсул адлары дәјишмир.</li>
 <li><b>🌐 Тәрҹүмә ет:</b> сечилмиш һиссәни вә ја бүтүн мәтни тәрҹүмә едир. Икинҹи клик орижиналы гајтарыр.</li>
@@ -3332,6 +3367,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Аҝентләр:</b> ҹаваблары сечир, долдурур, әлифбасыны дәјишир, тәрҹүмә едир вә ҝөндәрир.</li>
 <li><b>Jira администраторлары:</b> әлавә олараг шаблонлары, сијаһылары, параметрләри вә тәрҹүмәләри идарә едир.</li>
 <li><b>Features &amp; permissions (админ сәһифәси → 🔐):</b> һәр функсијаны ачын вә ја сөндүрүн вә Jira групларыны сечин: тәтбигдән истифадә, билетдә шаблон вә сијаһыларын идарәси, вахт јазмаг, саһә аләтләри. Груп сечилмәсә = стандарт. Jira администраторларынын һәмишә һәр шеји вар. Стандарт олараг һәр шеј ачыгдыр.</li>
+<li><b>🔒 Админин там нәзарәти (Функсијалар вә иҹазәләр):</b> стандарт олараг бағлыдыр. Ачылдыгда админ адлы аҝент груплары јарадыр, аҝентләри Jira-дан вә истәсә Jira групларыны сечир, һәр сечими Һәмишә ачыг, Һәмишә бағлы вә ја Аҝент сечир кими тәјин едир. Групсуз аҝентләр Стандарт група дүшүр. Jira администраторлары һеч вахт мәһдудлашдырылмыр.</li>
 </ul>
 <h2 id="az-Cyrl-5">Дилләр</h2>
 <ul>
