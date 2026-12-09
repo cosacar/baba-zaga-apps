@@ -130,9 +130,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#en-1">Quick start</a><a href="#en-2">For agents</a><a href="#en-3">For administrators</a><a href="#en-4">Languages</a><a href="#en-5">Privacy and security</a><a href="#en-legend">Legend</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · A new progressive approach to canned responses</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#en-1">Features</a><a href="#en-2">Quick start</a><a href="#en-3">For agents</a><a href="#en-4">For administrators</a><a href="#en-5">Languages</a><a href="#en-6">Privacy and security</a><a href="#en-legend">Legend</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · A new progressive approach to canned responses</h3>
 <p>Multilingual canned responses for Jira Service Management. Insert a ready reply in one click, switch it between Latin and Cyrillic or translate it, and send it to the customer. <b>Everything can be switched on or off</b>, so each team can fit the app to its own needs.</p>
-<h2 id="en-1">Quick start</h2>
+<h2 id="en-1">Features</h2>
+<p>Everything the app does, grouped by the job it helps you get done.</p>
+<h3>✨ Templates that fill themselves · Improved</h3>
+<p>Write a reply once and let the ticket fill in the details, so nobody copies case numbers or statuses by hand.</p>
+<ul>
+<li>Fixed fields: <code>{polje:Case number}</code> is filled in from the ticket automatically.</li>
+<li>Changeable fields: <code>{izbor:Case statuses}</code> lets the agent pick a value from a list on insert, such as Received, In progress or Resolved.</li>
+<li>If a field is missing, search all ticket fields and remember the right one for every template.</li>
+<li>Templates by category, one click each, with the most used ones first.</li>
+</ul>
+<h3>🌐 Answer in the customer’s language · New</h3>
+<p>Reply in any language without leaving the ticket, even one you don’t speak.</p>
+<ul>
+<li>Keep a version of each template per language; the right one is picked from the customer’s language field.</li>
+<li>Translate any reply with Atlassian Forge AI, which stays inside Atlassian.</li>
+<li>Fixes made by agents are remembered, and admins keep a glossary of terms.</li>
+<li>Use any combination of languages, or switch to single-language mode if you only need one.</li>
+</ul>
+<h3>🔤 Two scripts, one click · New</h3>
+<p>Made for Serbian and other languages written in both Latin and Cyrillic.</p>
+<ul>
+<li>Switch a selection or the whole reply between Latin and Cyrillic; links, e-mails and case numbers stay untouched.</li>
+<li>Type Cyrillic, Greek, Georgian or Armenian on a normal Latin keyboard with the ⌨ button.</li>
+<li>Admins choose which keyboards appear on the ⌨ button.</li>
+<li>Template names can be shown in Latin, Cyrillic or another language.</li>
+</ul>
+<h3>🖥️ Your workspace, your way · New</h3>
+<p>Everything for one ticket on one screen, arranged the way you like.</p>
+<ul>
+<li>Large window with conversation, templates and ticket fields side by side.</li>
+<li>Make columns wider or narrower, and use one scrollbar or one per column.</li>
+<li>View and edit ticket fields, show filled or empty ones, and pin your own fields to the top.</li>
+<li>Read the conversation oldest or newest first, or only the last message.</li>
+</ul>
+<h3>⚡ Fewer clicks for admins · New</h3>
+<p>Jump to the settings you need straight from the ticket.</p>
+<ul>
+<li>Open the app settings page with one click.</li>
+<li>Open the work item layout to show or hide fields.</li>
+<li>See which fields are rarely filled in the last 200 tickets, then hide them.</li>
+<li>Send a suggestion or report a bug from the app.</li>
+</ul>
+<h3>🛡️ Admin control · Improved</h3>
+<p>Fit the app to your team, not the other way round.</p>
+<ul>
+<li>Switch any feature on or off for everyone.</li>
+<li>Decide by Jira group who can use the app, manage templates, log time and use field tools.</li>
+<li>Make templates, lists and field settings apply to all projects or only some.</li>
+<li>Import from Canned Responses Pro, JSON or CSV, and export everything back.</li>
+</ul>
+<h2 id="en-2">Quick start</h2>
 <ol>
 <li>A Jira administrator opens <b>Apps → Progressive Canned Responses</b> and adds templates (or imports them from Canned Responses Pro, JSON or CSV). First, at the top of the admin page, pick the mode: <b>🔤 Single-language mode</b> (a clean app in one language: English, German, Japanese or any other; no language pickers, scripts or translation) or <b>🌐 Multi-language mode</b> (everything). You can switch any time.</li>
 <li>An agent opens a ticket and picks the <b>📋 Canned Responses</b> tab in the <b>Activity</b> section.</li>
@@ -140,7 +190,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>If needed: pick a value from a list, switch the script or translate the text.</li>
 <li><b>Reply to customer</b> or <b>Add internal note</b>.</li>
 </ol>
-<h2 id="en-2">For agents</h2>
+<h2 id="en-3">For agents</h2>
 <h3>Picking a template</h3>
 <ul>
 <li><b>Top row, in groups (always visible):</b> *Templates* (＋ Add new template, search, ▴ Hide template list, ⊘ Switched-off templates, 🗑 Delete templates) · *Template order* (↕ Sort: most used first / alphabetical / my order, ✥ Move templates manually) · *View* (Aa Formatting (icons), 🏷 Template names, Interface language) · *Reply language* (Translate to, Reply in) · *Help* (💡 Give feedback, ⇅ Work item layout, ⚙ App settings). Click a group title (▾/▸) to collapse or expand it; closing *Templates* also hides *Template order* and the template list. Each agent's choice is remembered. The tab is called <b>📋 Šabloni odgovora</b> (next to Comments); on the right side of the ticket, below the fields, the <b>📋 Open canned responses</b> button opens the whole panel in a large window over the ticket. Jira always puts app panels at the bottom of the right column and does not let apps or admins move them. To bring it higher, collapse <b>Details</b> and <b>More fields</b> (Jira remembers this per user). To see which fields are rarely used, open <b>⇅ Work item layout</b> → <b>📊 Which fields are rarely used?</b>: the app checks the last 200 tickets and recommends fields for "Hide when empty"; <b>🙈 Open layout and hide</b> opens the layout page. For several spaces use the admin page, tab <b>📊 Fields</b>: pick a space and work type, then <b>Analyse fields</b>. In the large window the conversation (description and all messages) is on the left and templates with the reply on the right. <b>⤢ Large window</b> (blue box) opens the panel over the ticket; <b>🗂 Ticket fields</b> shows the fields from the right side of the ticket with search and editing (text, number, date, lists, Labels, Components, estimate). In the large window: conversation left, templates middle, fields right; each column can be switched on and off. Fields are grouped like in Jira (Your pinned fields, Details, More fields); 📍 pins a field for you.</li>
@@ -209,7 +259,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Attach file</span><span class="btn pri">Reply to customer</span><span class="btn">Add internal note</span></div>
 <div class="box info"><b>Files on this ticket</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Resolved</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Attach files that are already on the ticket; they go out as links.</figcaption></figure>
-<h2 id="en-3">For administrators</h2>
+<h2 id="en-4">For administrators</h2>
 <h3>Templates</h3>
 <ul>
 <li><b>＋ Add new template</b> and <b>✎ Edit</b> work both in the ticket and on the admin page: name, category, language, text, with formatting and Lat ⇄ Ћир.</li>
@@ -240,12 +290,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira administrators:</b> additionally manage templates, lists, settings and translations.</li>
 <li><b>Features &amp; permissions (admin page → 🔐):</b> switch each feature on or off (ticket received, conversation, work log time, reply without a template, Latin ⇄ Cyrillic, translation, Attach, field layout and analysis, right-side panel) and choose Jira groups for: using the app, managing templates and lists in tickets, logging time, field tools. No group selected = default (shown in the field). Jira administrators always have everything. By default everything is on.</li>
 </ul>
-<h2 id="en-4">Languages</h2>
+<h2 id="en-5">Languages</h2>
 <ul>
 <li><b>Interface:</b> Serbian, Bosnian, Montenegrin, Uzbek, Kazakh and Azerbaijani (each in Latin and Cyrillic), Macedonian, English.</li>
 <li><b>Templates and translation:</b> Serbian, Bosnian, Montenegrin, Uzbek, Kazakh and Azerbaijani in both Latin and Cyrillic, plus 20 more (Macedonian, Croatian, Slovenian, English, German, French, Italian, Spanish, Hungarian, Albanian, Romanian, Bulgarian, Russian, Ukrainian, Polish, Czech, Slovak, Turkish, Greek).</li>
 </ul>
-<h2 id="en-5">Privacy and security</h2>
+<h2 id="en-6">Privacy and security</h2>
 <ul>
 <li>The app runs entirely on the Atlassian platform (Runs on Atlassian). Data is kept in your site's Forge storage.</li>
 <li>Translation uses Atlassian Forge AI. Text never leaves Atlassian.</li>
@@ -259,9 +309,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#sr-Latn-1">Brzi početak</a><a href="#sr-Latn-2">Za agente</a><a href="#sr-Latn-3">Za administratore</a><a href="#sr-Latn-4">Jezici</a><a href="#sr-Latn-5">Privatnost i bezbednost</a><a href="#sr-Latn-legend">Legenda</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Novi, progresivni pristup šablonima odgovora</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#sr-Latn-1">Funkcije</a><a href="#sr-Latn-2">Brzi početak</a><a href="#sr-Latn-3">Za agente</a><a href="#sr-Latn-4">Za administratore</a><a href="#sr-Latn-5">Jezici</a><a href="#sr-Latn-6">Privatnost i bezbednost</a><a href="#sr-Latn-legend">Legenda</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Novi, progresivni pristup šablonima odgovora</h3>
 <p>Šabloni odgovora za Jira Service Management na više jezika i pisama. Jednim klikom ubacite gotov odgovor, preslovite ga latinica ⇄ ćirilica ili ga prevedite, i pošaljite klijentu. <b>Sve može da se uključi ili isključi</b>, pa svaki tim prilagodi aplikaciju svojim potrebama.</p>
-<h2 id="sr-Latn-1">Brzi početak</h2>
+<h2 id="sr-Latn-1">Funkcije</h2>
+<p>Sve što aplikacija radi, grupisano po poslu u kom vam pomaže.</p>
+<h3>✨ Šabloni koji se sami popunjavaju · Poboljšano</h3>
+<p>Odgovor napišete jednom, a tiket popuni detalje, pa niko ne prepisuje brojeve predmeta i statuse ručno.</p>
+<ul>
+<li>Fiksna polja: <code>{polje:Broj predmeta}</code> se automatski popuni iz tiketa.</li>
+<li>Promenljiva polja: <code>{izbor:Statusi predmeta}</code> pri ubacivanju nudi listu, npr. Primljeno, U radu, Rešeno.</li>
+<li>Ako polje nedostaje, pretražite sva polja tiketa i zapamtite pravo za sve šablone.</li>
+<li>Šabloni po kategorijama, jedan klik, najkorišćeniji prvi.</li>
+</ul>
+<h3>🌐 Odgovor na jeziku kupca · Novo</h3>
+<p>Odgovorite na bilo kom jeziku bez napuštanja tiketa, čak i na onom koji ne znate.</p>
+<ul>
+<li>Verzija svakog šablona za svaki jezik; prava se bira prema polju jezika kupca.</li>
+<li>Prevedite bilo koji odgovor pomoću Atlassian Forge AI, koji ostaje unutar Atlassiana.</li>
+<li>Ispravke agenata se pamte, a administratori vode rečnik pojmova.</li>
+<li>Koristite bilo koju kombinaciju jezika ili jednojezični režim ako vam treba samo jedan.</li>
+</ul>
+<h3>🔤 Dva pisma, jedan klik · Novo</h3>
+<p>Za srpski i druge jezike koji se pišu i latinicom i ćirilicom.</p>
+<ul>
+<li>Prebacite izbor ili ceo odgovor između latinice i ćirilice; linkovi, e-mail adrese i brojevi predmeta ostaju netaknuti.</li>
+<li>Kucajte ćirilicu, grčki, gruzijski ili jermenski na običnoj latiničnoj tastaturi dugmetom ⌨.</li>
+<li>Administratori biraju koje tastature su na dugmetu ⌨.</li>
+<li>Nazivi šablona mogu biti latinicom, ćirilicom ili na drugom jeziku.</li>
+</ul>
+<h3>🖥️ Radni prostor po vašoj meri · Novo</h3>
+<p>Sve za jedan tiket na jednom ekranu, raspoređeno kako vama odgovara.</p>
+<ul>
+<li>Veliki prozor sa razgovorom, šablonima i poljima tiketa jedno pored drugog.</li>
+<li>Šire ili uže kolone, i jedan klizač ili klizač po koloni.</li>
+<li>Pregled i izmena polja tiketa, popunjena ili prazna, i vaša polja zakačena na vrh.</li>
+<li>Razgovor od najstarijeg ili najnovijeg, ili samo poslednja poruka.</li>
+</ul>
+<h3>⚡ Manje klikova za administratore · Novo</h3>
+<p>Iz tiketa pravo na podešavanje koje vam treba.</p>
+<ul>
+<li>Jednim klikom na stranicu podešavanja aplikacije.</li>
+<li>Otvorite raspored polja (work item layout) da prikažete ili sakrijete polja.</li>
+<li>Pogledajte koja polja se retko popunjavaju u poslednjih 200 tiketa, pa ih sakrijte.</li>
+<li>Pošaljite predlog ili prijavite grešku iz aplikacije.</li>
+</ul>
+<h3>🛡️ Kontrola za administratore · Poboljšano</h3>
+<p>Aplikacija se prilagođava timu, a ne obrnuto.</p>
+<ul>
+<li>Uključite ili isključite bilo koju funkciju za sve.</li>
+<li>Po Jira grupama odredite ko koristi aplikaciju, upravlja šablonima, upisuje vreme i koristi alate za polja.</li>
+<li>Šabloni, liste i podešavanja polja važe za sve projekte ili samo za neke.</li>
+<li>Uvoz iz Canned Responses Pro, JSON ili CSV, i izvoz svega nazad.</li>
+</ul>
+<h2 id="sr-Latn-2">Brzi početak</h2>
 <ol>
 <li>Jira administrator otvara <b>Apps → Progressive Canned Responses</b> i dodaje šablone (ili ih uvozi iz Canned Responses Pro, JSON ili CSV). Prvo, na vrhu admin stranice, izabere režim: <b>🔤 Jedan jezik</b> (čista aplikacija na jednom jeziku: engleski, nemački, japanski ili bilo koji drugi; bez izbora jezika, pisma i prevoda) ili <b>🌐 Više jezika</b> (sve opcije). Može se promeniti bilo kada.</li>
 <li>Agent otvara tiket, u delu <b>Activity</b> bira karticu <b>📋 Canned Responses</b>.</li>
@@ -269,7 +369,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>Po potrebi: izaberite vrednost iz liste, preslovite ili prevedite tekst.</li>
 <li><b>Odgovori klijentu</b> ili <b>Dodaj internu napomenu</b>.</li>
 </ol>
-<h2 id="sr-Latn-2">Za agente</h2>
+<h2 id="sr-Latn-3">Za agente</h2>
 <h3>Biranje šablona</h3>
 <ul>
 <li><b>Gornji red, po grupama (sve je uvek vidljivo):</b> *Šabloni* (＋ Dodaj novi šablon, pretraga, ▴ Sakrij listu šablona, ⊘ Ugašeni šabloni, 🗑 Obriši šablone) · *Raspored šablona* (↕ Poređaj: najčešći prvo / po azbuci / moj redosled, ✥ Ručno pomeri šablone) · *Prikaz* (Aa Formatiranje (ikonice), 🏷 Nazivi šablona, Jezik interfejsa) · *Jezik odgovora* (Prevod na, Odgovor na) · *Pomoć* (💡 Pošalji predlog, ⇅ Raspored polja na tiketu, ⚙ Admin aplikacije). Klik na naslov grupe (▾/▸) skuplja ili otvara grupu; zatvaranje grupe *Šabloni* sakriva i *Raspored šablona* i listu šablona. Izbor svakog agenta se pamti. Kartica se zove <b>📋 Šabloni odgovora</b> (pored Comments); desno na tiketu, ispod polja, dugme <b>📋 Otvori šablone odgovora</b> otvara ceo panel u velikom prozoru preko tiketa. Jira panele aplikacija uvek stavlja na dno desne kolone i ne dozvoljava ni aplikaciji ni administratoru da ih pomere. Da bi bio više, skupite <b>Details</b> i <b>More fields</b> (Jira to pamti za svakog korisnika). Da vidite koja polja se retko koriste, otvorite <b>⇅ Raspored polja na tiketu</b> → <b>📊 Koja polja se retko koriste?</b>: aplikacija pregleda poslednjih 200 tiketa i preporuči polja za „Hide when empty”; <b>🙈 Otvori raspored i sakrij</b> otvara stranicu rasporeda. Za više prostora koristite admin stranicu, karticu <b>📊 Polja</b>: izaberite prostor i tip tiketa, pa <b>Analiziraj polja</b>. U velikom prozoru prepiska (opis i sve poruke) je levo, a šabloni i odgovor desno. <b>⤢ Veliki prozor</b> (plavi okvir) otvara panel preko tiketa; <b>🗂 Polja tiketa</b> prikazuje polja sa desne strane tiketa sa pretragom i izmenom (tekst, broj, datum, liste, Labels, Components, procena). U velikom prozoru: levo prepiska, u sredini šabloni, desno polja; svaka kolona se pali i gasi. Polja su grupisana kao u Jiri (Vaša zakačena polja, Details, More fields); 📍 kači polje za vas.</li>
@@ -338,7 +438,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Priloži fajl</span><span class="btn pri">Odgovori klijentu</span><span class="btn">Dodaj internu napomenu</span></div>
 <div class="box info"><b>Fajlovi na ovom tiketu</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Priložite fajlove koji su već na tiketu; idu kao linkovi.</figcaption></figure>
-<h2 id="sr-Latn-3">Za administratore</h2>
+<h2 id="sr-Latn-4">Za administratore</h2>
 <h3>Šabloni</h3>
 <ul>
 <li><b>＋ Dodaj novi šablon</b> i <b>✎ Izmeni</b> rade i u tiketu i na admin stranici: naziv, kategorija, jezik, tekst, uz formatiranje i Lat ⇄ Ћир.</li>
@@ -369,12 +469,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira administratori:</b> dodatno uređuju šablone, liste, podešavanja i prevode.</li>
 <li><b>Funkcije i dozvole (admin stranica → 🔐):</b> svaku funkciju uključite ili isključite (tiket primljen, prepiska, utrošeno vreme, odgovor bez šablona, latinica ⇄ ćirilica, prevod, prilozi, raspored i analiza polja, desni panel) i izaberite Jira grupe za: korišćenje aplikacije, upravljanje šablonima i listama na tiketu, upis vremena, alate za polja. Bez izabrane grupe = podrazumevano (piše u polju). Jira administratori uvek imaju sve. Podrazumevano je sve uključeno.</li>
 </ul>
-<h2 id="sr-Latn-4">Jezici</h2>
+<h2 id="sr-Latn-5">Jezici</h2>
 <ul>
 <li><b>Interfejs:</b> srpski, bosanski, crnogorski, uzbečki, kazaški i azerbejdžanski (svaki latinicom i ćirilicom), makedonski, engleski.</li>
 <li><b>Šabloni i prevod:</b> srpski, bosanski, crnogorski, uzbečki, kazaški i azerbejdžanski u latinici i ćirilici, i još 20 jezika (makedonski, hrvatski, slovenački, engleski, nemački, francuski, italijanski, španski, mađarski, albanski, rumunski, bugarski, ruski, ukrajinski, poljski, češki, slovački, turski, grčki).</li>
 </ul>
-<h2 id="sr-Latn-5">Privatnost i bezbednost</h2>
+<h2 id="sr-Latn-6">Privatnost i bezbednost</h2>
 <ul>
 <li>Aplikacija radi u potpunosti na Atlassian platformi (Runs on Atlassian). Podaci se čuvaju u Forge skladištu vašeg sajta.</li>
 <li>Prevod koristi Atlassian Forge AI. Tekst ne napušta Atlassian.</li>
@@ -388,9 +488,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#sr-Cyrl-1">Брзи почетак</a><a href="#sr-Cyrl-2">За агенте</a><a href="#sr-Cyrl-3">За администраторе</a><a href="#sr-Cyrl-4">Језици</a><a href="#sr-Cyrl-5">Приватност и безбедност</a><a href="#sr-Cyrl-legend">Легенда</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Нови, прогресивни приступ шаблонима одговора</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#sr-Cyrl-1">Функције</a><a href="#sr-Cyrl-2">Брзи почетак</a><a href="#sr-Cyrl-3">За агенте</a><a href="#sr-Cyrl-4">За администраторе</a><a href="#sr-Cyrl-5">Језици</a><a href="#sr-Cyrl-6">Приватност и безбедност</a><a href="#sr-Cyrl-legend">Легенда</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Нови, прогресивни приступ шаблонима одговора</h3>
 <p>Шаблони одговора за Jira Service Management на више језика и писама. Једним кликом убаците готов одговор, пресловите га латиница ⇄ ћирилица или га преведите, и пошаљите клијенту. <b>Све може да се укључи или искључи</b>, па сваки тим прилагоди апликацију својим потребама.</p>
-<h2 id="sr-Cyrl-1">Брзи почетак</h2>
+<h2 id="sr-Cyrl-1">Функције</h2>
+<p>Све што апликација ради, груписано по послу у ком вам помаже.</p>
+<h3>✨ Шаблони који се сами попуњавају · Побољшано</h3>
+<p>Одговор напишете једном, а тикет попуни детаље, па нико не преписује бројеве предмета и статусе ручно.</p>
+<ul>
+<li>Фиксна поља: <code>{polje:Broj predmeta}</code> се аутоматски попуни из тикета.</li>
+<li>Променљива поља: <code>{izbor:Statusi predmeta}</code> при убацивању нуди листу, нпр. Примљено, У раду, Решено.</li>
+<li>Ако поље недостаје, претражите сва поља тикета и запамтите право за све шаблоне.</li>
+<li>Шаблони по категоријама, један клик, најкоришћенији први.</li>
+</ul>
+<h3>🌐 Одговор на језику купца · Ново</h3>
+<p>Одговорите на било ком језику без напуштања тикета, чак и на оном који не знате.</p>
+<ul>
+<li>Верзија сваког шаблона за сваки језик; права се бира према пољу језика купца.</li>
+<li>Преведите било који одговор помоћу Atlassian Forge AI, који остаје унутар Атлассиана.</li>
+<li>Исправке агената се памте, а администратори воде речник појмова.</li>
+<li>Користите било коју комбинацију језика или једнојезични режим ако вам треба само један.</li>
+</ul>
+<h3>🔤 Два писма, један клик · Ново</h3>
+<p>За српски и друге језике који се пишу и латиницом и ћирилицом.</p>
+<ul>
+<li>Пребаците избор или цео одговор између латинице и ћирилице; линкови, е-маил адресе и бројеви предмета остају нетакнути.</li>
+<li>Куцајте ћирилицу, грчки, грузијски или јерменски на обичној латиничној тастатури дугметом ⌨.</li>
+<li>Администратори бирају које тастатуре су на дугмету ⌨.</li>
+<li>Називи шаблона могу бити латиницом, ћирилицом или на другом језику.</li>
+</ul>
+<h3>🖥️ Радни простор по вашој мери · Ново</h3>
+<p>Све за један тикет на једном екрану, распоређено како вама одговара.</p>
+<ul>
+<li>Велики прозор са разговором, шаблонима и пољима тикета једно поред другог.</li>
+<li>Шире или уже колоне, и један клизач или клизач по колони.</li>
+<li>Преглед и измена поља тикета, попуњена или празна, и ваша поља закачена на врх.</li>
+<li>Разговор од најстаријег или најновијег, или само последња порука.</li>
+</ul>
+<h3>⚡ Мање кликова за администраторе · Ново</h3>
+<p>Из тикета право на подешавање које вам треба.</p>
+<ul>
+<li>Једним кликом на страницу подешавања апликације.</li>
+<li>Отворите распоред поља (work item layout) да прикажете или сакријете поља.</li>
+<li>Погледајте која поља се ретко попуњавају у последњих 200 тикета, па их сакријте.</li>
+<li>Пошаљите предлог или пријавите грешку из апликације.</li>
+</ul>
+<h3>🛡️ Контрола за администраторе · Побољшано</h3>
+<p>Апликација се прилагођава тиму, а не обрнуто.</p>
+<ul>
+<li>Укључите или искључите било коју функцију за све.</li>
+<li>По Jira групама одредите ко користи апликацију, управља шаблонима, уписује време и користи алате за поља.</li>
+<li>Шаблони, листе и подешавања поља важе за све пројекте или само за неке.</li>
+<li>Увоз из Canned Responses Pro, JSON или CSV, и извоз свега назад.</li>
+</ul>
+<h2 id="sr-Cyrl-2">Брзи почетак</h2>
 <ol>
 <li>Jira администратор отвара <b>Apps → Progressive Canned Responses</b> и додаје шаблоне (или их увози из Canned Responses Pro, JSON или CSV). Прво, на врху админ странице, изабере режим: <b>🔤 Један језик</b> (чиста апликација на једном језику: енглески, немачки, јапански или било који други; без избора језика, писма и превода) или <b>🌐 Више језика</b> (све опције). Може се променити било када.</li>
 <li>Агент отвара тикет, у делу <b>Activity</b> бира картицу <b>📋 Canned Responses</b>.</li>
@@ -398,7 +548,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>По потреби: изаберите вредност из листе, пресловите или преведите текст.</li>
 <li><b>Одговори клијенту</b> или <b>Додај интерну напомену</b>.</li>
 </ol>
-<h2 id="sr-Cyrl-2">За агенте</h2>
+<h2 id="sr-Cyrl-3">За агенте</h2>
 <h3>Бирање шаблона</h3>
 <ul>
 <li><b>Горњи ред, по групама (све је увек видљиво):</b> *Шаблони* (＋ Додај нови шаблон, претрага, ▴ Сакриј листу шаблона, ⊘ Угашени шаблони, 🗑 Обриши шаблоне) · *Распоред шаблона* (↕ Поређај: најчешћи прво / по азбуци / мој редослед, ✥ Ручно помери шаблоне) · *Приказ* (Аа Форматирање (иконице), 🏷 Називи шаблона, Језик интерфејса) · *Језик одговора* (Превод на, Одговор на) · *Помоћ* (💡 Пошаљи предлог, ⇅ Распоред поља на тикету, ⚙ Админ апликације). Клик на наслов групе (▾/▸) скупља или отвара групу; затварање групе *Шаблони* сакрива и *Распоред шаблона* и листу шаблона. Избор сваког агента се памти. Картица се зове <b>📋 Šabloni odgovora</b> (поред Comments); десно на тикету, испод поља, дугме <b>📋 Отвори шаблоне одговора</b> отвара цео панел у великом прозору преко тикета. Jira панеле апликација увек ставља на дно десне колоне и не дозвољава ни апликацији ни администратору да их помере. Да би био више, скупите <b>Details</b> и <b>More fields</b> (Jira то памти за сваког корисника). Да видите која поља се ретко користе, отворите <b>⇅ Распоред поља на тикету</b> → <b>📊 Која поља се ретко користе?</b>: апликација прегледа последњих 200 тикета и препоручи поља за „Хиде when empty”; <b>🙈 Отвори распоред и сакриј</b> отвара страницу распореда. За више простора користите админ страницу, картицу <b>📊 Поља</b>: изаберите простор и тип тикета, па <b>Анализирај поља</b>. У великом прозору преписка (опис и све поруке) је лево, а шаблони и одговор десно. <b>⤢ Велики прозор</b> (плави оквир) отвара панел преко тикета; <b>🗂 Поља тикета</b> приказује поља са десне стране тикета са претрагом и изменом (текст, број, датум, листе, Labels, Components, процена). У великом прозору: лево преписка, у средини шаблони, десно поља; свака колона се пали и гаси. Поља су груписана као у Јири (Ваша закачена поља, Details, More fields); 📍 качи поље за вас.</li>
@@ -467,7 +617,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Приложи фајл</span><span class="btn pri">Одговори клијенту</span><span class="btn">Додај интерну напомену</span></div>
 <div class="box info"><b>Фајлови на овом тикету</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Приложите фајлове који су већ на тикету; иду као линкови.</figcaption></figure>
-<h2 id="sr-Cyrl-3">За администраторе</h2>
+<h2 id="sr-Cyrl-4">За администраторе</h2>
 <h3>Шаблони</h3>
 <ul>
 <li><b>＋ Додај нови шаблон</b> и <b>✎ Измени</b> раде и у тикету и на админ страници: назив, категорија, језик, текст, уз форматирање и Lat ⇄ Ћир.</li>
@@ -498,12 +648,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira администратори:</b> додатно уређују шаблоне, листе, подешавања и преводе.</li>
 <li><b>Функције и дозволе (админ страница → 🔐):</b> сваку функцију укључите или искључите (тикет примљен, преписка, утрошено време, одговор без шаблона, латиница ⇄ ћирилица, превод, прилози, распоред и анализа поља, десни панел) и изаберите Jira групе за: коришћење апликације, управљање шаблонима и листама на тикету, упис времена, алате за поља. Без изабране групе = подразумевано (пише у пољу). Jira администратори увек имају све. Подразумевано је све укључено.</li>
 </ul>
-<h2 id="sr-Cyrl-4">Језици</h2>
+<h2 id="sr-Cyrl-5">Језици</h2>
 <ul>
 <li><b>Интерфејс:</b> српски, босански, црногорски, узбечки, казашки и азербејџански (сваки латиницом и ћирилицом), македонски, енглески.</li>
 <li><b>Шаблони и превод:</b> српски, босански, црногорски, узбечки, казашки и азербејџански у латиници и ћирилици, и још 20 језика (македонски, хрватски, словеначки, енглески, немачки, француски, италијански, шпански, мађарски, албански, румунски, бугарски, руски, украјински, пољски, чешки, словачки, турски, грчки).</li>
 </ul>
-<h2 id="sr-Cyrl-5">Приватност и безбедност</h2>
+<h2 id="sr-Cyrl-6">Приватност и безбедност</h2>
 <ul>
 <li>Апликација ради у потпуности на Atlassian платформи (Runs on Atlassian). Подаци се чувају у Forge складишту вашег сајта.</li>
 <li>Превод користи Atlassian Forge AI. Текст не напушта Atlassian.</li>
@@ -517,9 +667,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#bs-Latn-1">Brzi početak</a><a href="#bs-Latn-2">Za agente</a><a href="#bs-Latn-3">Za administratore</a><a href="#bs-Latn-4">Jezici</a><a href="#bs-Latn-5">Privatnost i sigurnost</a><a href="#bs-Latn-legend">Legenda</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Novi, progresivni pristup šablonima odgovora</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#bs-Latn-1">Funkcije</a><a href="#bs-Latn-2">Brzi početak</a><a href="#bs-Latn-3">Za agente</a><a href="#bs-Latn-4">Za administratore</a><a href="#bs-Latn-5">Jezici</a><a href="#bs-Latn-6">Privatnost i sigurnost</a><a href="#bs-Latn-legend">Legenda</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Novi, progresivni pristup šablonima odgovora</h3>
 <p>Šabloni odgovora za Jira Service Management na više jezika i pisama. Jednim klikom ubacite gotov odgovor, preslovite ga latinica ⇄ ćirilica ili ga prevedite, i pošaljite klijentu. <b>Sve se može uključiti ili isključiti</b>, pa svaki tim prilagodi aplikaciju svojim potrebama.</p>
-<h2 id="bs-Latn-1">Brzi početak</h2>
+<h2 id="bs-Latn-1">Funkcije</h2>
+<p>Sve što aplikacija radi, grupisano po poslu u kom vam pomaže.</p>
+<h3>✨ Šabloni koji se sami popunjavaju · Poboljšano</h3>
+<p>Odgovor napišete jednom, a tiket popuni detalje, pa niko ne prepisuje brojeve predmeta i statuse ručno.</p>
+<ul>
+<li>Fiksna polja: <code>{polje:Broj predmeta}</code> se automatski popuni iz tiketa.</li>
+<li>Promenljiva polja: <code>{izbor:Statusi predmeta}</code> pri ubacivanju nudi listu, npr. Primljeno, U radu, Riješeno.</li>
+<li>Ako polje nedostaje, pretražite sva polja tiketa i zapamtite pravo za sve šablone.</li>
+<li>Šabloni po kategorijama, jedan klik, najkorišteniji prvi.</li>
+</ul>
+<h3>🌐 Odgovor na jeziku kupca · Novo</h3>
+<p>Odgovorite na bilo kom jeziku bez napuštanja tiketa, čak i na onom koji ne znate.</p>
+<ul>
+<li>Verzija svakog šablona za svaki jezik; prava se bira prema polju jezika kupca.</li>
+<li>Prevedite bilo koji odgovor pomoću Atlassian Forge AI, koji ostaje unutar Atlassiana.</li>
+<li>Ispravke agenata se pamte, a administratori vode rječnik pojmova.</li>
+<li>Koristite bilo koju kombinaciju jezika ili jednojezični režim ako vam treba samo jedan.</li>
+</ul>
+<h3>🔤 Dva pisma, jedan klik · Novo</h3>
+<p>Za srpski i druge jezike koji se pišu i latinicom i ćirilicom.</p>
+<ul>
+<li>Prebacite izbor ili cijeli odgovor između latinice i ćirilice; linkovi, e-mail adrese i brojevi predmeta ostaju netaknuti.</li>
+<li>Kucajte ćirilicu, grčki, gruzijski ili jermenski na običnoj latiničnoj tastaturi dugmetom ⌨.</li>
+<li>Administratori biraju koje tastature su na dugmetu ⌨.</li>
+<li>Nazivi šablona mogu biti latinicom, ćirilicom ili na drugom jeziku.</li>
+</ul>
+<h3>🖥️ Radni prostor po vašoj meri · Novo</h3>
+<p>Sve za jedan tiket na jednom ekranu, raspoređeno kako vama odgovara.</p>
+<ul>
+<li>Veliki prozor sa razgovorom, šablonima i poljima tiketa jedno pored drugog.</li>
+<li>Šire ili uže kolone, i jedan klizač ili klizač po koloni.</li>
+<li>Pregled i izmena polja tiketa, popunjena ili prazna, i vaša polja zakačena na vrh.</li>
+<li>Razgovor od najstarijeg ili najnovijeg, ili samo posljednja poruka.</li>
+</ul>
+<h3>⚡ Manje klikova za administratore · Novo</h3>
+<p>Iz tiketa pravo na podešavanje koje vam treba.</p>
+<ul>
+<li>Jednim klikom na stranicu podešavanja aplikacije.</li>
+<li>Otvorite raspored polja (work item layout) da prikažete ili sakrijete polja.</li>
+<li>Pogledajte koja polja se rijetko popunjavaju u posljednjih 200 tiketa, pa ih sakrijte.</li>
+<li>Pošaljite predlog ili prijavite grešku iz aplikacije.</li>
+</ul>
+<h3>🛡️ Kontrola za administratore · Poboljšano</h3>
+<p>Aplikacija se prilagođava timu, a ne obrnuto.</p>
+<ul>
+<li>Uključite ili isključite bilo koju funkciju za sve.</li>
+<li>Po Jira grupama odredite ko koristi aplikaciju, upravlja šablonima, upisuje vrijeme i koristi alate za polja.</li>
+<li>Šabloni, liste i podešavanja polja važe za sve projekte ili samo za neke.</li>
+<li>Uvoz iz Canned Responses Pro, JSON ili CSV, i izvoz svega nazad.</li>
+</ul>
+<h2 id="bs-Latn-2">Brzi početak</h2>
 <ol>
 <li>Jira administrator otvara <b>Apps → Progressive Canned Responses</b> i dodaje šablone (ili ih uvozi iz Canned Responses Pro, JSON ili CSV). Prvo, na vrhu admin stranice, izabere režim: <b>🔤 Jedan jezik</b> (čista aplikacija na jednom jeziku: engleski, njemački, japanski ili bilo koji drugi; bez izbora jezika, pisma i prijevoda) ili <b>🌐 Više jezika</b> (sve opcije). Može se promijeniti bilo kada.</li>
 <li>Agent otvara tiket i u dijelu <b>Activity</b> bira karticu <b>📋 Canned Responses</b>.</li>
@@ -527,7 +727,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>Po potrebi: izaberite vrijednost sa liste, preslovite ili prevedite tekst.</li>
 <li><b>Odgovori klijentu</b> ili <b>Dodaj internu napomenu</b>.</li>
 </ol>
-<h2 id="bs-Latn-2">Za agente</h2>
+<h2 id="bs-Latn-3">Za agente</h2>
 <h3>Biranje šablona</h3>
 <ul>
 <li><b>Gornji red, po grupama (sve je uvijek vidljivo):</b> *Šabloni* (＋ Dodaj novi šablon, pretraga, ▴ Sakrij listu šablona, ⊘ Ugašeni šabloni, 🗑 Obriši šablone) · *Raspored šablona* (↕ Poredaj: najčešći prvo / po abecedi / moj redoslijed, ✥ Ručno pomjeri šablone) · *Prikaz* (Aa Formatiranje (ikonice), 🏷 Nazivi šablona, Jezik interfejsa) · *Jezik odgovora* (Prevod na, Odgovor na) · *Pomoć* (💡 Pošalji prijedlog, ⇅ Raspored polja na tiketu, ⚙ Admin aplikacije). Klik na naslov grupe (▾/▸) skuplja ili otvara grupu; zatvaranje grupe *Šabloni* sakriva i *Raspored šablona* i listu šablona. Izbor svakog agenta se pamti. Kartica se zove <b>📋 Šabloni odgovora</b> (pored Comments); desno na tiketu, ispod polja, dugme <b>📋 Otvori šablone odgovora</b> otvara cijeli panel u velikom prozoru preko tiketa. Jira panele aplikacija uvijek stavlja na dno desne kolone i ne dozvoljava ni aplikaciji ni administratoru da ih pomjere. Da bi bio više, skupite <b>Details</b> i <b>More fields</b> (Jira to pamti za svakog korisnika). Da vidite koja se polja rijetko koriste, otvorite <b>⇅ Raspored polja na tiketu</b> → <b>📊 Koja polja se retko koriste?</b>: aplikacija pregleda posljednjih 200 tiketa i preporuči polja za „Hide when empty”; <b>🙈 Otvori raspored i sakrij</b> otvara stranicu rasporeda. Za više prostora koristite admin stranicu, karticu <b>📊 Polja</b>: izaberite prostor i tip tiketa, pa <b>Analiziraj polja</b>. U velikom prozoru prepiska (opis i sve poruke) je lijevo, a šabloni i odgovor desno. <b>⤢ Veliki prozor</b> (plavi okvir) otvara panel preko tiketa; <b>🗂 Polja tiketa</b> prikazuje polja s desne strane tiketa s pretragom i izmjenom (tekst, broj, datum, liste, Labels, Components, procjena). U velikom prozoru: lijevo prepiska, u sredini šabloni, desno polja; svaka kolona se pali i gasi. Polja su grupisana kao u Jiri (Vaša zakačena polja, Details, More fields); 📍 kači polje za vas.</li>
@@ -596,7 +796,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Priloži fajl</span><span class="btn pri">Odgovori klijentu</span><span class="btn">Dodaj internu napomenu</span></div>
 <div class="box info"><b>Fajlovi na ovom tiketu</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Priložite fajlove koji su već na tiketu; idu kao linkovi.</figcaption></figure>
-<h2 id="bs-Latn-3">Za administratore</h2>
+<h2 id="bs-Latn-4">Za administratore</h2>
 <h3>Šabloni</h3>
 <ul>
 <li><b>＋ Dodaj novi šablon</b> i <b>✎ Izmijeni</b> rade i u tiketu i na admin stranici: naziv, kategorija, jezik, tekst, uz formatiranje i Lat ⇄ Ћир.</li>
@@ -627,12 +827,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira administratori:</b> dodatno uređuju šablone, liste, postavke i prijevode.</li>
 <li><b>Funkcije i dozvole (admin stranica → 🔐):</b> svaku funkciju uključite ili isključite (tiket primljen, prepiska, utrošeno vrijeme, odgovor bez šablona, latinica ⇄ ćirilica, prijevod, prilozi, raspored i analiza polja, desni panel) i izaberite Jira grupe za: korištenje aplikacije, upravljanje šablonima i listama na tiketu, upis vremena, alate za polja. Bez izabrane grupe = zadano (piše u polju). Jira administratori uvijek imaju sve. Zadano je sve uključeno.</li>
 </ul>
-<h2 id="bs-Latn-4">Jezici</h2>
+<h2 id="bs-Latn-5">Jezici</h2>
 <ul>
 <li><b>Interfejs:</b> bosanski, srpski, crnogorski, uzbečki, kazaški i azerbejdžanski (svaki latinicom i ćirilicom), makedonski, engleski.</li>
 <li><b>Šabloni i prijevod:</b> bosanski, srpski, crnogorski, uzbečki, kazaški i azerbejdžanski na latinici i ćirilici, i još 19 jezika, među njima hrvatski, slovenački, makedonski, engleski, njemački, turski i ruski.</li>
 </ul>
-<h2 id="bs-Latn-5">Privatnost i sigurnost</h2>
+<h2 id="bs-Latn-6">Privatnost i sigurnost</h2>
 <ul>
 <li>Aplikacija radi u potpunosti na Atlassian platformi (Runs on Atlassian). Podaci se čuvaju u Forge skladištu vaše stranice.</li>
 <li>Prijevod koristi Atlassian Forge AI. Tekst ne napušta Atlassian.</li>
@@ -646,9 +846,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#bs-Cyrl-1">Брзи почетак</a><a href="#bs-Cyrl-2">За агенте</a><a href="#bs-Cyrl-3">За администраторе</a><a href="#bs-Cyrl-4">Језици</a><a href="#bs-Cyrl-5">Приватност и сигурност</a><a href="#bs-Cyrl-legend">Легенда</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Нови, прогресивни приступ шаблонима одговора</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#bs-Cyrl-1">Функције</a><a href="#bs-Cyrl-2">Брзи почетак</a><a href="#bs-Cyrl-3">За агенте</a><a href="#bs-Cyrl-4">За администраторе</a><a href="#bs-Cyrl-5">Језици</a><a href="#bs-Cyrl-6">Приватност и сигурност</a><a href="#bs-Cyrl-legend">Легенда</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Нови, прогресивни приступ шаблонима одговора</h3>
 <p>Шаблони одговора за Jira Service Management на више језика и писама. Једним кликом убаците готов одговор, пресловите га латиница ⇄ ћирилица или га преведите, и пошаљите клијенту. <b>Све се може укључити или искључити</b>, па сваки тим прилагоди апликацију својим потребама.</p>
-<h2 id="bs-Cyrl-1">Брзи почетак</h2>
+<h2 id="bs-Cyrl-1">Функције</h2>
+<p>Све што апликација ради, груписано по послу у ком вам помаже.</p>
+<h3>✨ Шаблони који се сами попуњавају · Побољшано</h3>
+<p>Одговор напишете једном, а тикет попуни детаље, па нико не преписује бројеве предмета и статусе ручно.</p>
+<ul>
+<li>Фиксна поља: <code>{polje:Broj predmeta}</code> се аутоматски попуни из тикета.</li>
+<li>Променљива поља: <code>{izbor:Statusi predmeta}</code> при убацивању нуди листу, нпр. Примљено, У раду, Ријешено.</li>
+<li>Ако поље недостаје, претражите сва поља тикета и запамтите право за све шаблоне.</li>
+<li>Шаблони по категоријама, један клик, најкориштенији први.</li>
+</ul>
+<h3>🌐 Одговор на језику купца · Ново</h3>
+<p>Одговорите на било ком језику без напуштања тикета, чак и на оном који не знате.</p>
+<ul>
+<li>Верзија сваког шаблона за сваки језик; права се бира према пољу језика купца.</li>
+<li>Преведите било који одговор помоћу Atlassian Forge AI, који остаје унутар Атлассиана.</li>
+<li>Исправке агената се памте, а администратори воде рјечник појмова.</li>
+<li>Користите било коју комбинацију језика или једнојезични режим ако вам треба само један.</li>
+</ul>
+<h3>🔤 Два писма, један клик · Ново</h3>
+<p>За српски и друге језике који се пишу и латиницом и ћирилицом.</p>
+<ul>
+<li>Пребаците избор или цијели одговор између латинице и ћирилице; линкови, е-маил адресе и бројеви предмета остају нетакнути.</li>
+<li>Куцајте ћирилицу, грчки, грузијски или јерменски на обичној латиничној тастатури дугметом ⌨.</li>
+<li>Администратори бирају које тастатуре су на дугмету ⌨.</li>
+<li>Називи шаблона могу бити латиницом, ћирилицом или на другом језику.</li>
+</ul>
+<h3>🖥️ Радни простор по вашој мери · Ново</h3>
+<p>Све за један тикет на једном екрану, распоређено како вама одговара.</p>
+<ul>
+<li>Велики прозор са разговором, шаблонима и пољима тикета једно поред другог.</li>
+<li>Шире или уже колоне, и један клизач или клизач по колони.</li>
+<li>Преглед и измена поља тикета, попуњена или празна, и ваша поља закачена на врх.</li>
+<li>Разговор од најстаријег или најновијег, или само посљедња порука.</li>
+</ul>
+<h3>⚡ Мање кликова за администраторе · Ново</h3>
+<p>Из тикета право на подешавање које вам треба.</p>
+<ul>
+<li>Једним кликом на страницу подешавања апликације.</li>
+<li>Отворите распоред поља (work item layout) да прикажете или сакријете поља.</li>
+<li>Погледајте која поља се ријетко попуњавају у посљедњих 200 тикета, па их сакријте.</li>
+<li>Пошаљите предлог или пријавите грешку из апликације.</li>
+</ul>
+<h3>🛡️ Контрола за администраторе · Побољшано</h3>
+<p>Апликација се прилагођава тиму, а не обрнуто.</p>
+<ul>
+<li>Укључите или искључите било коју функцију за све.</li>
+<li>По Jira групама одредите ко користи апликацију, управља шаблонима, уписује вријеме и користи алате за поља.</li>
+<li>Шаблони, листе и подешавања поља важе за све пројекте или само за неке.</li>
+<li>Увоз из Canned Responses Pro, JSON или CSV, и извоз свега назад.</li>
+</ul>
+<h2 id="bs-Cyrl-2">Брзи почетак</h2>
 <ol>
 <li>Jira администратор отвара <b>Apps → Progressive Canned Responses</b> и додаје шаблоне (или их увози из Canned Responses Pro, JSON или CSV). Прво, на врху админ странице, изабере режим: <b>🔤 Један језик</b> (чиста апликација на једном језику: енглески, њемачки, јапански или било који други; без избора језика, писма и пријевода) или <b>🌐 Више језика</b> (све опције). Може се промијенити било када.</li>
 <li>Агент отвара тикет и у дијелу <b>Activity</b> бира картицу <b>📋 Canned Responses</b>.</li>
@@ -656,7 +906,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>По потреби: изаберите вриједност са листе, пресловите или преведите текст.</li>
 <li><b>Одговори клијенту</b> или <b>Додај интерну напомену</b>.</li>
 </ol>
-<h2 id="bs-Cyrl-2">За агенте</h2>
+<h2 id="bs-Cyrl-3">За агенте</h2>
 <h3>Бирање шаблона</h3>
 <ul>
 <li><b>Горњи ред, по групама (све је увијек видљиво):</b> *Шаблони* (＋ Додај нови шаблон, претрага, ▴ Сакриј листу шаблона, ⊘ Угашени шаблони, 🗑 Обриши шаблоне) · *Распоред шаблона* (↕ Поредај: најчешћи прво / по абецеди / мој редослијед, ✥ Ручно помјери шаблоне) · *Приказ* (Аа Форматирање (иконице), 🏷 Називи шаблона, Језик интерфејса) · *Језик одговора* (Превод на, Одговор на) · *Помоћ* (💡 Пошаљи приједлог, ⇅ Распоред поља на тикету, ⚙ Админ апликације). Клик на наслов групе (▾/▸) скупља или отвара групу; затварање групе *Шаблони* сакрива и *Распоред шаблона* и листу шаблона. Избор сваког агента се памти. Картица се зове <b>📋 Šabloni odgovora</b> (поред Comments); десно на тикету, испод поља, дугме <b>📋 Отвори шаблоне одговора</b> отвара цијели панел у великом прозору преко тикета. Jira панеле апликација увијек ставља на дно десне колоне и не дозвољава ни апликацији ни администратору да их помјере. Да би био више, скупите <b>Details</b> и <b>More fields</b> (Jira то памти за сваког корисника). Да видите која се поља ријетко користе, отворите <b>⇅ Распоред поља на тикету</b> → <b>📊 Која поља се ретко користе?</b>: апликација прегледа посљедњих 200 тикета и препоручи поља за „Хиде when empty”; <b>🙈 Отвори распоред и сакриј</b> отвара страницу распореда. За више простора користите админ страницу, картицу <b>📊 Поља</b>: изаберите простор и тип тикета, па <b>Анализирај поља</b>. У великом прозору преписка (опис и све поруке) је лијево, а шаблони и одговор десно. <b>⤢ Велики прозор</b> (плави оквир) отвара панел преко тикета; <b>🗂 Поља тикета</b> приказује поља с десне стране тикета с претрагом и измјеном (текст, број, датум, листе, Labels, Components, процјена). У великом прозору: лијево преписка, у средини шаблони, десно поља; свака колона се пали и гаси. Поља су груписана као у Јири (Ваша закачена поља, Details, More fields); 📍 качи поље за вас.</li>
@@ -725,7 +975,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Приложи фајл</span><span class="btn pri">Одговори клијенту</span><span class="btn">Додај интерну напомену</span></div>
 <div class="box info"><b>Фајлови на овом тикету</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Приложите фајлове који су већ на тикету; иду као линкови.</figcaption></figure>
-<h2 id="bs-Cyrl-3">За администраторе</h2>
+<h2 id="bs-Cyrl-4">За администраторе</h2>
 <h3>Шаблони</h3>
 <ul>
 <li><b>＋ Додај нови шаблон</b> и <b>✎ Измијени</b> раде и у тикету и на админ страници: назив, категорија, језик, текст, уз форматирање и Lat ⇄ Ћир.</li>
@@ -756,12 +1006,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira администратори:</b> додатно уређују шаблоне, листе, поставке и пријеводе.</li>
 <li><b>Функције и дозволе (админ страница → 🔐):</b> сваку функцију укључите или искључите (тикет примљен, преписка, утрошено вријеме, одговор без шаблона, латиница ⇄ ћирилица, пријевод, прилози, распоред и анализа поља, десни панел) и изаберите Jira групе за: кориштење апликације, управљање шаблонима и листама на тикету, упис времена, алате за поља. Без изабране групе = задано (пише у пољу). Jira администратори увијек имају све. Задано је све укључено.</li>
 </ul>
-<h2 id="bs-Cyrl-4">Језици</h2>
+<h2 id="bs-Cyrl-5">Језици</h2>
 <ul>
 <li><b>Интерфејс:</b> босански, српски, црногорски, узбечки, казашки и азербејџански (сваки латиницом и ћирилицом), македонски, енглески.</li>
 <li><b>Шаблони и пријевод:</b> босански, српски, црногорски, узбечки, казашки и азербејџански на латиници и ћирилици, и још 19 језика, међу њима хрватски, словеначки, македонски, енглески, њемачки, турски и руски.</li>
 </ul>
-<h2 id="bs-Cyrl-5">Приватност и сигурност</h2>
+<h2 id="bs-Cyrl-6">Приватност и сигурност</h2>
 <ul>
 <li>Апликација ради у потпуности на Atlassian платформи (Runs on Atlassian). Подаци се чувају у Forge складишту ваше странице.</li>
 <li>Пријевод користи Atlassian Forge AI. Текст не напушта Atlassian.</li>
@@ -775,9 +1025,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#cnr-Latn-1">Brzi početak</a><a href="#cnr-Latn-2">Za agente</a><a href="#cnr-Latn-3">Za administratore</a><a href="#cnr-Latn-4">Jezici</a><a href="#cnr-Latn-5">Privatnost i bezbjednost</a><a href="#cnr-Latn-legend">Legenda</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Novi, progresivni pristup šablonima odgovora</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#cnr-Latn-1">Funkcije</a><a href="#cnr-Latn-2">Brzi početak</a><a href="#cnr-Latn-3">Za agente</a><a href="#cnr-Latn-4">Za administratore</a><a href="#cnr-Latn-5">Jezici</a><a href="#cnr-Latn-6">Privatnost i bezbjednost</a><a href="#cnr-Latn-legend">Legenda</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Novi, progresivni pristup šablonima odgovora</h3>
 <p>Šabloni odgovora za Jira Service Management na više jezika i pisama. Jednim klikom ubacite gotov odgovor, preslovite ga latinica ⇄ ćirilica ili ga prevedite, i pošaljite klijentu. <b>Sve se može uključiti ili isključiti</b>, pa svaki tim prilagodi aplikaciju svojim potrebama.</p>
-<h2 id="cnr-Latn-1">Brzi početak</h2>
+<h2 id="cnr-Latn-1">Funkcije</h2>
+<p>Sve što aplikacija radi, grupisano po poslu u kom vam pomaže.</p>
+<h3>✨ Šabloni koji se sami popunjavaju · Poboljšano</h3>
+<p>Odgovor napišete jednom, a tiket popuni detalje, pa niko ne prepisuje brojeve predmeta i statuse ručno.</p>
+<ul>
+<li>Fiksna polja: <code>{polje:Broj predmeta}</code> se automatski popuni iz tiketa.</li>
+<li>Promenljiva polja: <code>{izbor:Statusi predmeta}</code> pri ubacivanju nudi listu, npr. Primljeno, U radu, Riješeno.</li>
+<li>Ako polje nedostaje, pretražite sva polja tiketa i zapamtite pravo za sve šablone.</li>
+<li>Šabloni po kategorijama, jedan klik, najkorišteniji prvi.</li>
+</ul>
+<h3>🌐 Odgovor na jeziku kupca · Novo</h3>
+<p>Odgovorite na bilo kom jeziku bez napuštanja tiketa, čak i na onom koji ne znate.</p>
+<ul>
+<li>Verzija svakog šablona za svaki jezik; prava se bira prema polju jezika kupca.</li>
+<li>Prevedite bilo koji odgovor pomoću Atlassian Forge AI, koji ostaje unutar Atlassiana.</li>
+<li>Ispravke agenata se pamte, a administratori vode rječnik pojmova.</li>
+<li>Koristite bilo koju kombinaciju jezika ili jednojezični režim ako vam treba samo jedan.</li>
+</ul>
+<h3>🔤 Dva pisma, jedan klik · Novo</h3>
+<p>Za srpski i druge jezike koji se pišu i latinicom i ćirilicom.</p>
+<ul>
+<li>Prebacite izbor ili cijeli odgovor između latinice i ćirilice; linkovi, e-mail adrese i brojevi predmeta ostaju netaknuti.</li>
+<li>Kucajte ćirilicu, grčki, gruzijski ili jermenski na običnoj latiničnoj tastaturi dugmetom ⌨.</li>
+<li>Administratori biraju koje tastature su na dugmetu ⌨.</li>
+<li>Nazivi šablona mogu biti latinicom, ćirilicom ili na drugom jeziku.</li>
+</ul>
+<h3>🖥️ Radni prostor po vašoj meri · Novo</h3>
+<p>Sve za jedan tiket na jednom ekranu, raspoređeno kako vama odgovara.</p>
+<ul>
+<li>Veliki prozor sa razgovorom, šablonima i poljima tiketa jedno pored drugog.</li>
+<li>Šire ili uže kolone, i jedan klizač ili klizač po koloni.</li>
+<li>Pregled i izmena polja tiketa, popunjena ili prazna, i vaša polja zakačena na vrh.</li>
+<li>Razgovor od najstarijeg ili najnovijeg, ili samo posljednja poruka.</li>
+</ul>
+<h3>⚡ Manje klikova za administratore · Novo</h3>
+<p>Iz tiketa pravo na podešavanje koje vam treba.</p>
+<ul>
+<li>Jednim klikom na stranicu podešavanja aplikacije.</li>
+<li>Otvorite raspored polja (work item layout) da prikažete ili sakrijete polja.</li>
+<li>Pogledajte koja polja se rijetko popunjavaju u posljednjih 200 tiketa, pa ih sakrijte.</li>
+<li>Pošaljite predlog ili prijavite grešku iz aplikacije.</li>
+</ul>
+<h3>🛡️ Kontrola za administratore · Poboljšano</h3>
+<p>Aplikacija se prilagođava timu, a ne obrnuto.</p>
+<ul>
+<li>Uključite ili isključite bilo koju funkciju za sve.</li>
+<li>Po Jira grupama odredite ko koristi aplikaciju, upravlja šablonima, upisuje vrijeme i koristi alate za polja.</li>
+<li>Šabloni, liste i podešavanja polja važe za sve projekte ili samo za neke.</li>
+<li>Uvoz iz Canned Responses Pro, JSON ili CSV, i izvoz svega nazad.</li>
+</ul>
+<h2 id="cnr-Latn-2">Brzi početak</h2>
 <ol>
 <li>Jira administrator otvara <b>Apps → Progressive Canned Responses</b> i dodaje šablone (ili ih uvozi iz Canned Responses Pro, JSON ili CSV). Prvo, na vrhu admin stranice, izabere režim: <b>🔤 Jedan jezik</b> (čista aplikacija na jednom jeziku: engleski, njemački, japanski ili bilo koji drugi; bez izbora jezika, pisma i prijevoda) ili <b>🌐 Više jezika</b> (sve opcije). Može se promijeniti bilo kada.</li>
 <li>Agent otvara tiket i u dijelu <b>Activity</b> bira karticu <b>📋 Canned Responses</b>.</li>
@@ -785,7 +1085,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>Po potrebi: izaberite vrijednost sa liste, preslovite ili prevedite tekst.</li>
 <li><b>Odgovori klijentu</b> ili <b>Dodaj internu napomenu</b>.</li>
 </ol>
-<h2 id="cnr-Latn-2">Za agente</h2>
+<h2 id="cnr-Latn-3">Za agente</h2>
 <h3>Biranje šablona</h3>
 <ul>
 <li><b>Gornji red, po grupama (sve je uvijek vidljivo):</b> *Šabloni* (＋ Dodaj novi šablon, pretraga, ▴ Sakrij listu šablona, ⊘ Ugašeni šabloni, 🗑 Obriši šablone) · *Raspored šablona* (↕ Poređaj: najčešći prvo / po azbuci / moj redosljed, ✥ Ručno pomjeri šablone) · *Prikaz* (Aa Formatiranje (ikonice), 🏷 Nazivi šablona, Jezik interfejsa) · *Jezik odgovora* (Prevod na, Odgovor na) · *Pomoć* (💡 Pošalji predlog, ⇅ Raspored polja na tiketu, ⚙ Admin aplikacije). Klik na naslov grupe (▾/▸) skuplja ili otvara grupu; zatvaranje grupe *Šabloni* sakriva i *Raspored šablona* i listu šablona. Izbor svakog agenta se pamti. Kartica se zove <b>📋 Šabloni odgovora</b> (pored Comments); desno na tiketu, ispod polja, dugme <b>📋 Otvori šablone odgovora</b> otvara cijeli panel u velikom prozoru preko tiketa. Jira panele aplikacija uvijek stavlja na dno desne kolone i ne dozvoljava ni aplikaciji ni administratoru da ih pomjere. Da bi bio više, skupite <b>Details</b> i <b>More fields</b> (Jira to pamti za svakog korisnika). Da vidite koja se polja rijetko koriste, otvorite <b>⇅ Raspored polja na tiketu</b> → <b>📊 Koja polja se retko koriste?</b>: aplikacija pregleda posljednjih 200 tiketa i preporuči polja za „Hide when empty”; <b>🙈 Otvori raspored i sakrij</b> otvara stranicu rasporeda. Za više prostora koristite admin stranicu, karticu <b>📊 Polja</b>: izaberite prostor i tip tiketa, pa <b>Analiziraj polja</b>. U velikom prozoru prepiska (opis i sve poruke) je lijevo, a šabloni i odgovor desno. <b>⤢ Veliki prozor</b> (plavi okvir) otvara panel preko tiketa; <b>🗂 Polja tiketa</b> prikazuje polja s desne strane tiketa s pretragom i izmjenom (tekst, broj, datum, liste, Labels, Components, procjena). U velikom prozoru: lijevo prepiska, u sredini šabloni, desno polja; svaka kolona se pali i gasi. Polja su grupisana kao u Jiri (Vaša zakačena polja, Details, More fields); 📍 kači polje za vas.</li>
@@ -854,7 +1154,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Priloži fajl</span><span class="btn pri">Odgovori klijentu</span><span class="btn">Dodaj internu napomenu</span></div>
 <div class="box info"><b>Fajlovi na ovom tiketu</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Priložite fajlove koji su već na tiketu; idu kao linkovi.</figcaption></figure>
-<h2 id="cnr-Latn-3">Za administratore</h2>
+<h2 id="cnr-Latn-4">Za administratore</h2>
 <h3>Šabloni</h3>
 <ul>
 <li><b>＋ Dodaj novi šablon</b> i <b>✎ Izmijeni</b> rade i u tiketu i na admin stranici: naziv, kategorija, jezik, tekst, uz formatiranje i Lat ⇄ Ћир.</li>
@@ -885,12 +1185,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira administratori:</b> dodatno uređuju šablone, liste, postavke i prijevode.</li>
 <li><b>Funkcije i dozvole (admin stranica → 🔐):</b> svaku funkciju uključite ili isključite (tiket primljen, prepiska, utrošeno vrijeme, odgovor bez šablona, latinica ⇄ ćirilica, prevod, prilozi, raspored i analiza polja, desni panel) i izaberite Jira grupe za: korišćenje aplikacije, upravljanje šablonima i listama na tiketu, upis vremena, alate za polja. Bez izabrane grupe = podrazumijevano (piše u polju). Jira administratori uvijek imaju sve. Podrazumijevano je sve uključeno.</li>
 </ul>
-<h2 id="cnr-Latn-4">Jezici</h2>
+<h2 id="cnr-Latn-5">Jezici</h2>
 <ul>
 <li><b>Interfejs:</b> crnogorski, srpski, bosanski, uzbečki, kazaški i azerbejdžanski (svaki latinicom i ćirilicom), makedonski, engleski.</li>
 <li><b>Šabloni i prijevod:</b> crnogorski, srpski, bosanski, uzbečki, kazaški i azerbejdžanski na latinici i ćirilici, i još 19 jezika, među njima hrvatski, slovenački, makedonski, engleski, njemački, turski i ruski.</li>
 </ul>
-<h2 id="cnr-Latn-5">Privatnost i bezbjednost</h2>
+<h2 id="cnr-Latn-6">Privatnost i bezbjednost</h2>
 <ul>
 <li>Aplikacija radi u potpunosti na Atlassian platformi (Runs on Atlassian). Podaci se čuvaju u Forge skladištu vaše stranice.</li>
 <li>Prijevod koristi Atlassian Forge AI. Tekst ne napušta Atlassian.</li>
@@ -904,9 +1204,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#cnr-Cyrl-1">Брзи почетак</a><a href="#cnr-Cyrl-2">За агенте</a><a href="#cnr-Cyrl-3">За администраторе</a><a href="#cnr-Cyrl-4">Језици</a><a href="#cnr-Cyrl-5">Приватност и безбједност</a><a href="#cnr-Cyrl-legend">Легенда</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Нови, прогресивни приступ шаблонима одговора</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#cnr-Cyrl-1">Функције</a><a href="#cnr-Cyrl-2">Брзи почетак</a><a href="#cnr-Cyrl-3">За агенте</a><a href="#cnr-Cyrl-4">За администраторе</a><a href="#cnr-Cyrl-5">Језици</a><a href="#cnr-Cyrl-6">Приватност и безбједност</a><a href="#cnr-Cyrl-legend">Легенда</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Нови, прогресивни приступ шаблонима одговора</h3>
 <p>Шаблони одговора за Jira Service Management на више језика и писама. Једним кликом убаците готов одговор, пресловите га латиница ⇄ ћирилица или га преведите, и пошаљите клијенту. <b>Све се може укључити или искључити</b>, па сваки тим прилагоди апликацију својим потребама.</p>
-<h2 id="cnr-Cyrl-1">Брзи почетак</h2>
+<h2 id="cnr-Cyrl-1">Функције</h2>
+<p>Све што апликација ради, груписано по послу у ком вам помаже.</p>
+<h3>✨ Шаблони који се сами попуњавају · Побољшано</h3>
+<p>Одговор напишете једном, а тикет попуни детаље, па нико не преписује бројеве предмета и статусе ручно.</p>
+<ul>
+<li>Фиксна поља: <code>{polje:Broj predmeta}</code> се аутоматски попуни из тикета.</li>
+<li>Променљива поља: <code>{izbor:Statusi predmeta}</code> при убацивању нуди листу, нпр. Примљено, У раду, Ријешено.</li>
+<li>Ако поље недостаје, претражите сва поља тикета и запамтите право за све шаблоне.</li>
+<li>Шаблони по категоријама, један клик, најкориштенији први.</li>
+</ul>
+<h3>🌐 Одговор на језику купца · Ново</h3>
+<p>Одговорите на било ком језику без напуштања тикета, чак и на оном који не знате.</p>
+<ul>
+<li>Верзија сваког шаблона за сваки језик; права се бира према пољу језика купца.</li>
+<li>Преведите било који одговор помоћу Atlassian Forge AI, који остаје унутар Атлассиана.</li>
+<li>Исправке агената се памте, а администратори воде рјечник појмова.</li>
+<li>Користите било коју комбинацију језика или једнојезични режим ако вам треба само један.</li>
+</ul>
+<h3>🔤 Два писма, један клик · Ново</h3>
+<p>За српски и друге језике који се пишу и латиницом и ћирилицом.</p>
+<ul>
+<li>Пребаците избор или цијели одговор између латинице и ћирилице; линкови, е-маил адресе и бројеви предмета остају нетакнути.</li>
+<li>Куцајте ћирилицу, грчки, грузијски или јерменски на обичној латиничној тастатури дугметом ⌨.</li>
+<li>Администратори бирају које тастатуре су на дугмету ⌨.</li>
+<li>Називи шаблона могу бити латиницом, ћирилицом или на другом језику.</li>
+</ul>
+<h3>🖥️ Радни простор по вашој мери · Ново</h3>
+<p>Све за један тикет на једном екрану, распоређено како вама одговара.</p>
+<ul>
+<li>Велики прозор са разговором, шаблонима и пољима тикета једно поред другог.</li>
+<li>Шире или уже колоне, и један клизач или клизач по колони.</li>
+<li>Преглед и измена поља тикета, попуњена или празна, и ваша поља закачена на врх.</li>
+<li>Разговор од најстаријег или најновијег, или само посљедња порука.</li>
+</ul>
+<h3>⚡ Мање кликова за администраторе · Ново</h3>
+<p>Из тикета право на подешавање које вам треба.</p>
+<ul>
+<li>Једним кликом на страницу подешавања апликације.</li>
+<li>Отворите распоред поља (work item layout) да прикажете или сакријете поља.</li>
+<li>Погледајте која поља се ријетко попуњавају у посљедњих 200 тикета, па их сакријте.</li>
+<li>Пошаљите предлог или пријавите грешку из апликације.</li>
+</ul>
+<h3>🛡️ Контрола за администраторе · Побољшано</h3>
+<p>Апликација се прилагођава тиму, а не обрнуто.</p>
+<ul>
+<li>Укључите или искључите било коју функцију за све.</li>
+<li>По Jira групама одредите ко користи апликацију, управља шаблонима, уписује вријеме и користи алате за поља.</li>
+<li>Шаблони, листе и подешавања поља важе за све пројекте или само за неке.</li>
+<li>Увоз из Canned Responses Pro, JSON или CSV, и извоз свега назад.</li>
+</ul>
+<h2 id="cnr-Cyrl-2">Брзи почетак</h2>
 <ol>
 <li>Jira администратор отвара <b>Apps → Progressive Canned Responses</b> и додаје шаблоне (или их увози из Canned Responses Pro, JSON или CSV). Прво, на врху админ странице, изабере режим: <b>🔤 Један језик</b> (чиста апликација на једном језику: енглески, њемачки, јапански или било који други; без избора језика, писма и пријевода) или <b>🌐 Више језика</b> (све опције). Може се промијенити било када.</li>
 <li>Агент отвара тикет и у дијелу <b>Activity</b> бира картицу <b>📋 Canned Responses</b>.</li>
@@ -914,7 +1264,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>По потреби: изаберите вриједност са листе, пресловите или преведите текст.</li>
 <li><b>Одговори клијенту</b> или <b>Додај интерну напомену</b>.</li>
 </ol>
-<h2 id="cnr-Cyrl-2">За агенте</h2>
+<h2 id="cnr-Cyrl-3">За агенте</h2>
 <h3>Бирање шаблона</h3>
 <ul>
 <li><b>Горњи ред, по групама (све је увијек видљиво):</b> *Шаблони* (＋ Додај нови шаблон, претрага, ▴ Сакриј листу шаблона, ⊘ Угашени шаблони, 🗑 Обриши шаблоне) · *Распоред шаблона* (↕ Поређај: најчешћи прво / по азбуци / мој редосљед, ✥ Ручно помјери шаблоне) · *Приказ* (Аа Форматирање (иконице), 🏷 Називи шаблона, Језик интерфејса) · *Језик одговора* (Превод на, Одговор на) · *Помоћ* (💡 Пошаљи предлог, ⇅ Распоред поља на тикету, ⚙ Админ апликације). Клик на наслов групе (▾/▸) скупља или отвара групу; затварање групе *Шаблони* сакрива и *Распоред шаблона* и листу шаблона. Избор сваког агента се памти. Картица се зове <b>📋 Šabloni odgovora</b> (поред Comments); десно на тикету, испод поља, дугме <b>📋 Отвори шаблоне одговора</b> отвара цијели панел у великом прозору преко тикета. Jira панеле апликација увијек ставља на дно десне колоне и не дозвољава ни апликацији ни администратору да их помјере. Да би био више, скупите <b>Details</b> и <b>More fields</b> (Jira то памти за сваког корисника). Да видите која се поља ријетко користе, отворите <b>⇅ Распоред поља на тикету</b> → <b>📊 Која поља се ретко користе?</b>: апликација прегледа посљедњих 200 тикета и препоручи поља за „Хиде when empty”; <b>🙈 Отвори распоред и сакриј</b> отвара страницу распореда. За више простора користите админ страницу, картицу <b>📊 Поља</b>: изаберите простор и тип тикета, па <b>Анализирај поља</b>. У великом прозору преписка (опис и све поруке) је лијево, а шаблони и одговор десно. <b>⤢ Велики прозор</b> (плави оквир) отвара панел преко тикета; <b>🗂 Поља тикета</b> приказује поља с десне стране тикета с претрагом и измјеном (текст, број, датум, листе, Labels, Components, процјена). У великом прозору: лијево преписка, у средини шаблони, десно поља; свака колона се пали и гаси. Поља су груписана као у Јири (Ваша закачена поља, Details, More fields); 📍 качи поље за вас.</li>
@@ -983,7 +1333,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Приложи фајл</span><span class="btn pri">Одговори клијенту</span><span class="btn">Додај интерну напомену</span></div>
 <div class="box info"><b>Фајлови на овом тикету</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Приложите фајлове који су већ на тикету; иду као линкови.</figcaption></figure>
-<h2 id="cnr-Cyrl-3">За администраторе</h2>
+<h2 id="cnr-Cyrl-4">За администраторе</h2>
 <h3>Шаблони</h3>
 <ul>
 <li><b>＋ Додај нови шаблон</b> и <b>✎ Измијени</b> раде и у тикету и на админ страници: назив, категорија, језик, текст, уз форматирање и Lat ⇄ Ћир.</li>
@@ -1014,12 +1364,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira администратори:</b> додатно уређују шаблоне, листе, поставке и пријеводе.</li>
 <li><b>Функције и дозволе (админ страница → 🔐):</b> сваку функцију укључите или искључите (тикет примљен, преписка, утрошено вријеме, одговор без шаблона, латиница ⇄ ћирилица, превод, прилози, распоред и анализа поља, десни панел) и изаберите Jira групе за: коришћење апликације, управљање шаблонима и листама на тикету, упис времена, алате за поља. Без изабране групе = подразумијевано (пише у пољу). Jira администратори увијек имају све. Подразумијевано је све укључено.</li>
 </ul>
-<h2 id="cnr-Cyrl-4">Језици</h2>
+<h2 id="cnr-Cyrl-5">Језици</h2>
 <ul>
 <li><b>Интерфејс:</b> црногорски, српски, босански, узбечки, казашки и азербејџански (сваки латиницом и ћирилицом), македонски, енглески.</li>
 <li><b>Шаблони и пријевод:</b> црногорски, српски, босански, узбечки, казашки и азербејџански на латиници и ћирилици, и још 19 језика, међу њима хрватски, словеначки, македонски, енглески, њемачки, турски и руски.</li>
 </ul>
-<h2 id="cnr-Cyrl-5">Приватност и безбједност</h2>
+<h2 id="cnr-Cyrl-6">Приватност и безбједност</h2>
 <ul>
 <li>Апликација ради у потпуности на Atlassian платформи (Runs on Atlassian). Подаци се чувају у Forge складишту ваше странице.</li>
 <li>Пријевод користи Atlassian Forge AI. Текст не напушта Atlassian.</li>
@@ -1033,9 +1383,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#hr-1">Brzi početak</a><a href="#hr-2">Za agente</a><a href="#hr-3">Za administratore</a><a href="#hr-4">Jezici</a><a href="#hr-5">Privatnost i sigurnost</a><a href="#hr-legend">Legenda</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Novi, progresivni pristup predlošcima odgovora</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#hr-1">Značajke</a><a href="#hr-2">Brzi početak</a><a href="#hr-3">Za agente</a><a href="#hr-4">Za administratore</a><a href="#hr-5">Jezici</a><a href="#hr-6">Privatnost i sigurnost</a><a href="#hr-legend">Legenda</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Novi, progresivni pristup predlošcima odgovora</h3>
 <p>Predlošci odgovora za Jira Service Management na više jezika i pisama. Jednim klikom umetnite gotov odgovor, preslovite ga latinica ⇄ ćirilica ili ga prevedite, i pošaljite klijentu. <b>Sve se može uključiti ili isključiti</b>, pa svaki tim prilagodi aplikaciju svojim potrebama.</p>
-<h2 id="hr-1">Brzi početak</h2>
+<h2 id="hr-1">Značajke</h2>
+<p>Sve što aplikacija radi, grupirano po poslu u kojem vam pomaže.</p>
+<h3>✨ Predlošci koji se sami popunjavaju · Poboljšano</h3>
+<p>Odgovor napišete jednom, a tiket popuni pojedinosti, pa nitko ne prepisuje brojeve predmeta i statuse ručno.</p>
+<ul>
+<li>Fiksna polja: <code>{polje:Broj predmeta}</code> automatski se popuni iz tiketa.</li>
+<li>Promjenjiva polja: <code>{izbor:Statusi predmeta}</code> pri umetanju nudi popis, npr. Zaprimljeno, U obradi, Riješeno.</li>
+<li>Ako polje nedostaje, pretražite sva polja tiketa i zapamtite pravo za sve predloške.</li>
+<li>Predlošci po kategorijama, jedan klik, najkorišteniji prvi.</li>
+</ul>
+<h3>🌐 Odgovor na jeziku kupca · Novo</h3>
+<p>Odgovorite na bilo kojem jeziku bez napuštanja tiketa, čak i na onom koji ne znate.</p>
+<ul>
+<li>Verzija svakog predloška za svaki jezik; prava se bira prema polju jezika kupca.</li>
+<li>Prevedite bilo koji odgovor pomoću Atlassian Forge AI, koji ostaje unutar Atlassiana.</li>
+<li>Ispravci agenata se pamte, a administratori vode pojmovnik.</li>
+<li>Koristite bilo koju kombinaciju jezika ili jednojezični način ako vam treba samo jedan.</li>
+</ul>
+<h3>🔤 Dva pisma, jedan klik · Novo</h3>
+<p>Za srpski i druge jezike koji se pišu i latinicom i ćirilicom.</p>
+<ul>
+<li>Prebacite odabir ili cijeli odgovor između latinice i ćirilice; poveznice, e-adrese i brojevi predmeta ostaju netaknuti.</li>
+<li>Tipkajte ćirilicu, grčki, gruzijski ili armenski na običnoj latiničnoj tipkovnici gumbom ⌨.</li>
+<li>Administratori biraju koje su tipkovnice na gumbu ⌨.</li>
+<li>Nazivi predložaka mogu biti latinicom, ćirilicom ili na drugom jeziku.</li>
+</ul>
+<h3>🖥️ Radni prostor po vašoj mjeri · Novo</h3>
+<p>Sve za jedan tiket na jednom zaslonu, raspoređeno kako vam odgovara.</p>
+<ul>
+<li>Veliki prozor s razgovorom, predlošcima i poljima tiketa jedno uz drugo.</li>
+<li>Širi ili uži stupci te jedan klizač ili klizač po stupcu.</li>
+<li>Pregled i uređivanje polja tiketa, popunjena ili prazna, i vaša polja prikvačena na vrh.</li>
+<li>Razgovor od najstarijeg ili najnovijeg, ili samo zadnja poruka.</li>
+</ul>
+<h3>⚡ Manje klikova za administratore · Novo</h3>
+<p>Iz tiketa ravno na postavku koja vam treba.</p>
+<ul>
+<li>Jednim klikom na stranicu postavki aplikacije.</li>
+<li>Otvorite raspored polja (work item layout) da prikažete ili sakrijete polja.</li>
+<li>Pogledajte koja se polja rijetko popunjavaju u zadnjih 200 tiketa pa ih sakrijte.</li>
+<li>Pošaljite prijedlog ili prijavite pogrešku iz aplikacije.</li>
+</ul>
+<h3>🛡️ Kontrola za administratore · Poboljšano</h3>
+<p>Aplikacija se prilagođava timu, a ne obrnuto.</p>
+<ul>
+<li>Uključite ili isključite bilo koju značajku za sve.</li>
+<li>Po Jira grupama odredite tko koristi aplikaciju, upravlja predlošcima, upisuje vrijeme i koristi alate za polja.</li>
+<li>Predlošci, popisi i postavke polja vrijede za sve projekte ili samo za neke.</li>
+<li>Uvoz iz Canned Responses Pro, JSON ili CSV te izvoz svega natrag.</li>
+</ul>
+<h2 id="hr-2">Brzi početak</h2>
 <ol>
 <li>Jira administrator otvara <b>Apps → Progressive Canned Responses</b> i dodaje predloške (ili ih uvozi iz Canned Responses Pro, JSON ili CSV). Najprije, na vrhu admin stranice, odabere način rada: <b>🔤 Jedan jezik</b> (čista aplikacija na jednom jeziku: engleski, njemački, japanski ili bilo koji drugi; bez odabira jezika, pisma i prijevoda) ili <b>🌐 Više jezika</b> (sve opcije). Može se promijeniti bilo kada.</li>
 <li>Agent otvara tiket i u dijelu <b>Activity</b> bira karticu <b>📋 Canned Responses</b>.</li>
@@ -1043,7 +1443,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>Po potrebi: odaberite vrijednost s popisa, preslovite ili prevedite tekst.</li>
 <li><b>Odgovori klijentu</b> ili <b>Dodaj internu napomenu</b>.</li>
 </ol>
-<h2 id="hr-2">Za agente</h2>
+<h2 id="hr-3">Za agente</h2>
 <h3>Odabir predloška</h3>
 <ul>
 <li><b>Gornji red, po skupinama (sve je uvijek vidljivo):</b> *Predlošci* (＋ Dodaj novi predložak, pretraživanje, ▴ Sakrij popis predložaka, ⊘ Isključeni predlošci, 🗑 Izbriši predloške) · *Raspored predložaka* (↕ Poredaj: najčešći prvo / abecedno / moj redoslijed, ✥ Ručno pomakni predloške) · *Prikaz* (Aa Oblikovanje (ikone), 🏷 Nazivi predložaka, Jezik sučelja) · *Jezik odgovora* (Prijevod na, Odgovor na) · *Pomoć* (💡 Pošalji prijedlog, ⇅ Raspored polja na tiketu, ⚙ Admin aplikacije). Klik na naslov grupe (▾/▸) skuplja ili otvara grupu; zatvaranje grupe *Predlošci* skriva i *Raspored predložaka* i popis predložaka. Izbor svakog agenta se pamti. Kartica se zove <b>📋 Šabloni odgovora</b> (pokraj Comments); desno na tiketu, ispod polja, gumb <b>📋 Otvori šablone odgovora</b> otvara cijeli panel u velikom prozoru preko tiketa. Jira panele aplikacija uvijek stavlja na dno desnog stupca i ne dopušta ni aplikaciji ni administratoru da ih pomaknu. Da bi bio više, skupite <b>Details</b> i <b>More fields</b> (Jira to pamti za svakog korisnika). Da vidite koja se polja rijetko koriste, otvorite <b>⇅ Raspored polja na tiketu</b> → <b>📊 Koja polja se retko koriste?</b>: aplikacija pregleda zadnjih 200 tiketa i preporuči polja za „Hide when empty”; <b>🙈 Otvori raspored i sakrij</b> otvara stranicu rasporeda. Za više prostora koristite admin stranicu, karticu <b>📊 Polja</b>: odaberite prostor i tip tiketa, pa <b>Analiziraj polja</b>. U velikom prozoru prepiska (opis i sve poruke) je lijevo, a predlošci i odgovor desno. <b>⤢ Veliki prozor</b> (plavi okvir) otvara panel preko tiketa; <b>🗂 Polja tiketa</b> prikazuje polja s desne strane tiketa s pretraživanjem i izmjenom (tekst, broj, datum, popisi, Labels, Components, procjena). U velikom prozoru: lijevo prepiska, u sredini predlošci, desno polja; svaki se stupac pali i gasi. Polja su grupirana kao u Jiri (Vaša zakačena polja, Details, More fields); 📍 prikvačuje polje za vas.</li>
@@ -1112,7 +1512,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Attach file</span><span class="btn pri">Reply to customer</span><span class="btn">Add internal note</span></div>
 <div class="box info"><b>Files on this ticket</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Resolved</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Priložite datoteke koje su već na tiketu; šalju se kao poveznice.</figcaption></figure>
-<h2 id="hr-3">Za administratore</h2>
+<h2 id="hr-4">Za administratore</h2>
 <h3>Predlošci</h3>
 <ul>
 <li><b>＋ Dodaj novi predložak</b> i <b>✎ Uredi</b> rade i u tiketu i na administratorskoj stranici: naziv, kategorija, jezik, tekst, uz oblikovanje i Lat ⇄ Ћир.</li>
@@ -1143,12 +1543,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira administratori:</b> dodatno uređuju predloške, popise, postavke i prijevode.</li>
 <li><b>Funkcije i dozvole (admin stranica → 🔐):</b> svaku funkciju uključite ili isključite (tiket primljen, prepiska, utrošeno vrijeme, odgovor bez predloška, latinica ⇄ ćirilica, prijevod, privitci, raspored i analiza polja, desni panel) i odaberite Jira grupe za: korištenje aplikacije, upravljanje predlošcima i popisima na tiketu, upis vremena, alate za polja. Bez odabrane grupe = zadano (piše u polju). Jira administratori uvijek imaju sve. Zadano je sve uključeno.</li>
 </ul>
-<h2 id="hr-4">Jezici</h2>
+<h2 id="hr-5">Jezici</h2>
 <ul>
 <li><b>Sučelje:</b> engleski, srpski, bosanski, crnogorski, uzbečki, kazaški i azerbajdžanski (svaki latinicom i ćirilicom), makedonski.</li>
 <li><b>Predlošci i prijevod:</b> srpski, bosanski, crnogorski, uzbečki, kazaški i azerbajdžanski na latinici i ćirilici te još 19 jezika, među njima hrvatski, slovenski, makedonski, engleski, njemački, talijanski i ruski.</li>
 </ul>
-<h2 id="hr-5">Privatnost i sigurnost</h2>
+<h2 id="hr-6">Privatnost i sigurnost</h2>
 <ul>
 <li>Aplikacija radi u potpunosti na platformi Atlassian (Runs on Atlassian). Podaci se čuvaju u Forge pohrani vaše stranice.</li>
 <li>Prijevod koristi Atlassian Forge AI. Tekst ne napušta Atlassian.</li>
@@ -1162,9 +1562,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#mk-1">Брз почеток</a><a href="#mk-2">За агенти</a><a href="#mk-3">За администратори</a><a href="#mk-4">Јазици</a><a href="#mk-5">Приватност и безбедност</a><a href="#mk-legend">Легенда</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Нов, прогресивен пристап кон шаблоните за одговор</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#mk-1">Функции</a><a href="#mk-2">Брз почеток</a><a href="#mk-3">За агенти</a><a href="#mk-4">За администратори</a><a href="#mk-5">Јазици</a><a href="#mk-6">Приватност и безбедност</a><a href="#mk-legend">Легенда</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Нов, прогресивен пристап кон шаблоните за одговор</h3>
 <p>Шаблони за одговори за Jira Service Management на повеќе јазици и писма. Со еден клик вметнете готов одговор, пресловете го латиница ⇄ кирилица или преведете го и испратете го на клиентот. <b>Сè може да се вклучи или исклучи</b>, па секој тим ја прилагодува апликацијата на своите потреби.</p>
-<h2 id="mk-1">Брз почеток</h2>
+<h2 id="mk-1">Функции</h2>
+<p>Сè што прави апликацијата, групирано според работата во која ви помага.</p>
+<h3>✨ Шаблони што сами се пополнуваат · Подобрено</h3>
+<p>Одговорот го пишувате еднаш, а тикетот ги пополнува деталите, па никој не препишува броеви на предмети и статуси рачно.</p>
+<ul>
+<li>Фиксни полиња: <code>{polje:Број на предмет}</code> автоматски се пополнува од тикетот.</li>
+<li>Променливи полиња: <code>{izbor:Статуси на предмет}</code> при вметнување нуди листа, на пр. Примено, Во работа, Решено.</li>
+<li>Ако полето недостасува, пребарајте ги сите полиња на тикетот и запаметете го вистинското за сите шаблони.</li>
+<li>Шаблони по категории, еден клик, најкористените први.</li>
+</ul>
+<h3>🌐 Одговор на јазикот на клиентот · Ново</h3>
+<p>Одговорете на кој било јазик без да го напуштите тикетот, дури и на јазик што не го знаете.</p>
+<ul>
+<li>Верзија на секој шаблон за секој јазик; вистинската се избира според полето за јазик на клиентот.</li>
+<li>Преведете кој било одговор со Atlassian Forge AI, што останува во Atlassian.</li>
+<li>Исправките на агентите се паметат, а администраторите водат речник.</li>
+<li>Користете која било комбинација на јазици или еднојазичен режим ако ви треба само еден.</li>
+</ul>
+<h3>🔤 Две писма, еден клик · Ново</h3>
+<p>За српски, македонски и други јазици што се пишуваат и на латиница и на кирилица.</p>
+<ul>
+<li>Префрлете избор или цел одговор меѓу латиница и кирилица; линковите, е-адресите и броевите на предмети остануваат недопрени.</li>
+<li>Пишувајте кирилица, грчки, грузиски или ерменски на обична латинична тастатура со копчето ⌨.</li>
+<li>Администраторите избираат кои тастатури се на копчето ⌨.</li>
+<li>Имињата на шаблоните можат да бидат на латиница, кирилица или друг јазик.</li>
+</ul>
+<h3>🖥️ Работен простор по ваша мерка · Ново</h3>
+<p>Сè за еден тикет на еден екран, распоредено како што ви одговара.</p>
+<ul>
+<li>Голем прозорец со разговор, шаблони и полиња на тикетот еден до друг.</li>
+<li>Пошироки или потесни колони и еден лизгач или лизгач по колона.</li>
+<li>Преглед и уредување на полињата, пополнети или празни, и ваши полиња закачени на врвот.</li>
+<li>Разговор од најстарата или најновата порака, или само последната.</li>
+</ul>
+<h3>⚡ Помалку кликови за администраторите · Ново</h3>
+<p>Од тикетот директно до поставката што ви треба.</p>
+<ul>
+<li>Со еден клик до страницата за поставки на апликацијата.</li>
+<li>Отворете го распоредот на полиња (work item layout) за да прикажете или скриете полиња.</li>
+<li>Видете кои полиња ретко се пополнуваат во последните 200 тикети, па скријте ги.</li>
+<li>Испратете предлог или пријавете грешка од апликацијата.</li>
+</ul>
+<h3>🛡️ Контрола за администраторите · Подобрено</h3>
+<p>Апликацијата се прилагодува на тимот, а не обратно.</p>
+<ul>
+<li>Вклучете или исклучете која било функција за сите.</li>
+<li>По Jira групи одредете кој ја користи апликацијата, управува со шаблони, запишува време и користи алатки за полиња.</li>
+<li>Шаблоните, листите и поставките на полиња важат за сите проекти или само за некои.</li>
+<li>Увоз од Canned Responses Pro, JSON или CSV и извоз на сè назад.</li>
+</ul>
+<h2 id="mk-2">Брз почеток</h2>
 <ol>
 <li>Jira администраторот отвора <b>Apps → Progressive Canned Responses</b> и додава шаблони (или ги увезува од Canned Responses Pro, JSON или CSV). Прво, на врвот од админ страницата, избира режим: <b>🔤 Еден јазик</b> (чиста апликација на еден јазик: англиски, германски, јапонски или кој било друг; без избор на јазик, писмо и превод) или <b>🌐 Повеќе јазици</b> (сите опции). Може да се смени кога сакате.</li>
 <li>Агентот отвора тикет и во делот <b>Activity</b> го избира јазичето <b>📋 Canned Responses</b>.</li>
@@ -1172,7 +1622,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>По потреба: изберете вредност од листа, пресловете или преведете го текстот.</li>
 <li><b>Одговори на клиентот</b> или <b>Додај внатрешна белешка</b>.</li>
 </ol>
-<h2 id="mk-2">За агенти</h2>
+<h2 id="mk-3">За агенти</h2>
 <h3>Избор на шаблон</h3>
 <ul>
 <li><b>Горниот ред, по групи (сè е секогаш видливо):</b> *Шаблони* (＋ Додај нов шаблон, пребарување, ▴ Скриј ја листата шаблони, ⊘ Исклучени шаблони, 🗑 Избриши шаблони) · *Распоред на шаблони* (↕ Подреди: најчестите прво / азбучно / мој редослед, ✥ Рачно помести шаблони) · *Приказ* (Aa Форматирање (иконки), 🏷 Називи на шаблони, Јазик на интерфејсот) · *Јазик на одговор* (Превод на, Одговор на) · *Помош* (💡 Испрати предлог, ⇅ Распоред на полиња на тикетот, ⚙ Админ на апликацијата). Клик на насловот на групата (▾/▸) ја собира или отвора групата; затворањето на *Шаблони* ги крие и *Распоред на шаблони* и листата шаблони. Изборот на секој агент се памти. Картичката се вика <b>📋 Šabloni odgovora</b> (до Comments); десно на тикетот, под полињата, копчето <b>📋 Отвори шаблони за одговор</b> го отвора целиот панел во голем прозорец над тикетот. Jira ги става панелите на апликациите секогаш на дното на десната колона и не дозволува ни апликацијата ни администраторот да ги поместат. За да биде повисоко, соберете ги <b>Details</b> и <b>More fields</b> (Jira го памти тоа за секој корисник). За да видите кои полиња ретко се користат, отворете <b>⇅ Распоред на полињата</b> → <b>📊 Кои полиња ретко се користат?</b>: апликацијата ги прегледува последните 200 тикети и препорачува полиња за „Hide when empty“; <b>🙈 Отвори распоред и скриј</b> ја отвора страницата за распоред. За повеќе простори користете ја админ страницата, картичка <b>📊 Полиња</b>: изберете простор и тип на тикет, па <b>Анализирај полиња</b>. Во големиот прозорец преписката (опис и сите пораки) е лево, а шаблоните и одговорот десно. <b>⤢ Голем прозорец</b> (сина рамка) го отвора панелот над тикетот; <b>🗂 Полиња на тикетот</b> ги прикажува полињата од десната страна со пребарување и измена (текст, број, датум, листи, Labels, Components, проценка). Во големиот прозорец: лево преписка, во средина шаблони, десно полиња; секоја колона се вклучува и исклучува. Полињата се групирани како во Jira (Ваши закачени полиња, Details, More fields); 📍 закачува поле за вас.</li>
@@ -1241,7 +1691,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Прикачи датотека</span><span class="btn pri">Одговори на клиентот</span><span class="btn">Додај интерна белешка</span></div>
 <div class="box info"><b>Датотеки на овој тикет</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Решен</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Прикачете датотеки што се веќе на тикетот; одат како линкови.</figcaption></figure>
-<h2 id="mk-3">За администратори</h2>
+<h2 id="mk-4">За администратори</h2>
 <h3>Шаблони</h3>
 <ul>
 <li><b>＋ Додај нов шаблон</b> и <b>✎ Измени</b> работат и во тикетот и на админ страницата: назив, категорија, јазик, текст, со форматирање и Lat ⇄ Кир.</li>
@@ -1272,12 +1722,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira администратори:</b> дополнително уредуваат шаблони, листи, поставки и преводи.</li>
 <li><b>Функции и дозволи (админ страница → 🔐):</b> секоја функција вклучете ја или исклучете ја (тикетот примен, преписка, потрошено време, одговор без шаблон, латиница ⇄ кирилица, превод, прилози, распоред и анализа на полиња, десен панел) и изберете Jira групи за: користење на апликацијата, управување со шаблони и листи на тикетот, внес на време, алатки за полиња. Без избрана група = стандардно (пишува во полето). Jira администраторите секогаш имаат сè. Стандардно сè е вклучено.</li>
 </ul>
-<h2 id="mk-4">Јазици</h2>
+<h2 id="mk-5">Јазици</h2>
 <ul>
 <li><b>Интерфејс:</b> српски, босански, црногорски, узбечки, казашки и азербејџански (секој на латиница и кирилица), македонски, англиски.</li>
 <li><b>Шаблони и превод:</b> српски, босански, црногорски, узбечки, казашки и азербејџански на латиница и кирилица и уште 20 јазици (македонски, хрватски, словенечки, англиски, германски, француски, италијански, шпански, унгарски, албански, романски, бугарски, руски, украински, полски, чешки, словачки, турски, грчки).</li>
 </ul>
-<h2 id="mk-5">Приватност и безбедност</h2>
+<h2 id="mk-6">Приватност и безбедност</h2>
 <ul>
 <li>Апликацијата работи целосно на платформата на Atlassian (Runs on Atlassian). Податоците се чуваат во Forge складиштето на вашиот сајт.</li>
 <li>Преводот користи Atlassian Forge AI. Текстот не излегува од Atlassian.</li>
@@ -1291,9 +1741,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#sl-1">Hiter začetek</a><a href="#sl-2">Za agente</a><a href="#sl-3">Za skrbnike</a><a href="#sl-4">Jeziki</a><a href="#sl-5">Zasebnost in varnost</a><a href="#sl-legend">Legenda</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Nov, progresiven pristop k predlogam odgovorov</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#sl-1">Funkcije</a><a href="#sl-2">Hiter začetek</a><a href="#sl-3">Za agente</a><a href="#sl-4">Za skrbnike</a><a href="#sl-5">Jeziki</a><a href="#sl-6">Zasebnost in varnost</a><a href="#sl-legend">Legenda</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Nov, progresiven pristop k predlogam odgovorov</h3>
 <p>Predloge odgovorov za Jira Service Management v več jezikih in pisavah. Z enim klikom vstavite pripravljen odgovor, ga prečrkujte latinica ⇄ cirilica ali prevedite in pošljite stranki. <b>Vse je mogoče vklopiti ali izklopiti</b>, tako da vsaka ekipa aplikacijo prilagodi svojim potrebam.</p>
-<h2 id="sl-1">Hiter začetek</h2>
+<h2 id="sl-1">Funkcije</h2>
+<p>Vse, kar aplikacija naredi, razvrščeno po delu, pri katerem vam pomaga.</p>
+<h3>✨ Predloge, ki se izpolnijo same · Izboljšano</h3>
+<p>Odgovor napišete enkrat, podrobnosti pa izpolni zahtevek, zato nihče ne prepisuje številk zadev in statusov ročno.</p>
+<ul>
+<li>Stalna polja: <code>{polje:Številka zadeve}</code> se samodejno izpolni iz zahtevka.</li>
+<li>Spremenljiva polja: <code>{izbor:Statusi zadev}</code> ob vstavljanju ponudi seznam, npr. Prejeto, V obdelavi, Rešeno.</li>
+<li>Če polje manjka, preiščite vsa polja zahtevka in si zapomnite pravo za vse predloge.</li>
+<li>Predloge po kategorijah, en klik, najbolj uporabljene najprej.</li>
+</ul>
+<h3>🌐 Odgovor v jeziku stranke · Novo</h3>
+<p>Odgovorite v katerem koli jeziku, ne da bi zapustili zahtevek, tudi v jeziku, ki ga ne znate.</p>
+<ul>
+<li>Različica vsake predloge za vsak jezik; prava se izbere po polju jezika stranke.</li>
+<li>Prevedite kateri koli odgovor z Atlassian Forge AI, ki ostane znotraj Atlassiana.</li>
+<li>Popravki agentov se zapomnijo, skrbniki pa vodijo slovar izrazov.</li>
+<li>Uporabite katero koli kombinacijo jezikov ali enojezični način, če potrebujete samo enega.</li>
+</ul>
+<h3>🔤 Dve pisavi, en klik · Novo</h3>
+<p>Za srbščino in druge jezike, ki se pišejo v latinici in cirilici.</p>
+<ul>
+<li>Preklopite izbor ali cel odgovor med latinico in cirilico; povezave, e-naslovi in številke zadev ostanejo nedotaknjeni.</li>
+<li>Tipkajte cirilico, grščino, gruzinščino ali armenščino na navadni latinični tipkovnici z gumbom ⌨.</li>
+<li>Skrbniki izberejo, katere tipkovnice so na gumbu ⌨.</li>
+<li>Imena predlog so lahko v latinici, cirilici ali drugem jeziku.</li>
+</ul>
+<h3>🖥️ Delovni prostor po vaši meri · Novo</h3>
+<p>Vse za en zahtevek na enem zaslonu, razporejeno po vaše.</p>
+<ul>
+<li>Veliko okno s pogovorom, predlogami in polji zahtevka drug ob drugem.</li>
+<li>Širši ali ožji stolpci ter en drsnik ali drsnik za vsak stolpec.</li>
+<li>Ogled in urejanje polj zahtevka, izpolnjenih ali praznih, in vaša polja pripeta na vrh.</li>
+<li>Pogovor od najstarejšega ali najnovejšega ali samo zadnje sporočilo.</li>
+</ul>
+<h3>⚡ Manj klikov za skrbnike · Novo</h3>
+<p>Iz zahtevka naravnost do nastavitve, ki jo potrebujete.</p>
+<ul>
+<li>Z enim klikom na stran z nastavitvami aplikacije.</li>
+<li>Odprite razporeditev polj (work item layout), da prikažete ali skrijete polja.</li>
+<li>Oglejte si, katera polja so redko izpolnjena v zadnjih 200 zahtevkih, in jih skrijte.</li>
+<li>Iz aplikacije pošljite predlog ali prijavite napako.</li>
+</ul>
+<h3>🛡️ Nadzor za skrbnike · Izboljšano</h3>
+<p>Aplikacija se prilagodi ekipi, ne obratno.</p>
+<ul>
+<li>Vklopite ali izklopite katero koli funkcijo za vse.</li>
+<li>Po skupinah Jire določite, kdo uporablja aplikacijo, upravlja predloge, beleži čas in uporablja orodja za polja.</li>
+<li>Predloge, seznami in nastavitve polj veljajo za vse projekte ali samo za nekatere.</li>
+<li>Uvoz iz Canned Responses Pro, JSON ali CSV ter izvoz vsega nazaj.</li>
+</ul>
+<h2 id="sl-2">Hiter začetek</h2>
 <ol>
 <li>Skrbnik Jire odpre <b>Apps → Progressive Canned Responses</b> in doda predloge (ali jih uvozi iz Canned Responses Pro, JSON ali CSV). Najprej na vrhu skrbniške strani izbere način: <b>🔤 En jezik</b> (čista aplikacija v enem jeziku: angleščina, nemščina, japonščina ali kateri koli drug; brez izbire jezika, pisave in prevoda) ali <b>🌐 Več jezikov</b> (vse možnosti). Spremenite ga lahko kadar koli.</li>
 <li>Agent odpre zahtevek in v razdelku <b>Activity</b> izbere zavihek <b>📋 Canned Responses</b>.</li>
@@ -1301,7 +1801,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>Po potrebi: izberite vrednost s seznama, prečrkujte ali prevedite besedilo.</li>
 <li><b>Odgovori stranki</b> ali <b>Dodaj interno opombo</b>.</li>
 </ol>
-<h2 id="sl-2">Za agente</h2>
+<h2 id="sl-3">Za agente</h2>
 <h3>Izbira predloge</h3>
 <ul>
 <li><b>Zgornja vrstica, po skupinah (vse je vedno vidno):</b> *Predloge* (＋ Dodaj novo predlogo, iskanje, ▴ Skrij seznam predlog, ⊘ Izklopljene predloge, 🗑 Izbriši predloge) · *Razvrstitev predlog* (↕ Razvrsti: najpogostejše najprej / po abecedi / moj vrstni red, ✥ Ročno premakni predloge) · *Prikaz* (Aa Oblikovanje (ikone), 🏷 Imena predlog, Jezik vmesnika) · *Jezik odgovora* (Prevod v, Odgovor v) · *Pomoč* (💡 Pošlji predlog, ⇅ Razporeditev polj zahtevka, ⚙ Skrbništvo aplikacije). Klik na naslov skupine (▾/▸) jo skrči ali razširi; zaprtje skupine *Predloge* skrije tudi *Vrstni red predlog* in seznam predlog. Izbira vsakega agenta se zapomni. Zavihek se imenuje <b>📋 Šabloni odgovora</b> (poleg Comments); desno na zahtevku, pod polji, gumb <b>📋 Open canned responses</b> odpre celoten panel v velikem oknu nad zahtevkom. Jira panele aplikacij vedno postavi na dno desnega stolpca in jih ni mogoče premakniti. Da bo višje, skrčite <b>Details</b> in <b>More fields</b> (Jira si to zapomni za vsakega uporabnika). Katera polja se redko uporabljajo: <b>⇅ Work item layout</b> → <b>📊 Which fields are rarely used?</b> – aplikacija pregleda zadnjih 200 zahtevkov in priporoči polja za „Hide when empty“; <b>🙈 Open layout and hide</b> odpre stran postavitve. Za več prostorov uporabite skrbniško stran, zavihek <b>📊 Fields</b>: izberite prostor in vrsto, nato <b>Analyse fields</b>. V velikem oknu je pogovor (opis in vsa sporočila) levo, predloge in odgovor pa desno. <b>⤢ Large window</b> odpre panel nad zahtevkom; <b>🗂 Ticket fields</b> prikaže polja z desne strani z iskanjem in urejanjem (besedilo, število, datum, seznami, Labels, Components, ocena). V velikem oknu: pogovor levo, predloge v sredini, polja desno; vsak stolpec se vklopi in izklopi. Polja so razvrščena kot v Jiri (Your pinned fields, Details, More fields); 📍 pripne polje zase.</li>
@@ -1370,7 +1870,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Attach file</span><span class="btn pri">Reply to customer</span><span class="btn">Add internal note</span></div>
 <div class="box info"><b>Files on this ticket</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Resolved</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Priložite datoteke, ki so že na zahtevku; gredo kot povezave.</figcaption></figure>
-<h2 id="sl-3">Za skrbnike</h2>
+<h2 id="sl-4">Za skrbnike</h2>
 <h3>Predloge</h3>
 <ul>
 <li><b>＋ Dodaj novo predlogo</b> in <b>✎ Uredi</b> delujeta v zahtevku in na skrbniški strani: ime, kategorija, jezik, besedilo, z oblikovanjem in Lat ⇄ Ћир.</li>
@@ -1401,12 +1901,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Skrbniki Jire:</b> dodatno urejajo predloge, sezname, nastavitve in prevode.</li>
 <li><b>Features &amp; permissions (skrbniška stran → 🔐):</b> vsako funkcijo vklopite ali izklopite in izberite Jira skupine za: uporabo aplikacije, upravljanje predlog in seznamov v zahtevku, beleženje časa, orodja za polja. Brez skupine = privzeto. Jira skrbniki imajo vedno vse. Privzeto je vse vklopljeno.</li>
 </ul>
-<h2 id="sl-4">Jeziki</h2>
+<h2 id="sl-5">Jeziki</h2>
 <ul>
 <li><b>Vmesnik:</b> angleščina, srbščina, bosanščina, črnogorščina, uzbeščina, kazaščina in azerbajdžanščina (vsak v latinici in cirilici), makedonščina.</li>
 <li><b>Predloge in prevod:</b> srbščina, bosanščina, črnogorščina, uzbeščina, kazaščina in azerbajdžanščina v latinici in cirilici ter še 19 jezikov, med njimi slovenščina, hrvaščina, angleščina, nemščina in italijanščina.</li>
 </ul>
-<h2 id="sl-5">Zasebnost in varnost</h2>
+<h2 id="sl-6">Zasebnost in varnost</h2>
 <ul>
 <li>Aplikacija v celoti deluje na platformi Atlassian (Runs on Atlassian). Podatki so shranjeni v shrambi Forge vašega spletnega mesta.</li>
 <li>Prevod uporablja Atlassian Forge AI. Besedilo ne zapusti Atlassiana.</li>
@@ -1420,9 +1920,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#bg-1">Бърз старт</a><a href="#bg-2">За агенти</a><a href="#bg-3">За администратори</a><a href="#bg-4">Езици</a><a href="#bg-5">Поверителност и сигурност</a><a href="#bg-legend">Легенда</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Нов, прогресивен подход към шаблоните за отговор</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#bg-1">Функции</a><a href="#bg-2">Бърз старт</a><a href="#bg-3">За агенти</a><a href="#bg-4">За администратори</a><a href="#bg-5">Езици</a><a href="#bg-6">Поверителност и сигурност</a><a href="#bg-legend">Легенда</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Нов, прогресивен подход към шаблоните за отговор</h3>
 <p>Шаблони за отговори за Jira Service Management на много езици и писмености. С едно щракване вмъкнете готов отговор, транслитерирайте го латиница ⇄ кирилица или го преведете и го изпратете на клиента. <b>Всичко може да се включва и изключва</b>, така че всеки екип да нагласи приложението според нуждите си.</p>
-<h2 id="bg-1">Бърз старт</h2>
+<h2 id="bg-1">Функции</h2>
+<p>Всичко, което приложението прави, групирано по задачата, в която помага.</p>
+<h3>✨ Шаблони, които се попълват сами · Подобрено</h3>
+<p>Пишете отговора веднъж, а тикетът попълва подробностите, така че никой не преписва номера на преписки и статуси ръчно.</p>
+<ul>
+<li>Фиксирани полета: <code>{polje:Номер на преписка}</code> се попълва автоматично от тикета.</li>
+<li>Променливи полета: <code>{izbor:Статуси на преписка}</code> при вмъкване предлага списък, напр. Получено, В процес, Решено.</li>
+<li>Ако поле липсва, потърсете във всички полета на тикета и запомнете правилното за всички шаблони.</li>
+<li>Шаблони по категории, с едно щракване, най-използваните първи.</li>
+</ul>
+<h3>🌐 Отговор на езика на клиента · Ново</h3>
+<p>Отговаряйте на всеки език, без да напускате тикета, дори на език, който не знаете.</p>
+<ul>
+<li>Версия на всеки шаблон за всеки език; правилната се избира по полето за език на клиента.</li>
+<li>Превеждайте всеки отговор с Atlassian Forge AI, който остава в Atlassian.</li>
+<li>Корекциите на агентите се запомнят, а администраторите поддържат речник.</li>
+<li>Използвайте всяка комбинация от езици или едноезичен режим, ако ви трябва само един.</li>
+</ul>
+<h3>🔤 Две писмености, едно щракване · Ново</h3>
+<p>За сръбски и други езици, които се пишат и на латиница, и на кирилица.</p>
+<ul>
+<li>Превключвайте избран текст или целия отговор между латиница и кирилица; връзките, имейлите и номерата остават непроменени.</li>
+<li>Пишете на кирилица, гръцки, грузински или арменски с обикновена латинска клавиатура чрез бутона ⌨.</li>
+<li>Администраторите избират кои клавиатури са на бутона ⌨.</li>
+<li>Имената на шаблоните могат да са на латиница, кирилица или друг език.</li>
+</ul>
+<h3>🖥️ Работно място по ваш вкус · Ново</h3>
+<p>Всичко за един тикет на един екран, подредено както ви е удобно.</p>
+<ul>
+<li>Голям прозорец с разговор, шаблони и полета на тикета един до друг.</li>
+<li>По-широки или по-тесни колони и една лента за превъртане или по една на колона.</li>
+<li>Преглед и редакция на полетата, попълнени или празни, и ваши полета, закачени най-горе.</li>
+<li>Разговор от най-старото или най-новото съобщение, или само последното.</li>
+</ul>
+<h3>⚡ По-малко щраквания за администраторите · Ново</h3>
+<p>От тикета направо до настройката, която ви трябва.</p>
+<ul>
+<li>Страницата с настройки на приложението с едно щракване.</li>
+<li>Отворете подредбата на полетата (work item layout), за да покажете или скриете полета.</li>
+<li>Вижте кои полета рядко се попълват в последните 200 тикета и ги скрийте.</li>
+<li>Изпратете предложение или съобщете за грешка от приложението.</li>
+</ul>
+<h3>🛡️ Контрол за администраторите · Подобрено</h3>
+<p>Приложението се нагажда към екипа, а не обратното.</p>
+<ul>
+<li>Включвайте и изключвайте всяка функция за всички.</li>
+<li>По групи в Jira решете кой използва приложението, управлява шаблони, отчита време и ползва инструментите за полета.</li>
+<li>Шаблоните, списъците и настройките на полета важат за всички проекти или само за някои.</li>
+<li>Импорт от Canned Responses Pro, JSON или CSV и експорт на всичко обратно.</li>
+</ul>
+<h2 id="bg-2">Бърз старт</h2>
 <ol>
 <li>Администраторът на Jira отваря <b>Apps → Progressive Canned Responses</b> и добавя шаблони (или ги импортира от Canned Responses Pro, JSON или CSV). Първо, в горната част на админ страницата, избира режим: <b>🔤 Един език</b> (чисто приложение на един език: английски, немски, японски или друг; без избор на език, писмо и превод) или <b>🌐 Много езици</b> (всички опции). Може да се смени по всяко време.</li>
 <li>Агентът отваря тикета и в раздела <b>Activity</b> избира раздела <b>📋 Canned Responses</b>.</li>
@@ -1430,7 +1980,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>При нужда: изберете стойност от списък, транслитерирайте или преведете текста.</li>
 <li><b>Отговор до клиента</b> или <b>Добавяне на вътрешна бележка</b>.</li>
 </ol>
-<h2 id="bg-2">За агенти</h2>
+<h2 id="bg-3">За агенти</h2>
 <h3>Избор на шаблон</h3>
 <ul>
 <li><b>Горен ред, по групи (всичко винаги се вижда):</b> *Шаблони* (＋ Добави нов шаблон, търсене, ▴ Скрий списъка с шаблони, ⊘ Изключени шаблони, 🗑 Изтрий шаблони) · *Подредба на шаблоните* (↕ Подреди: най-често ползваните първо / по азбучен ред / моя ред, ✥ Ръчно премести шаблони) · *Изглед* (Aa Форматиране (икони), 🏷 Имена на шаблони, Език на интерфейса) · *Език на отговора* (Превод на, Отговор на) · *Помощ* (💡 Изпрати предложение, ⇅ Подредба на полетата в заявката, ⚙ Админ на приложението). Щракване върху заглавието на групата (▾/▸) я свива или отваря; затварянето на *Шаблони* скрива и *Подредба на шаблоните*, и списъка с шаблони. Изборът на всеки агент се запомня. Разделът се казва <b>📋 Šabloni odgovora</b> (до Comments); вдясно на тикета, под полетата, бутонът <b>📋 Open canned responses</b> отваря целия панел в голям прозорец над тикета. Jira винаги поставя панелите на приложенията в дъното на дясната колона и не позволява да се преместват. За да е по-високо, свийте <b>Details</b> и <b>More fields</b> (Jira запомня това за всеки потребител). За да видите кои полета се използват рядко: <b>⇅ Work item layout</b> → <b>📊 Which fields are rarely used?</b> – приложението проверява последните 200 тикета и препоръчва полета за „Hide when empty“; <b>🙈 Open layout and hide</b> отваря страницата с подредбата. За няколко пространства използвайте админ страницата, раздел <b>📊 Fields</b>: изберете пространство и тип, после <b>Analyse fields</b>. В големия прозорец кореспонденцията (описание и всички съобщения) е вляво, а шаблоните и отговорът – вдясно. <b>⤢ Large window</b> отваря панела върху тикета; <b>🗂 Ticket fields</b> показва полетата от дясната страна с търсене и редакция (текст, число, дата, списъци, Labels, Components, оценка). В големия прозорец: кореспонденция вляво, шаблони в средата, полета вдясно; всяка колона се включва и изключва. Полетата са групирани като в Jira (Your pinned fields, Details, More fields); 📍 закача поле за вас.</li>
@@ -1499,7 +2049,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Attach file</span><span class="btn pri">Reply to customer</span><span class="btn">Add internal note</span></div>
 <div class="box info"><b>Files on this ticket</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Resolved</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Прикачете файлове, които вече са в заявката; изпращат се като връзки.</figcaption></figure>
-<h2 id="bg-3">За администратори</h2>
+<h2 id="bg-4">За администратори</h2>
 <h3>Шаблони</h3>
 <ul>
 <li><b>＋ Добавяне на нов шаблон</b> и <b>✎ Редактиране</b> работят и в тикета, и на администраторската страница: име, категория, език, текст, с форматиране и Lat ⇄ Кир.</li>
@@ -1530,12 +2080,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Администратори на Jira:</b> допълнително управляват шаблони, списъци, настройки и преводи.</li>
 <li><b>Features &amp; permissions (админ страница → 🔐):</b> включвайте и изключвайте всяка функция и изберете Jira групи за: използване на приложението, управление на шаблони и списъци в тикета, отчитане на време, инструменти за полета. Без група = по подразбиране. Jira администраторите винаги имат всичко. По подразбиране всичко е включено.</li>
 </ul>
-<h2 id="bg-4">Езици</h2>
+<h2 id="bg-5">Езици</h2>
 <ul>
 <li><b>Интерфейс:</b> английски, сръбски, босненски, черногорски, узбекски, казахски и азербайджански (всеки на латиница и кирилица), македонски.</li>
 <li><b>Шаблони и превод:</b> сръбски, босненски, черногорски, узбекски, казахски и азербайджански на латиница и кирилица, както и още 19 езика, сред които български, македонски, английски, руски и немски.</li>
 </ul>
-<h2 id="bg-5">Поверителност и сигурност</h2>
+<h2 id="bg-6">Поверителност и сигурност</h2>
 <ul>
 <li>Приложението работи изцяло на платформата Atlassian (Runs on Atlassian). Данните се съхраняват в хранилището Forge на вашия сайт.</li>
 <li>Преводът използва Atlassian Forge AI. Текстът не напуска Atlassian.</li>
@@ -1549,9 +2099,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#sq-1">Fillimi i shpejtë</a><a href="#sq-2">Për agjentët</a><a href="#sq-3">Për administratorët</a><a href="#sq-4">Gjuhët</a><a href="#sq-5">Privatësia dhe siguria</a><a href="#sq-legend">Legjenda</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Një qasje e re, progresive ndaj përgjigjeve të gatshme</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#sq-1">Funksionet</a><a href="#sq-2">Fillimi i shpejtë</a><a href="#sq-3">Për agjentët</a><a href="#sq-4">Për administratorët</a><a href="#sq-5">Gjuhët</a><a href="#sq-6">Privatësia dhe siguria</a><a href="#sq-legend">Legjenda</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Një qasje e re, progresive ndaj përgjigjeve të gatshme</h3>
 <p>Shabllone përgjigjesh për Jira Service Management në shumë gjuhë dhe alfabete. Me një klikim futni një përgjigje të gatshme, shndërrojeni latinisht ⇄ cirilikisht ose përktheni dhe dërgojeni te klienti. <b>Gjithçka mund të ndizet ose fiket</b>, kështu që çdo ekip e përshtat aplikacionin sipas nevojave të veta.</p>
-<h2 id="sq-1">Fillimi i shpejtë</h2>
+<h2 id="sq-1">Funksionet</h2>
+<p>Gjithçka që bën aplikacioni, e grupuar sipas punës ku ju ndihmon.</p>
+<h3>✨ Shabllone që plotësohen vetë · E përmirësuar</h3>
+<p>Shkruani përgjigjen një herë dhe tiketi plotëson detajet, që askush të mos kopjojë me dorë numra çështjesh e statuse.</p>
+<ul>
+<li>Fusha fikse: <code>{polje:Numri i çështjes}</code> plotësohet automatikisht nga tiketi.</li>
+<li>Fusha të ndryshueshme: <code>{izbor:Statuset}</code> në futje ofron një listë, p.sh. Marrë, Në punë, Zgjidhur.</li>
+<li>Nëse mungon një fushë, kërkoni në të gjitha fushat e tiketit dhe mbani mend të duhurën për të gjitha shabllonet.</li>
+<li>Shabllone sipas kategorive, me një klikim, më të përdorurat të parat.</li>
+</ul>
+<h3>🌐 Përgjigjuni në gjuhën e klientit · E re</h3>
+<p>Përgjigjuni në çdo gjuhë pa dalë nga tiketi, edhe në një gjuhë që nuk e flisni.</p>
+<ul>
+<li>Një version i çdo shablloni për çdo gjuhë; i duhuri zgjidhet nga fusha e gjuhës së klientit.</li>
+<li>Përktheni çdo përgjigje me Atlassian Forge AI, që mbetet brenda Atlassian.</li>
+<li>Korrigjimet e agjentëve mbahen mend dhe administratorët mbajnë një fjalor.</li>
+<li>Përdorni çdo kombinim gjuhësh, ose modalitetin njëgjuhësh nëse ju duhet vetëm një.</li>
+</ul>
+<h3>🔤 Dy alfabete, një klikim · E re</h3>
+<p>Për serbishten dhe gjuhë të tjera që shkruhen me latinisht dhe cirilik.</p>
+<ul>
+<li>Kaloni një përzgjedhje ose gjithë përgjigjen mes latinishtes dhe cirilikut; lidhjet, e-mailet dhe numrat mbeten të paprekur.</li>
+<li>Shkruani cirilik, greqisht, gjeorgjisht ose armenisht me tastierë të zakonshme latine me butonin ⌨.</li>
+<li>Administratorët zgjedhin cilat tastiera shfaqen te butoni ⌨.</li>
+<li>Emrat e shablloneve mund të jenë në latinisht, cirilik ose gjuhë tjetër.</li>
+</ul>
+<h3>🖥️ Hapësira juaj e punës, si e doni · E re</h3>
+<p>Gjithçka për një tiket në një ekran, e renditur si ju përshtatet.</p>
+<ul>
+<li>Dritare e madhe me bisedën, shabllonet dhe fushat e tiketit krah për krah.</li>
+<li>Kolona më të gjera ose më të ngushta, dhe një shirit lëvizës ose një për kolonë.</li>
+<li>Shihni dhe ndryshoni fushat e tiketit, të plotësuara ose bosh, dhe ngjitni fushat tuaja në krye.</li>
+<li>Lexoni bisedën nga më e vjetra ose më e reja, ose vetëm mesazhin e fundit.</li>
+</ul>
+<h3>⚡ Më pak klikime për administratorët · E re</h3>
+<p>Nga tiketi drejt te cilësimi që ju duhet.</p>
+<ul>
+<li>Hapni faqen e cilësimeve të aplikacionit me një klikim.</li>
+<li>Hapni paraqitjen e fushave (work item layout) për të shfaqur ose fshehur fusha.</li>
+<li>Shihni cilat fusha plotësohen rrallë në 200 tiketat e fundit dhe fshihini.</li>
+<li>Dërgoni një sugjerim ose raportoni një gabim nga aplikacioni.</li>
+</ul>
+<h3>🛡️ Kontroll për administratorët · E përmirësuar</h3>
+<p>Aplikacioni i përshtatet ekipit, jo e kundërta.</p>
+<ul>
+<li>Aktivizoni ose çaktivizoni çdo funksion për të gjithë.</li>
+<li>Sipas grupeve të Jira vendosni kush përdor aplikacionin, menaxhon shabllonet, regjistron kohë dhe përdor mjetet e fushave.</li>
+<li>Shabllonet, listat dhe cilësimet e fushave vlejnë për të gjitha projektet ose vetëm për disa.</li>
+<li>Import nga Canned Responses Pro, JSON ose CSV, dhe eksport i gjithçkaje mbrapsht.</li>
+</ul>
+<h2 id="sq-2">Fillimi i shpejtë</h2>
 <ol>
 <li>Administratori i Jira hap <b>Apps → Progressive Canned Responses</b> dhe shton shabllone (ose i importon nga Canned Responses Pro, JSON ose CSV). Së pari, në krye të faqes së administratorit, zgjedh modalitetin: <b>🔤 Një gjuhë</b> (aplikacion i pastër në një gjuhë: anglisht, gjermanisht, japonisht ose çdo tjetër; pa zgjedhje gjuhe, shkrimi dhe përkthimi) ose <b>🌐 Shumë gjuhë</b> (të gjitha opsionet). Mund ta ndryshoni kurdo.</li>
 <li>Agjenti hap biletën dhe në seksionin <b>Activity</b> zgjedh skedën <b>📋 Canned Responses</b>.</li>
@@ -1559,7 +2159,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>Nëse duhet: zgjidhni një vlerë nga lista, shndërroni alfabetin ose përktheni tekstin.</li>
 <li><b>Përgjigju klientit</b> ose <b>Shto shënim të brendshëm</b>.</li>
 </ol>
-<h2 id="sq-2">Për agjentët</h2>
+<h2 id="sq-3">Për agjentët</h2>
 <h3>Zgjedhja e shabllonit</h3>
 <ul>
 <li><b>Rreshti i sipërm, sipas grupeve (gjithçka është gjithmonë e dukshme):</b> *Shabllonet* (＋ Shto shabllon të ri, kërkim, ▴ Fshih listën e shablloneve, ⊘ Shabllonet e fikura, 🗑 Fshi shabllonet) · *Renditja e shablloneve* (↕ Rendit: më të përdorurit së pari / sipas alfabetit / renditja ime, ✥ Lëviz shabllonet me dorë) · *Pamja* (Aa Formatimi (ikonat), 🏷 Emrat e shablloneve, Gjuha e ndërfaqes) · *Gjuha e përgjigjes* (Përkthe në, Përgjigju në) · *Ndihmë* (💡 Dërgo një sugjerim, ⇅ Renditja e fushave të biletës, ⚙ Administrimi i aplikacionit). Klikoni titullin e grupit (▾/▸) për ta mbledhur ose hapur; mbyllja e *Shabllonet* fsheh edhe *Renditjen e shablloneve* dhe listën e shablloneve. Zgjedhja e çdo agjenti ruhet. Skeda quhet <b>📋 Šabloni odgovora</b> (pranë Comments); djathtas në tiket, poshtë fushave, butoni <b>📋 Open canned responses</b> hap të gjithë panelin në një dritare të madhe mbi tiketin. Jira i vendos gjithmonë panelet e aplikacioneve në fund të kolonës së djathtë dhe nuk lejon zhvendosjen e tyre. Për ta ngritur, mblidhni <b>Details</b> dhe <b>More fields</b> (Jira e mban mend këtë për çdo përdorues). Për të parë cilat fusha përdoren rrallë: <b>⇅ Work item layout</b> → <b>📊 Which fields are rarely used?</b> – aplikacioni kontrollon 200 tiketat e fundit dhe rekomandon fusha për „Hide when empty“; <b>🙈 Open layout and hide</b> hap faqen e paraqitjes. Për disa hapësira përdorni faqen e administrimit, skedën <b>📊 Fields</b>: zgjidhni hapësirën dhe llojin, pastaj <b>Analyse fields</b>. Në dritaren e madhe biseda (përshkrimi dhe të gjitha mesazhet) është majtas, ndërsa shabllonet dhe përgjigjja djathtas. <b>⤢ Large window</b> hap panelin mbi tiketin; <b>🗂 Ticket fields</b> shfaq fushat nga ana e djathtë me kërkim dhe redaktim (tekst, numër, datë, lista, Labels, Components, vlerësim). Në dritaren e madhe: biseda majtas, shabllonet në mes, fushat djathtas; çdo kolonë ndizet dhe fiket. Fushat janë grupuar si në Jira (Your pinned fields, Details, More fields); 📍 fikson një fushë për ju.</li>
@@ -1628,7 +2228,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Attach file</span><span class="btn pri">Reply to customer</span><span class="btn">Add internal note</span></div>
 <div class="box info"><b>Files on this ticket</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Resolved</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Bashkëngjitni skedarë që janë tashmë në biletë; dërgohen si lidhje.</figcaption></figure>
-<h2 id="sq-3">Për administratorët</h2>
+<h2 id="sq-4">Për administratorët</h2>
 <h3>Shabllonet</h3>
 <ul>
 <li><b>＋ Shto shabllon të ri</b> dhe <b>✎ Ndrysho</b> punojnë si në biletë ashtu edhe në faqen e administrimit: emri, kategoria, gjuha, teksti, me formatim dhe Lat ⇄ Ћир.</li>
@@ -1659,12 +2259,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Administratorët e Jira:</b> gjithashtu menaxhojnë shabllonet, listat, cilësimet dhe përkthimet.</li>
 <li><b>Features &amp; permissions (faqja e administrimit → 🔐):</b> ndizni ose fikni çdo funksion dhe zgjidhni grupe Jira për: përdorimin e aplikacionit, menaxhimin e shablloneve dhe listave në tiket, regjistrimin e kohës, mjetet e fushave. Pa grup = parazgjedhja. Administratorët e Jira kanë gjithmonë gjithçka. Si parazgjedhje gjithçka është e ndezur.</li>
 </ul>
-<h2 id="sq-4">Gjuhët</h2>
+<h2 id="sq-5">Gjuhët</h2>
 <ul>
 <li><b>Ndërfaqja:</b> anglisht, serbisht, boshnjakisht, malazezisht, uzbekisht, kazakisht dhe azerbajxhanisht (secila me latinisht dhe cirilikisht), maqedonisht.</li>
 <li><b>Shabllonet dhe përkthimi:</b> serbisht, boshnjakisht, malazezisht, uzbekisht, kazakisht dhe azerbajxhanisht në alfabetin latin dhe cirilik, si edhe 19 gjuhë të tjera, mes tyre shqip, maqedonisht, anglisht, gjermanisht dhe italisht.</li>
 </ul>
-<h2 id="sq-5">Privatësia dhe siguria</h2>
+<h2 id="sq-6">Privatësia dhe siguria</h2>
 <ul>
 <li>Aplikacioni punon tërësisht në platformën Atlassian (Runs on Atlassian). Të dhënat ruhen në hapësirën Forge të faqes suaj.</li>
 <li>Përkthimi përdor Atlassian Forge AI. Teksti nuk del nga Atlassian.</li>
@@ -1678,9 +2278,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#uz-Latn-1">Tez boshlash</a><a href="#uz-Latn-2">Agentlar uchun</a><a href="#uz-Latn-3">Administratorlar uchun</a><a href="#uz-Latn-4">Tillar</a><a href="#uz-Latn-5">Maxfiylik va xavfsizlik</a><a href="#uz-Latn-legend">Afsona</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Tayyor javoblarga yangi, ilg‘or yondashuv</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#uz-Latn-1">Funksiyalar</a><a href="#uz-Latn-2">Tez boshlash</a><a href="#uz-Latn-3">Agentlar uchun</a><a href="#uz-Latn-4">Administratorlar uchun</a><a href="#uz-Latn-5">Tillar</a><a href="#uz-Latn-6">Maxfiylik va xavfsizlik</a><a href="#uz-Latn-legend">Afsona</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Tayyor javoblarga yangi, ilg‘or yondashuv</h3>
 <p>Jira Service Management uchun koʻp tilli va ikki yozuvli tayyor javob shablonlari. Bir bosishda tayyor javobni qoʻying, uni lotin ⇄ kirill yozuviga oʻgiring yoki tarjima qiling va mijozga yuboring. <b>Hammasini yoqish yoki o‘chirish mumkin</b>, shuning uchun har bir jamoa ilovani o‘z ehtiyojlariga moslaydi.</p>
-<h2 id="uz-Latn-1">Tez boshlash</h2>
+<h2 id="uz-Latn-1">Funksiyalar</h2>
+<p>Ilova qiladigan hamma narsa, u yordam beradigan ish boʻyicha guruhlangan.</p>
+<h3>✨ Oʻzi toʻladigan shablonlar · Yaxshilangan</h3>
+<p>Javobni bir marta yozing, tafsilotlarni tiket toʻldiradi, shunda hech kim ish raqami va holatlarni qoʻlda koʻchirmaydi.</p>
+<ul>
+<li>Doimiy maydonlar: <code>{polje:Ish raqami}</code> tiketdan avtomatik toʻldiriladi.</li>
+<li>Oʻzgaruvchan maydonlar: <code>{izbor:Ish holatlari}</code> qoʻyishda roʻyxat taklif qiladi, masalan Qabul qilindi, Ishlanmoqda, Hal qilindi.</li>
+<li>Maydon yoʻq boʻlsa, barcha tiket maydonlaridan qidiring va toʻgʻrisini barcha shablonlar uchun eslab qoling.</li>
+<li>Kategoriyalar boʻyicha shablonlar, bir bosish, eng koʻp ishlatiladiganlari birinchi.</li>
+</ul>
+<h3>🌐 Mijoz tilida javob bering · Yangi</h3>
+<p>Tiketdan chiqmasdan istalgan tilda javob bering, hatto bilmagan tilingizda ham.</p>
+<ul>
+<li>Har bir shablonning har bir til uchun versiyasi; toʻgʻrisi mijoz tili maydoniga qarab tanlanadi.</li>
+<li>Har qanday javobni Atlassian ichida qoladigan Atlassian Forge AI bilan tarjima qiling.</li>
+<li>Agentlarning tuzatishlari eslab qolinadi, administratorlar lugʻat yuritadi.</li>
+<li>Istalgan tillar kombinatsiyasidan foydalaning yoki bitta til kerak boʻlsa bir tilli rejimni tanlang.</li>
+</ul>
+<h3>🔤 Ikki yozuv, bir bosish · Yangi</h3>
+<p>Oʻzbek, serb va lotin hamda kirillda yoziladigan boshqa tillar uchun.</p>
+<ul>
+<li>Tanlangan matn yoki butun javobni lotin va kirill orasida almashtiring; havolalar, e-mail va raqamlar oʻzgarmaydi.</li>
+<li>⌨ tugmasi bilan oddiy lotin klaviaturasida kirill, yunon, gruzin yoki arman harflarida yozing.</li>
+<li>Administratorlar ⌨ tugmasidagi klaviaturalarni tanlaydi.</li>
+<li>Shablon nomlari lotin, kirill yoki boshqa tilda boʻlishi mumkin.</li>
+</ul>
+<h3>🖥️ Ish joyingiz oʻzingizga moslab · Yangi</h3>
+<p>Bitta tiket uchun hammasi bitta ekranda, sizga qulay tartibda.</p>
+<ul>
+<li>Suhbat, shablonlar va tiket maydonlari yonma-yon turgan katta oyna.</li>
+<li>Kengroq yoki torroq ustunlar, bitta aylantirish chizigʻi yoki har ustunga bittadan.</li>
+<li>Tiket maydonlarini koʻring va tahrirlang, toʻldirilgan yoki boʻshlarini, oʻz maydonlaringizni tepaga mahkamlang.</li>
+<li>Suhbatni eskidan yoki yangidan, yoki faqat oxirgi xabarni oʻqing.</li>
+</ul>
+<h3>⚡ Administratorlar uchun kamroq bosish · Yangi</h3>
+<p>Tiketdan toʻgʻridan-toʻgʻri kerakli sozlamaga.</p>
+<ul>
+<li>Bir bosishda ilova sozlamalari sahifasini oching.</li>
+<li>Maydonlarni koʻrsatish yoki yashirish uchun maydonlar tartibini (work item layout) oching.</li>
+<li>Oxirgi 200 tiketda qaysi maydonlar kam toʻldirilishini koʻring va ularni yashiring.</li>
+<li>Ilovadan taklif yuboring yoki xato haqida xabar bering.</li>
+</ul>
+<h3>🛡️ Administrator nazorati · Yaxshilangan</h3>
+<p>Ilova jamoaga moslashadi, aksincha emas.</p>
+<ul>
+<li>Istalgan funksiyani hamma uchun yoqing yoki oʻchiring.</li>
+<li>Jira guruhlari boʻyicha kim ilovadan foydalanishi, shablonlarni boshqarishi, vaqt yozishi va maydon asboblaridan foydalanishini belgilang.</li>
+<li>Shablonlar, roʻyxatlar va maydon sozlamalari barcha yoki faqat ayrim loyihalarga taalluqli.</li>
+<li>Canned Responses Pro, JSON yoki CSV’dan import va hammasini qayta eksport.</li>
+</ul>
+<h2 id="uz-Latn-2">Tez boshlash</h2>
 <ol>
 <li>Jira administratori <b>Apps → Progressive Canned Responses</b> sahifasini ochadi va shablonlar qoʻshadi (yoki ularni Canned Responses Pro, JSON yoki CSV dan import qiladi). Avval admin sahifasining yuqorisida rejimni tanlaydi: <b>🔤 Bitta til</b> (bitta tildagi oddiy ilova: ingliz, nemis, yapon yoki boshqa; til, yozuv va tarjima tanlovisiz) yoki <b>🌐 Koʻp tilli</b> (barcha imkoniyatlar). Istalgan vaqtda oʻzgartirish mumkin.</li>
 <li>Agent tiketni ochadi va <b>Activity</b> boʻlimida <b>📋 Canned Responses</b> yorligʻini tanlaydi.</li>
@@ -1688,7 +2338,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>Kerak boʻlsa: roʻyxatdan qiymat tanlang, matnni boshqa yozuvga oʻgiring yoki tarjima qiling.</li>
 <li><b>Mijozga javob berish</b> yoki <b>Ichki izoh qoʻshish</b>.</li>
 </ol>
-<h2 id="uz-Latn-2">Agentlar uchun</h2>
+<h2 id="uz-Latn-3">Agentlar uchun</h2>
 <h3>Shablon tanlash</h3>
 <ul>
 <li><b>Yuqori qator, guruhlar boʻyicha (hammasi doim koʻrinadi):</b> *Shablonlar* (＋ Yangi shablon qoʻshish, qidiruv, ▴ Shablonlar roʻyxatini yashirish, ⊘ Oʻchirilgan shablonlar, 🗑 Shablonlarni oʻchirish) · *Shablonlar tartibi* (↕ Saralash: eng koʻp ishlatilgani oldin / alifbo boʻyicha / mening tartibim, ✥ Shablonlarni qoʻlda koʻchirish) · *Koʻrinish* (Aa Formatlash (belgilar), 🏷 Shablon nomlari, Interfeys tili) · *Javob tili* (Tarjima tili, Javob tili) · *Yordam* (💡 Taklif yuborish, ⇅ Chipta maydonlari tartibi, ⚙ Ilova admini). Guruh sarlavhasini (▾/▸) bosish uni yig‘adi yoki ochadi; *Shablonlar* yopilsa, *Shablonlar tartibi* va shablonlar ro‘yxati ham yashiriladi. Har bir agentning tanlovi eslab qolinadi. Yorliq <b>📋 Šabloni odgovora</b> deb ataladi (Comments yonida); chiptaning o‘ng tomonida, maydonlar ostidagi <b>📋 Open canned responses</b> tugmasi butun panelni chipta ustida katta oynada ochadi. Jira ilova panellarini doim o‘ng ustunning pastiga qo‘yadi va ularni ko‘chirishga ruxsat bermaydi. Yuqoriroq bo‘lishi uchun <b>Details</b> va <b>More fields</b> ni yig‘ing (Jira buni har bir foydalanuvchi uchun eslab qoladi). Qaysi maydonlar kam ishlatilishini ko‘rish uchun: <b>⇅ Work item layout</b> → <b>📊 Which fields are rarely used?</b> – ilova oxirgi 200 chiptani tekshirib, „Hide when empty“ uchun maydonlarni tavsiya qiladi; <b>🙈 Open layout and hide</b> joylashuv sahifasini ochadi. Bir nechta maydon (space) uchun admin sahifasidagi <b>📊 Fields</b> yorlig‘idan foydalaning: maydon va turni tanlang, so‘ng <b>Analyse fields</b>. Katta oynada yozishmalar (tavsif va barcha xabarlar) chapda, shablonlar va javob esa o‘ngda. <b>⤢ Large window</b> panelni chipta ustida ochadi; <b>🗂 Ticket fields</b> o‘ng tomondagi maydonlarni qidiruv va tahrirlash bilan ko‘rsatadi (matn, raqam, sana, ro‘yxatlar, Labels, Components, baholash). Katta oynada: chapda yozishmalar, o‘rtada shablonlar, o‘ngda maydonlar; har bir ustun yoqiladi va o‘chiriladi. Maydonlar Jiradagidek guruhlangan (Your pinned fields, Details, More fields); 📍 maydonni siz uchun mahkamlaydi.</li>
@@ -1757,7 +2407,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Attach file</span><span class="btn pri">Reply to customer</span><span class="btn">Add internal note</span></div>
 <div class="box info"><b>Files on this ticket</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Resolved</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Chiptadagi fayllarni biriktiring; ular havola sifatida yuboriladi.</figcaption></figure>
-<h2 id="uz-Latn-3">Administratorlar uchun</h2>
+<h2 id="uz-Latn-4">Administratorlar uchun</h2>
 <h3>Shablonlar</h3>
 <ul>
 <li><b>＋ Yangi shablon qoʻshish</b> va <b>✎ Tahrirlash</b> tiketda ham, admin sahifasida ham ishlaydi: nom, toifa, til, matn, formatlash va Lat ⇄ Кир bilan.</li>
@@ -1788,12 +2438,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira administratorlari:</b> qoʻshimcha ravishda shablonlar, roʻyxatlar, sozlamalar va tarjimalarni boshqaradi.</li>
 <li><b>Features &amp; permissions (admin sahifasi → 🔐):</b> har bir funksiyani yoqing yoki o‘chiring va Jira guruhlarini tanlang: ilovadan foydalanish, chiptada shablon va ro‘yxatlarni boshqarish, vaqt yozish, maydon vositalari. Guruh tanlanmasa = standart. Jira administratorlari doim hamma narsaga ega. Standart holatda hammasi yoqilgan.</li>
 </ul>
-<h2 id="uz-Latn-4">Tillar</h2>
+<h2 id="uz-Latn-5">Tillar</h2>
 <ul>
 <li><b>Interfeys:</b> oʻzbek, qozoq, ozarbayjon, serb, bosniya, chernogor (har biri lotin va kirill), makedon, ingliz.</li>
 <li><b>Shablonlar va tarjima:</b> oʻzbek, qozoq, ozarbayjon, serb, bosniya va chernogor tillari lotin va kirill yozuvida, hamda yana 19 ta til, jumladan ingliz, rus, turk va nemis.</li>
 </ul>
-<h2 id="uz-Latn-5">Maxfiylik va xavfsizlik</h2>
+<h2 id="uz-Latn-6">Maxfiylik va xavfsizlik</h2>
 <ul>
 <li>Ilova toʻliq Atlassian platformasida ishlaydi (Runs on Atlassian). Maʼlumotlar saytingizning Forge xotirasida saqlanadi.</li>
 <li>Tarjima Atlassian Forge AI dan foydalanadi. Matn Atlassian dan tashqariga chiqmaydi.</li>
@@ -1807,9 +2457,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#uz-Cyrl-1">Тез бошлаш</a><a href="#uz-Cyrl-2">Агентлар учун</a><a href="#uz-Cyrl-3">Администраторлар учун</a><a href="#uz-Cyrl-4">Тиллар</a><a href="#uz-Cyrl-5">Махфийлик ва хавфсизлик</a><a href="#uz-Cyrl-legend">Афсона</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Тайёр жавобларга янги, илг‘ор ёндашув</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#uz-Cyrl-1">Функсиялар</a><a href="#uz-Cyrl-2">Тез бошлаш</a><a href="#uz-Cyrl-3">Агентлар учун</a><a href="#uz-Cyrl-4">Администраторлар учун</a><a href="#uz-Cyrl-5">Тиллар</a><a href="#uz-Cyrl-6">Махфийлик ва хавфсизлик</a><a href="#uz-Cyrl-legend">Афсона</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Тайёр жавобларга янги, илг‘ор ёндашув</h3>
 <p>Jira Service Management учун кўп тилли ва икки ёзувли тайёр жавоб шаблонлари. Бир босишда тайёр жавобни қўйинг, уни лотин ⇄ кирилл ёзувига ўгиринг ёки таржима қилинг ва мижозга юборинг. <b>Ҳаммасини ёқиш ёки о‘чириш мумкин</b>, шунинг учун ҳар бир жамоа иловани о‘з еҳтиёжларига мослайди.</p>
-<h2 id="uz-Cyrl-1">Тез бошлаш</h2>
+<h2 id="uz-Cyrl-1">Функсиялар</h2>
+<p>Илова қиладиган ҳамма нарса, у ёрдам берадиган иш бўйича гуруҳланган.</p>
+<h3>✨ Ўзи тўладиган шаблонлар · Яхшиланган</h3>
+<p>Жавобни бир марта ёзинг, тафсилотларни тикет тўлдиради, шунда ҳеч ким иш рақами ва ҳолатларни қўлда кўчирмайди.</p>
+<ul>
+<li>Доимий майдонлар: <code>{polje:Ish raqami}</code> тикетдан автоматик тўлдирилади.</li>
+<li>Ўзгарувчан майдонлар: <code>{izbor:Ish holatlari}</code> қўйишда рўйхат таклиф қилади, масалан Қабул қилинди, Ишланмоқда, Ҳал қилинди.</li>
+<li>Майдон йўқ бўлса, барча тикет майдонларидан қидиринг ва тўғрисини барча шаблонлар учун еслаб қолинг.</li>
+<li>Категориялар бўйича шаблонлар, бир босиш, енг кўп ишлатиладиганлари биринчи.</li>
+</ul>
+<h3>🌐 Мижоз тилида жавоб беринг · Янги</h3>
+<p>Тикетдан чиқмасдан исталган тилда жавоб беринг, ҳатто билмаган тилингизда ҳам.</p>
+<ul>
+<li>Ҳар бир шаблоннинг ҳар бир тил учун версияси; тўғриси мижоз тили майдонига қараб танланади.</li>
+<li>Ҳар қандай жавобни Atlassian ичида қоладиган Atlassian Forge AI билан таржима қилинг.</li>
+<li>Агентларнинг тузатишлари еслаб қолинади, администраторлар луғат юритади.</li>
+<li>Исталган тиллар комбинатсиясидан фойдаланинг ёки битта тил керак бўлса бир тилли режимни танланг.</li>
+</ul>
+<h3>🔤 Икки ёзув, бир босиш · Янги</h3>
+<p>Ўзбек, серб ва лотин ҳамда кириллда ёзиладиган бошқа тиллар учун.</p>
+<ul>
+<li>Танланган матн ёки бутун жавобни лотин ва кирилл орасида алмаштиринг; ҳаволалар, е-маил ва рақамлар ўзгармайди.</li>
+<li>⌨ тугмаси билан оддий лотин клавиатурасида кирилл, юнон, грузин ёки арман ҳарфларида ёзинг.</li>
+<li>Администраторлар ⌨ тугмасидаги клавиатураларни танлайди.</li>
+<li>Шаблон номлари лотин, кирилл ёки бошқа тилда бўлиши мумкин.</li>
+</ul>
+<h3>🖥️ Иш жойингиз ўзингизга мослаб · Янги</h3>
+<p>Битта тикет учун ҳаммаси битта екранда, сизга қулай тартибда.</p>
+<ul>
+<li>Суҳбат, шаблонлар ва тикет майдонлари ёнма-ён турган катта ойна.</li>
+<li>Кенгроқ ёки торроқ устунлар, битта айлантириш чизиғи ёки ҳар устунга биттадан.</li>
+<li>Тикет майдонларини кўринг ва таҳрирланг, тўлдирилган ёки бўшларини, ўз майдонларингизни тепага маҳкамланг.</li>
+<li>Суҳбатни ескидан ёки янгидан, ёки фақат охирги хабарни ўқинг.</li>
+</ul>
+<h3>⚡ Администраторлар учун камроқ босиш · Янги</h3>
+<p>Тикетдан тўғридан-тўғри керакли созламага.</p>
+<ul>
+<li>Бир босишда илова созламалари саҳифасини очинг.</li>
+<li>Майдонларни кўрсатиш ёки яшириш учун майдонлар тартибини (work item layout) очинг.</li>
+<li>Охирги 200 тикетда қайси майдонлар кам тўлдирилишини кўринг ва уларни яширинг.</li>
+<li>Иловадан таклиф юборинг ёки хато ҳақида хабар беринг.</li>
+</ul>
+<h3>🛡️ Администратор назорати · Яхшиланган</h3>
+<p>Илова жамоага мослашади, аксинча емас.</p>
+<ul>
+<li>Исталган функсияни ҳамма учун ёқинг ёки ўчиринг.</li>
+<li>Jira гуруҳлари бўйича ким иловадан фойдаланиши, шаблонларни бошқариши, вақт ёзиши ва майдон асбобларидан фойдаланишини белгиланг.</li>
+<li>Шаблонлар, рўйхатлар ва майдон созламалари барча ёки фақат айрим лойиҳаларга тааллуқли.</li>
+<li>Canned Responses Pro, JSON ёки CSV’дан импорт ва ҳаммасини қайта експорт.</li>
+</ul>
+<h2 id="uz-Cyrl-2">Тез бошлаш</h2>
 <ol>
 <li>Jira администратори <b>Apps → Progressive Canned Responses</b> саҳифасини очади ва шаблонлар қўшади (ёки уларни Canned Responses Pro, JSON ёки CSV дан импорт қилади). Аввал админ саҳифасининг юқорисида режимни танлайди: <b>🔤 Битта тил</b> (битта тилдаги оддий илова: инглиз, немис, япон ёки бошқа; тил, ёзув ва таржима танловисиз) ёки <b>🌐 Кўп тилли</b> (барча имкониятлар). Исталган вақтда ўзгартириш мумкин.</li>
 <li>Агент тикетни очади ва <b>Activity</b> бўлимида <b>📋 Canned Responses</b> ёрлиғини танлайди.</li>
@@ -1817,7 +2517,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>Керак бўлса: рўйхатдан қиймат танланг, матнни бошқа ёзувга ўгиринг ёки таржима қилинг.</li>
 <li><b>Мижозга жавоб бериш</b> ёки <b>Ички изоҳ қўшиш</b>.</li>
 </ol>
-<h2 id="uz-Cyrl-2">Агентлар учун</h2>
+<h2 id="uz-Cyrl-3">Агентлар учун</h2>
 <h3>Шаблон танлаш</h3>
 <ul>
 <li><b>Юқори қатор, гуруҳлар бўйича (ҳаммаси доим кўринади):</b> *Шаблонлар* (＋ Янги шаблон қўшиш, қидирув, ▴ Шаблонлар рўйхатини яшириш, ⊘ Ўчирилган шаблонлар, 🗑 Шаблонларни ўчириш) · *Шаблонлар тартиби* (↕ Саралаш: енг кўп ишлатилгани олдин / алифбо бўйича / менинг тартибим, ✥ Шаблонларни қўлда кўчириш) · *Кўриниш* (Аа Форматлаш (белгилар), 🏷 Шаблон номлари, Интерфейс тили) · *Жавоб тили* (Таржима тили, Жавоб тили) · *Ёрдам* (💡 Таклиф юбориш, ⇅ Чипта майдонлари тартиби, ⚙ Илова админи). Гуруҳ сарлавҳасини (▾/▸) босиш уни йиг‘ади ёки очади; *Шаблонлар* ёпилса, *Шаблонлар тартиби* ва шаблонлар ро‘йхати ҳам яширилади. Ҳар бир агентнинг танлови еслаб қолинади. Ёрлиқ <b>📋 Šabloni odgovora</b> деб аталади (Comments ёнида); чиптанинг о‘нг томонида, майдонлар остидаги <b>📋 Опен cаннед респонсес</b> тугмаси бутун панелни чипта устида катта ойнада очади. Jira илова панелларини доим о‘нг устуннинг пастига қо‘яди ва уларни ко‘чиришга рухсат бермайди. Юқорироқ бо‘лиши учун <b>Details</b> ва <b>More fields</b> ни йиг‘инг (Jira буни ҳар бир фойдаланувчи учун еслаб қолади). Қайси майдонлар кам ишлатилишини ко‘риш учун: <b>⇅ Wорк итем лаёут</b> → <b>📊 Wҳич фиелдс аре рарелй усед?</b> – илова охирги 200 чиптани текшириб, „Ҳиде wҳен емптй“ учун майдонларни тавсия қилади; <b>🙈 Опен лаёут анд ҳиде</b> жойлашув саҳифасини очади. Бир нечта майдон (спаcе) учун админ саҳифасидаги <b>📊 Фиелдс</b> ёрлиг‘идан фойдаланинг: майдон ва турни танланг, со‘нг <b>Аналйсе фиелдс</b>. Катта ойнада ёзишмалар (тавсиф ва барча хабарлар) чапда, шаблонлар ва жавоб еса о‘нгда. <b>⤢ Large window</b> панелни чипта устида очади; <b>🗂 Ticket fields</b> о‘нг томондаги майдонларни қидирув ва таҳрирлаш билан ко‘рсатади (матн, рақам, сана, ро‘йхатлар, Labels, Components, баҳолаш). Катта ойнада: чапда ёзишмалар, о‘ртада шаблонлар, о‘нгда майдонлар; ҳар бир устун ёқилади ва о‘чирилади. Майдонлар Жирадагидек гуруҳланган (Your pinned fields, Details, More fields); 📍 майдонни сиз учун маҳкамлайди.</li>
@@ -1886,7 +2586,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Attach file</span><span class="btn pri">Reply to customer</span><span class="btn">Add internal note</span></div>
 <div class="box info"><b>Files on this ticket</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Resolved</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Чиптадаги файлларни бириктиринг; улар ҳавола сифатида юборилади.</figcaption></figure>
-<h2 id="uz-Cyrl-3">Администраторлар учун</h2>
+<h2 id="uz-Cyrl-4">Администраторлар учун</h2>
 <h3>Шаблонлар</h3>
 <ul>
 <li><b>＋ Янги шаблон қўшиш</b> ва <b>✎ Таҳрирлаш</b> тикетда ҳам, админ саҳифасида ҳам ишлайди: ном, тоифа, тил, матн, форматлаш ва Lat ⇄ Кир билан.</li>
@@ -1917,12 +2617,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira администраторлари:</b> қўшимча равишда шаблонлар, рўйхатлар, созламалар ва таржималарни бошқаради.</li>
 <li><b>Features &amp; permissions (админ саҳифаси → 🔐):</b> ҳар бир функсияни ёқинг ёки о‘чиринг ва Jira гуруҳларини танланг: иловадан фойдаланиш, чиптада шаблон ва ро‘йхатларни бошқариш, вақт ёзиш, майдон воситалари. Гуруҳ танланмаса = стандарт. Jira администраторлари доим ҳамма нарсага ега. Стандарт ҳолатда ҳаммаси ёқилган.</li>
 </ul>
-<h2 id="uz-Cyrl-4">Тиллар</h2>
+<h2 id="uz-Cyrl-5">Тиллар</h2>
 <ul>
 <li><b>Интерфейс:</b> ўзбек, қозоқ, озарбайжон, серб, босния, черногор (ҳар бири лотин ва кирилл), македон, инглиз.</li>
 <li><b>Шаблонлар ва таржима:</b> ўзбек, қозоқ, озарбайжон, серб, босния ва черногор тиллари лотин ва кирилл ёзувида, ҳамда яна 19 та тил, жумладан инглиз, рус, турк ва немис.</li>
 </ul>
-<h2 id="uz-Cyrl-5">Махфийлик ва хавфсизлик</h2>
+<h2 id="uz-Cyrl-6">Махфийлик ва хавфсизлик</h2>
 <ul>
 <li>Илова тўлиқ Atlassian платформасида ишлайди (Runs on Atlassian). Маълумотлар сайтингизнинг Forge хотирасида сақланади.</li>
 <li>Таржима Atlassian Forge AI дан фойдаланади. Матн Atlassian дан ташқарига чиқмайди.</li>
@@ -1936,9 +2636,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#kk-Cyrl-1">Жылдам бастау</a><a href="#kk-Cyrl-2">Агенттерге арналған</a><a href="#kk-Cyrl-3">Әкімшілерге арналған</a><a href="#kk-Cyrl-4">Тілдер</a><a href="#kk-Cyrl-5">Құпиялық және қауіпсіздік</a><a href="#kk-Cyrl-legend">Аңыз</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Дайын жауаптарға жаңа, озық көзқарас</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#kk-Cyrl-1">Функциялар</a><a href="#kk-Cyrl-2">Жылдам бастау</a><a href="#kk-Cyrl-3">Агенттерге арналған</a><a href="#kk-Cyrl-4">Әкімшілерге арналған</a><a href="#kk-Cyrl-5">Тілдер</a><a href="#kk-Cyrl-6">Құпиялық және қауіпсіздік</a><a href="#kk-Cyrl-legend">Аңыз</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Дайын жауаптарға жаңа, озық көзқарас</h3>
 <p>Jira Service Management үшін көп тілді әрі екі жазулы дайын жауап үлгілері. Бір басумен дайын жауапты қойыңыз, оны латын ⇄ кирилл жазуына аударыңыз немесе басқа тілге аударып, клиентке жіберіңіз. <b>Барлығын қосуға немесе өшіруге болады</b>, сондықтан әр команда қолданбаны өз қажеттіліктеріне бейімдейді.</p>
-<h2 id="kk-Cyrl-1">Жылдам бастау</h2>
+<h2 id="kk-Cyrl-1">Функциялар</h2>
+<p>Қолданбаның бар мүмкіндігі, ол көмектесетін жұмыс бойынша топтастырылған.</p>
+<h3>✨ Өздігінен толатын үлгілер · Жетілдірілген</h3>
+<p>Жауапты бір рет жазасыз, мәліметтерді тикет толтырады, сондықтан ешкім іс нөмірлері мен күйлерін қолмен көшірмейді.</p>
+<ul>
+<li>Тұрақты өрістер: <code>{polje:Іс нөмірі}</code> тикеттен автоматты толтырылады.</li>
+<li>Өзгермелі өрістер: <code>{izbor:Іс күйлері}</code> қойғанда тізім ұсынады, мысалы Қабылданды, Өңделуде, Шешілді.</li>
+<li>Өріс жоқ болса, тикеттің барлық өрістерінен іздеп, дұрысын барлық үлгілер үшін есте сақтаңыз.</li>
+<li>Санаттар бойынша үлгілер, бір басу, ең жиі қолданылатындары бірінші.</li>
+</ul>
+<h3>🌐 Клиенттің тілінде жауап беріңіз · Жаңа</h3>
+<p>Тикеттен шықпай кез келген тілде жауап беріңіз, тіпті өзіңіз білмейтін тілде де.</p>
+<ul>
+<li>Әр үлгінің әр тілге нұсқасы; дұрысы клиент тілі өрісіне қарай таңдалады.</li>
+<li>Кез келген жауапты Atlassian ішінде қалатын Atlassian Forge AI арқылы аударыңыз.</li>
+<li>Агенттердің түзетулері есте сақталады, әкімшілер сөздік жүргізеді.</li>
+<li>Тілдердің кез келген үйлесімін қолданыңыз немесе бір тіл керек болса бір тілді режимді таңдаңыз.</li>
+</ul>
+<h3>🔤 Екі жазу, бір басу · Жаңа</h3>
+<p>Қазақ, серб және латын әрі кириллмен жазылатын басқа тілдерге арналған.</p>
+<ul>
+<li>Таңдалған мәтінді не бүкіл жауапты латын мен кирилл арасында ауыстырыңыз; сілтемелер, e-mail және нөмірлер өзгермейді.</li>
+<li>⌨ батырмасымен қарапайым латын пернетақтасында кирилл, грек, грузин немесе армян әріптерімен жазыңыз.</li>
+<li>Әкімшілер ⌨ батырмасындағы пернетақталарды таңдайды.</li>
+<li>Үлгі атаулары латын, кирилл немесе басқа тілде болуы мүмкін.</li>
+</ul>
+<h3>🖥️ Өзіңізге ыңғайлы жұмыс орны · Жаңа</h3>
+<p>Бір тикетке қажеттінің бәрі бір экранда, өзіңізге ыңғайлы ретпен.</p>
+<ul>
+<li>Әңгіме, үлгілер және тикет өрістері қатар тұратын үлкен терезе.</li>
+<li>Кеңірек не тарырақ бағандар, бір айналдыру жолағы не әр бағанға бөлек.</li>
+<li>Тикет өрістерін қарап, өңдеңіз, толтырылған не бостарын көрсетіңіз, өз өрістеріңізді жоғарыға бекітіңіз.</li>
+<li>Әңгімені ескісінен не жаңасынан, не тек соңғы хабарды оқыңыз.</li>
+</ul>
+<h3>⚡ Әкімшілерге азырақ басу · Жаңа</h3>
+<p>Тикеттен тура керекті баптауға.</p>
+<ul>
+<li>Қолданба баптаулары бетін бір басумен ашыңыз.</li>
+<li>Өрістерді көрсету не жасыру үшін өрістер орналасуын (work item layout) ашыңыз.</li>
+<li>Соңғы 200 тикетте қай өрістер сирек толтырылатынын көріп, оларды жасырыңыз.</li>
+<li>Қолданбадан ұсыныс жіберіңіз не қате туралы хабарлаңыз.</li>
+</ul>
+<h3>🛡️ Әкімші бақылауы · Жетілдірілген</h3>
+<p>Қолданба командаға бейімделеді, керісінше емес.</p>
+<ul>
+<li>Кез келген функцияны барлығына қосыңыз не өшіріңіз.</li>
+<li>Jira топтары бойынша кім қолданбаны пайдаланатынын, үлгілерді басқаратынын, уақыт жазатынын және өріс құралдарын қолданатынын белгілеңіз.</li>
+<li>Үлгілер, тізімдер және өріс баптаулары барлық не тек кейбір жобаларға қолданылады.</li>
+<li>Canned Responses Pro, JSON не CSV-дан импорт және бәрін кері экспорт.</li>
+</ul>
+<h2 id="kk-Cyrl-2">Жылдам бастау</h2>
 <ol>
 <li>Jira әкімшісі <b>Apps → Progressive Canned Responses</b> бетін ашып, үлгілер қосады (немесе оларды Canned Responses Pro, JSON не CSV-тен импорттайды). Алдымен әкімші бетінің жоғарғы жағында режимді таңдайды: <b>🔤 Бір тіл</b> (бір тілдегі қарапайым қолданба: ағылшын, неміс, жапон немесе басқа; тіл, жазу және аударма таңдауынсыз) немесе <b>🌐 Көп тілді</b> (барлық мүмкіндіктер). Кез келген уақытта өзгертуге болады.</li>
 <li>Агент тикетті ашып, <b>Activity</b> бөлімінде <b>📋 Canned Responses</b> қойындысын таңдайды.</li>
@@ -1946,7 +2696,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>Қажет болса: тізімнен мән таңдаңыз, мәтінді басқа жазуға немесе тілге аударыңыз.</li>
 <li><b>Клиентке жауап беру</b> немесе <b>Ішкі ескертпе қосу</b>.</li>
 </ol>
-<h2 id="kk-Cyrl-2">Агенттерге арналған</h2>
+<h2 id="kk-Cyrl-3">Агенттерге арналған</h2>
 <h3>Үлгіні таңдау</h3>
 <ul>
 <li><b>Жоғарғы қатар, топтар бойынша (бәрі әрқашан көрінеді):</b> *Үлгілер* (＋ Жаңа үлгі қосу, іздеу, ▴ Үлгілер тізімін жасыру, ⊘ Өшірілген үлгілер, 🗑 Үлгілерді жою) · *Үлгілер реті* (↕ Сұрыптау: ең жиі қолданылатыны алдымен / әліпби бойынша / менің ретім, ✥ Үлгілерді қолмен жылжыту) · *Көрініс* (Aa Пішімдеу (белгішелер), 🏷 Үлгі атаулары, Интерфейс тілі) · *Жауап тілі* (Аудару тілі, Жауап тілі) · *Көмек* (💡 Ұсыныс жіберу, ⇅ Тикет өрістерінің реті, ⚙ Қолданба әкімшісі). Топ тақырыбын (▾/▸) басу оны жинайды немесе ашады; *Үлгілер* жабылса, *Үлгілер реті* мен үлгілер тізімі де жасырылады. Әр агенттің таңдауы есте сақталады. Қойынды <b>📋 Šabloni odgovora</b> деп аталады (Comments жанында); билеттің оң жағында, өрістердің астындағы <b>📋 Open canned responses</b> түймесі бүкіл панельді билеттің үстінде үлкен терезеде ашады. Jira қолданба панельдерін әрқашан оң бағанның төменгі жағына қояды және оларды жылжытуға рұқсат бермейді. Жоғарырақ болуы үшін <b>Details</b> және <b>More fields</b> бөлімдерін жинаңыз (Jira мұны әр пайдаланушы үшін есте сақтайды). Қай өрістер сирек қолданылатынын көру үшін: <b>⇅ Work item layout</b> → <b>📊 Which fields are rarely used?</b> – қолданба соңғы 200 билетті тексеріп, „Hide when empty“ үшін өрістерді ұсынады; <b>🙈 Open layout and hide</b> орналасу бетін ашады. Бірнеше кеңістік үшін әкімші бетіндегі <b>📊 Fields</b> қойындысын пайдаланыңыз: кеңістік пен түрді таңдап, <b>Analyse fields</b> басыңыз. Үлкен терезеде хат алмасу (сипаттама және барлық хабарлар) сол жақта, ал үлгілер мен жауап оң жақта. <b>⤢ Large window</b> панельді билеттің үстінде ашады; <b>🗂 Ticket fields</b> оң жақтағы өрістерді іздеу және өңдеумен көрсетеді (мәтін, сан, күн, тізімдер, Labels, Components, бағалау). Үлкен терезеде: сол жақта хат алмасу, ортада үлгілер, оң жақта өрістер; әр баған қосылып-өшіріледі. Өрістер Jira-дағыдай топтастырылған (Your pinned fields, Details, More fields); 📍 өрісті сіз үшін бекітеді.</li>
@@ -2015,7 +2765,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Attach file</span><span class="btn pri">Reply to customer</span><span class="btn">Add internal note</span></div>
 <div class="box info"><b>Files on this ticket</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Resolved</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Тикетте бар файлдарды тіркеңіз; олар сілтеме ретінде жіберіледі.</figcaption></figure>
-<h2 id="kk-Cyrl-3">Әкімшілерге арналған</h2>
+<h2 id="kk-Cyrl-4">Әкімшілерге арналған</h2>
 <h3>Үлгілер</h3>
 <ul>
 <li><b>＋ Жаңа үлгі қосу</b> және <b>✎ Өңдеу</b> тикетте де, әкімші бетінде де жұмыс істейді: атауы, санаты, тілі, мәтіні, пішімдеу және Lat ⇄ Кир.</li>
@@ -2046,12 +2796,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira әкімшілері:</b> қосымша үлгілерді, тізімдерді, баптауларды және аудармаларды басқарады.</li>
 <li><b>Features &amp; permissions (әкімші беті → 🔐):</b> әр функцияны қосыңыз немесе өшіріңіз және Jira топтарын таңдаңыз: қолданбаны пайдалану, билетте үлгілер мен тізімдерді басқару, уақыт жазу, өріс құралдары. Топ таңдалмаса = әдепкі. Jira әкімшілерінде әрқашан бәрі бар. Әдепкі бойынша бәрі қосулы.</li>
 </ul>
-<h2 id="kk-Cyrl-4">Тілдер</h2>
+<h2 id="kk-Cyrl-5">Тілдер</h2>
 <ul>
 <li><b>Интерфейс:</b> қазақ, өзбек, әзербайжан, серб, босния, черногор (әрқайсысы латын және кирилл), македон, ағылшын.</li>
 <li><b>Үлгілер мен аударма:</b> қазақ, өзбек, әзербайжан, серб, босния және черногор тілдері латын және кирилл жазуында, сондай-ақ тағы 19 тіл, соның ішінде ағылшын, орыс, түрік және неміс.</li>
 </ul>
-<h2 id="kk-Cyrl-5">Құпиялық және қауіпсіздік</h2>
+<h2 id="kk-Cyrl-6">Құпиялық және қауіпсіздік</h2>
 <ul>
 <li>Қолданба толығымен Atlassian платформасында жұмыс істейді (Runs on Atlassian). Деректер сайтыңыздың Forge қоймасында сақталады.</li>
 <li>Аударма Atlassian Forge AI-ды пайдаланады. Мәтін Atlassian-нан шықпайды.</li>
@@ -2065,9 +2815,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#kk-Latn-1">Jyldam bastau</a><a href="#kk-Latn-2">Agentterge arnalğan</a><a href="#kk-Latn-3">Äkımşılerge arnalğan</a><a href="#kk-Latn-4">Tılder</a><a href="#kk-Latn-5">Qūpiialyq jäne qauıpsızdık</a><a href="#kk-Latn-legend">Añyz</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Daiyn jauaptarğa jaña, ozyq közqaras</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#kk-Latn-1">Funktsiialar</a><a href="#kk-Latn-2">Jyldam bastau</a><a href="#kk-Latn-3">Agentterge arnalğan</a><a href="#kk-Latn-4">Äkımşılerge arnalğan</a><a href="#kk-Latn-5">Tılder</a><a href="#kk-Latn-6">Qūpiialyq jäne qauıpsızdık</a><a href="#kk-Latn-legend">Añyz</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Daiyn jauaptarğa jaña, ozyq közqaras</h3>
 <p>Jira Service Management üşın köp tıldı ärı ekı jazuly daiyn jauap ülgılerı. Bır basumen daiyn jauapty qoiyñyz, ony latyn ⇄ kirill jazuyna audaryñyz nemese basqa tılge audaryp, klientke jıberıñız. <b>Barlyğyn qosuğa nemese öşıruge bolady</b>, sondyqtan är komanda qoldanbany öz qajettılıkterıne beiımdeidı.</p>
-<h2 id="kk-Latn-1">Jyldam bastau</h2>
+<h2 id="kk-Latn-1">Funktsiialar</h2>
+<p>Qoldanbanyñ bar mümkındıgı, ol kömektesetın jūmys boiynşa toptastyrylğan.</p>
+<h3>✨ Özdıgınen tolatyn ülgıler · Jetıldırılgen</h3>
+<p>Jauapty bır ret jazasyz, mälımetterdı tiket toltyrady, sondyqtan eşkım ıs nömırlerı men küilerın qolmen köşırmeidı.</p>
+<ul>
+<li>Tūraqty örıster: <code>{polje:Іс нөмірі}</code> tiketten avtomatty toltyrylady.</li>
+<li>Özgermelı örıster: <code>{izbor:Іс күйлері}</code> qoiğanda tızım ūsynady, mysaly Qabyldandy, Öñdelude, Şeşıldı.</li>
+<li>Örıs joq bolsa, tikettıñ barlyq örısterınen ızdep, dūrysyn barlyq ülgıler üşın este saqtañyz.</li>
+<li>Sanattar boiynşa ülgıler, bır basu, eñ jiı qoldanylatyndary bırınşı.</li>
+</ul>
+<h3>🌐 Klienttıñ tılınde jauap berıñız · Jaña</h3>
+<p>Tiketten şyqpai kez kelgen tılde jauap berıñız, tıptı özıñız bılmeitın tılde de.</p>
+<ul>
+<li>Är ülgınıñ är tılge nūsqasy; dūrysy klient tılı örısıne qarai tañdalady.</li>
+<li>Kez kelgen jauapty Atlassian ışınde qalatyn Atlassian Forge AI arqyly audaryñyz.</li>
+<li>Agentterdıñ tüzetulerı este saqtalady, äkımşıler sözdık jürgızedı.</li>
+<li>Tılderdıñ kez kelgen üilesımın qoldanyñyz nemese bır tıl kerek bolsa bır tıldı rejimdı tañdañyz.</li>
+</ul>
+<h3>🔤 Ekı jazu, bır basu · Jaña</h3>
+<p>Qazaq, serb jäne latyn ärı kirillmen jazylatyn basqa tılderge arnalğan.</p>
+<ul>
+<li>Tañdalğan mätındı ne bükıl jauapty latyn men kirill arasynda auystyryñyz; sıltemeler, e-mail jäne nömırler özgermeidı.</li>
+<li>⌨ batyrmasymen qarapaiym latyn pernetaqtasynda kirill, grek, gruzin nemese armian ärıpterımen jazyñyz.</li>
+<li>Äkımşıler ⌨ batyrmasyndağy pernetaqtalardy tañdaidy.</li>
+<li>Ülgı ataulary latyn, kirill nemese basqa tılde boluy mümkın.</li>
+</ul>
+<h3>🖥️ Özıñızge yñğaily jūmys orny · Jaña</h3>
+<p>Bır tiketke qajettınıñ bärı bır ekranda, özıñızge yñğaily retpen.</p>
+<ul>
+<li>Äñgıme, ülgıler jäne tiket örısterı qatar tūratyn ülken tereze.</li>
+<li>Keñırek ne taryraq bağandar, bır ainaldyru jolağy ne är bağanğa bölek.</li>
+<li>Tiket örısterın qarap, öñdeñız, toltyrylğan ne bostaryn körsetıñız, öz örısterıñızdı joğaryğa bekıtıñız.</li>
+<li>Äñgımenı eskısınen ne jañasynan, ne tek soñğy habardy oqyñyz.</li>
+</ul>
+<h3>⚡ Äkımşılerge azyraq basu · Jaña</h3>
+<p>Tiketten tura kerektı baptauğa.</p>
+<ul>
+<li>Qoldanba baptaulary betın bır basumen aşyñyz.</li>
+<li>Örısterdı körsetu ne jasyru üşın örıster ornalasuyn (work item layout) aşyñyz.</li>
+<li>Soñğy 200 tikette qai örıster sirek toltyrylatynyn körıp, olardy jasyryñyz.</li>
+<li>Qoldanbadan ūsynys jıberıñız ne qate turaly habarlañyz.</li>
+</ul>
+<h3>🛡️ Äkımşı baqylauy · Jetıldırılgen</h3>
+<p>Qoldanba komandağa beiımdeledı, kerısınşe emes.</p>
+<ul>
+<li>Kez kelgen funktsiiany barlyğyna qosyñyz ne öşırıñız.</li>
+<li>Jira toptary boiynşa kım qoldanbany paidalanatynyn, ülgılerdı basqaratynyn, uaqyt jazatynyn jäne örıs qūraldaryn qoldanatynyn belgıleñız.</li>
+<li>Ülgıler, tızımder jäne örıs baptaulary barlyq ne tek keibır jobalarğa qoldanylady.</li>
+<li>Canned Responses Pro, JSON ne CSV-dan import jäne bärın kerı eksport.</li>
+</ul>
+<h2 id="kk-Latn-2">Jyldam bastau</h2>
 <ol>
 <li>Jira äkımşısı <b>Apps → Progressive Canned Responses</b> betın aşyp, ülgıler qosady (nemese olardy Canned Responses Pro, JSON ne CSV-ten importtaidy). Aldymen äkımşı betınıñ joğarğy jağynda rejimdı tañdaidy: <b>🔤 Bır tıl</b> (bır tıldegı qarapaiym qoldanba: ağylşyn, nemıs, japon nemese basqa; tıl, jazu jäne audarma tañdauynsyz) nemese <b>🌐 Köp tıldı</b> (barlyq mümkındıkter). Kez kelgen uaqytta özgertuge bolady.</li>
 <li>Agent tikettı aşyp, <b>Activity</b> bölımınde <b>📋 Canned Responses</b> qoiyndysyn tañdaidy.</li>
@@ -2075,7 +2875,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>Qajet bolsa: tızımnen män tañdañyz, mätındı basqa jazuğa nemese tılge audaryñyz.</li>
 <li><b>Klientke jauap beru</b> nemese <b>Işkı eskertpe qosu</b>.</li>
 </ol>
-<h2 id="kk-Latn-2">Agentterge arnalğan</h2>
+<h2 id="kk-Latn-3">Agentterge arnalğan</h2>
 <h3>Ülgını tañdau</h3>
 <ul>
 <li><b>Joğarğy qatar, toptar boiynşa (bärı ärqaşan körınedı):</b> *Ülgıler* (＋ Jaña ülgı qosu, ızdeu, ▴ Ülgıler tızımın jasyru, ⊘ Öşırılgen ülgıler, 🗑 Ülgılerdı joiu) · *Ülgıler retı* (↕ Sūryptau: eñ jiı qoldanylatyny aldymen / älıpbi boiynşa / menıñ retım, ✥ Ülgılerdı qolmen jyljytu) · *Körınıs* (Aa Pışımdeu (belgışeler), 🏷 Ülgı ataulary, İnterfeis tılı) · *Jauap tılı* (Audaru tılı, Jauap tılı) · *Kömek* (💡 Ūsynys jıberu, ⇅ Tiket örısterınıñ retı, ⚙ Qoldanba äkımşısı). Top taqyrybyn (▾/▸) basu ony jinaidy nemese aşady; *Ülgıler* jabylsa, *Ülgıler retı* men ülgıler tızımı de jasyrylady. Är agenttıñ tañdauy este saqtalady. Qoiyndy <b>📋 Šabloni odgovora</b> dep atalady (Comments janynda); bilettıñ oñ jağynda, örısterdıñ astyndağy <b>📋 Open canned responses</b> tüimesı bükıl paneldı bilettıñ üstınde ülken terezede aşady. Jira qoldanba panelderın ärqaşan oñ bağannyñ tömengı jağyna qoiady jäne olardy jyljytuğa rūqsat bermeidı. Joğaryraq boluy üşın <b>Details</b> jäne <b>More fields</b> bölımderın jinañyz (Jira mūny är paidalanuşy üşın este saqtaidy). Qai örıster sirek qoldanylatynyn köru üşın: <b>⇅ Work item layout</b> → <b>📊 Which fields are rarely used?</b> – qoldanba soñğy 200 bilettı tekserıp, „Hide when empty“ üşın örısterdı ūsynady; <b>🙈 Open layout and hide</b> ornalasu betın aşady. Bırneşe keñıstık üşın äkımşı betındegı <b>📊 Fields</b> qoiyndysyn paidalanyñyz: keñıstık pen türdı tañdap, <b>Analyse fields</b> basyñyz. Ülken terezede hat almasu (sipattama jäne barlyq habarlar) sol jaqta, al ülgıler men jauap oñ jaqta. <b>⤢ Large window</b> paneldı bilettıñ üstınde aşady; <b>🗂 Ticket fields</b> oñ jaqtağy örısterdı ızdeu jäne öñdeumen körsetedı (mätın, san, kün, tızımder, Labels, Components, bağalau). Ülken terezede: sol jaqta hat almasu, ortada ülgıler, oñ jaqta örıster; är bağan qosylyp-öşırıledı. Örıster Jira-dağydai toptastyrylğan (Your pinned fields, Details, More fields); 📍 örıstı sız üşın bekıtedı.</li>
@@ -2144,7 +2944,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Attach file</span><span class="btn pri">Reply to customer</span><span class="btn">Add internal note</span></div>
 <div class="box info"><b>Files on this ticket</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Resolved</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Tikette bar faildardy tırkeñız; olar sılteme retınde jıberıledı.</figcaption></figure>
-<h2 id="kk-Latn-3">Äkımşılerge arnalğan</h2>
+<h2 id="kk-Latn-4">Äkımşılerge arnalğan</h2>
 <h3>Ülgıler</h3>
 <ul>
 <li><b>＋ Jaña ülgı qosu</b> jäne <b>✎ Öñdeu</b> tikette de, äkımşı betınde de jūmys ısteidı: atauy, sanaty, tılı, mätını, pışımdeu jäne Lat ⇄ Kir.</li>
@@ -2175,12 +2975,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira äkımşılerı:</b> qosymşa ülgılerdı, tızımderdı, baptaulardy jäne audarmalardy basqarady.</li>
 <li><b>Features &amp; permissions (äkımşı betı → 🔐):</b> är funktsiiany qosyñyz nemese öşırıñız jäne Jira toptaryn tañdañyz: qoldanbany paidalanu, bilette ülgıler men tızımderdı basqaru, uaqyt jazu, örıs qūraldary. Top tañdalmasa = ädepkı. Jira äkımşılerınde ärqaşan bärı bar. Ädepkı boiynşa bärı qosuly.</li>
 </ul>
-<h2 id="kk-Latn-4">Tılder</h2>
+<h2 id="kk-Latn-5">Tılder</h2>
 <ul>
 <li><b>İnterfeis:</b> qazaq, özbek, äzerbaijan, serb, bosniia, çernogor (ärqaisysy latyn jäne kirill), makedon, ağylşyn.</li>
 <li><b>Ülgıler men audarma:</b> qazaq, özbek, äzerbaijan, serb, bosniia jäne çernogor tılderı latyn jäne kirill jazuynda, sondai-aq tağy 19 tıl, sonyñ ışınde ağylşyn, orys, türık jäne nemıs.</li>
 </ul>
-<h2 id="kk-Latn-5">Qūpiialyq jäne qauıpsızdık</h2>
+<h2 id="kk-Latn-6">Qūpiialyq jäne qauıpsızdık</h2>
 <ul>
 <li>Qoldanba tolyğymen Atlassian platformasynda jūmys ısteidı (Runs on Atlassian). Derekter saityñyzdyñ Forge qoimasynda saqtalady.</li>
 <li>Audarma Atlassian Forge AI-dy paidalanady. Mätın Atlassian-nan şyqpaidy.</li>
@@ -2194,9 +2994,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#az-Latn-1">Sürətli başlanğıc</a><a href="#az-Latn-2">Agentlər üçün</a><a href="#az-Latn-3">Administratorlar üçün</a><a href="#az-Latn-4">Dillər</a><a href="#az-Latn-5">Məxfilik və təhlükəsizlik</a><a href="#az-Latn-legend">Əfsanə</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Hazır cavablara yeni, mütərəqqi yanaşma</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#az-Latn-1">Funksiyalar</a><a href="#az-Latn-2">Sürətli başlanğıc</a><a href="#az-Latn-3">Agentlər üçün</a><a href="#az-Latn-4">Administratorlar üçün</a><a href="#az-Latn-5">Dillər</a><a href="#az-Latn-6">Məxfilik və təhlükəsizlik</a><a href="#az-Latn-legend">Əfsanə</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Hazır cavablara yeni, mütərəqqi yanaşma</h3>
 <p>Jira Service Management üçün çoxdilli və iki əlifbalı hazır cavab şablonları. Bir kliklə hazır cavabı əlavə edin, onu latın ⇄ kiril əlifbasına çevirin və ya tərcümə edin və müştəriyə göndərin. <b>Hər şeyi açıb-söndürmək olar</b>, beləliklə hər komanda tətbiqi öz ehtiyaclarına uyğunlaşdırır.</p>
-<h2 id="az-Latn-1">Sürətli başlanğıc</h2>
+<h2 id="az-Latn-1">Funksiyalar</h2>
+<p>Tətbiqin etdiyi hər şey, kömək etdiyi işə görə qruplaşdırılıb.</p>
+<h3>✨ Özü dolan şablonlar · Təkmilləşdirilib</h3>
+<p>Cavabı bir dəfə yazın, detalları tiket doldursun; heç kim iş nömrələrini və statusları əl ilə köçürmür.</p>
+<ul>
+<li>Sabit sahələr: <code>{polje:İş nömrəsi}</code> tiketdən avtomatik doldurulur.</li>
+<li>Dəyişən sahələr: <code>{izbor:İş statusları}</code> əlavə edəndə siyahı təklif edir, məsələn Qəbul edildi, İcrada, Həll edildi.</li>
+<li>Sahə yoxdursa, bütün tiket sahələrində axtarın və düzgününü bütün şablonlar üçün yadda saxlayın.</li>
+<li>Kateqoriyalar üzrə şablonlar, bir klik, ən çox istifadə olunanlar birinci.</li>
+</ul>
+<h3>🌐 Müştərinin dilində cavab verin · Yeni</h3>
+<p>Tiketdən çıxmadan istənilən dildə cavab verin, hətta bilmədiyiniz dildə də.</p>
+<ul>
+<li>Hər şablonun hər dil üçün versiyası; düzgünü müştərinin dil sahəsinə görə seçilir.</li>
+<li>İstənilən cavabı Atlassian daxilində qalan Atlassian Forge AI ilə tərcümə edin.</li>
+<li>Agentlərin düzəlişləri yadda qalır, administratorlar lüğət aparır.</li>
+<li>İstənilən dil kombinasiyasından istifadə edin, ya da bir dil lazımdırsa təkdilli rejimi seçin.</li>
+</ul>
+<h3>🔤 İki əlifba, bir klik · Yeni</h3>
+<p>Azərbaycan, serb və latın və kirillə yazılan digər dillər üçün.</p>
+<ul>
+<li>Seçilmiş mətni və ya bütün cavabı latın və kiril arasında dəyişin; keçidlər, e-mail və nömrələr toxunulmaz qalır.</li>
+<li>⌨ düyməsi ilə adi latın klaviaturasında kiril, yunan, gürcü və ya erməni hərfləri ilə yazın.</li>
+<li>Administratorlar ⌨ düyməsindəki klaviaturaları seçir.</li>
+<li>Şablon adları latın, kiril və ya başqa dildə ola bilər.</li>
+</ul>
+<h3>🖥️ İş yeriniz sizin istədiyiniz kimi · Yeni</h3>
+<p>Bir tiket üçün hər şey bir ekranda, sizə rahat düzülüşdə.</p>
+<ul>
+<li>Söhbət, şablonlar və tiket sahələri yan-yana olan böyük pəncərə.</li>
+<li>Daha geniş və ya dar sütunlar, bir sürüşdürmə zolağı və ya hər sütuna bir.</li>
+<li>Tiket sahələrinə baxın və redaktə edin, dolu və ya boşları göstərin, öz sahələrinizi yuxarıya bərkidin.</li>
+<li>Söhbəti köhnədən və ya yenidən, ya da yalnız son mesajı oxuyun.</li>
+</ul>
+<h3>⚡ Administratorlar üçün daha az klik · Yeni</h3>
+<p>Tiketdən birbaşa lazım olan ayara.</p>
+<ul>
+<li>Tətbiqin ayarlar səhifəsini bir kliklə açın.</li>
+<li>Sahələri göstərmək və ya gizlətmək üçün sahələrin düzülüşünü (work item layout) açın.</li>
+<li>Son 200 tiketdə hansı sahələrin nadir doldurulduğuna baxın və onları gizlədin.</li>
+<li>Tətbiqdən təklif göndərin və ya xəta bildirin.</li>
+</ul>
+<h3>🛡️ Administrator nəzarəti · Təkmilləşdirilib</h3>
+<p>Tətbiq komandaya uyğunlaşır, əksinə yox.</p>
+<ul>
+<li>İstənilən funksiyanı hamı üçün açın və ya söndürün.</li>
+<li>Jira qrupları üzrə kimin tətbiqdən istifadə etdiyini, şablonları idarə etdiyini, vaxt qeyd etdiyini və sahə alətlərindən istifadə etdiyini təyin edin.</li>
+<li>Şablonlar, siyahılar və sahə ayarları bütün və ya yalnız bəzi layihələrə aiddir.</li>
+<li>Canned Responses Pro, JSON və ya CSV-dən idxal və hər şeyin geri ixracı.</li>
+</ul>
+<h2 id="az-Latn-2">Sürətli başlanğıc</h2>
 <ol>
 <li>Jira administratoru <b>Apps → Progressive Canned Responses</b> səhifəsini açır və şablonlar əlavə edir (və ya onları Canned Responses Pro, JSON və ya CSV-dən idxal edir). Əvvəlcə admin səhifəsinin yuxarısında rejimi seçir: <b>🔤 Bir dil</b> (bir dildə sadə tətbiq: ingilis, alman, yapon və ya hər hansı digər; dil, əlifba və tərcümə seçimi olmadan) və ya <b>🌐 Çoxdilli</b> (bütün imkanlar). İstənilən vaxt dəyişmək olar.</li>
 <li>Agent tiketi açır və <b>Activity</b> bölməsində <b>📋 Canned Responses</b> tabını seçir.</li>
@@ -2204,7 +3054,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>Lazım olsa: siyahıdan dəyər seçin, mətnin əlifbasını dəyişin və ya tərcümə edin.</li>
 <li><b>Müştəriyə cavab ver</b> və ya <b>Daxili qeyd əlavə et</b>.</li>
 </ol>
-<h2 id="az-Latn-2">Agentlər üçün</h2>
+<h2 id="az-Latn-3">Agentlər üçün</h2>
 <h3>Şablon seçimi</h3>
 <ul>
 <li><b>Yuxarı sıra, qruplar üzrə (hər şey həmişə görünür):</b> *Şablonlar* (＋ Yeni şablon əlavə et, axtarış, ▴ Şablon siyahısını gizlət, ⊘ Söndürülmüş şablonlar, 🗑 Şablonları sil) · *Şablonların sırası* (↕ Sırala: ən çox istifadə olunan əvvəl / əlifba üzrə / mənim sıram, ✥ Şablonları əllə köçür) · *Görünüş* (Aa Formatlama (ikonlar), 🏷 Şablon adları, İnterfeys dili) · *Cavab dili* (Tərcümə dili, Cavab dili) · *Kömək* (💡 Təklif göndər, ⇅ Bilet sahələrinin düzülüşü, ⚙ Tətbiq admini). Qrup başlığına (▾/▸) klikləmək onu yığır və ya açır; *Şablonlar* bağlananda *Şablonların sırası* və şablon siyahısı da gizlənir. Hər agentin seçimi yadda saxlanılır. Tab <b>📋 Šabloni odgovora</b> adlanır (Comments yanında); biletin sağ tərəfində, sahələrin altındakı <b>📋 Open canned responses</b> düyməsi bütün paneli biletin üzərində böyük pəncərədə açır. Jira tətbiq panellərini həmişə sağ sütunun aşağısına qoyur və onları köçürməyə icazə vermir. Daha yuxarıda olması üçün <b>Details</b> və <b>More fields</b> bölmələrini yığın (Jira bunu hər istifadəçi üçün yadda saxlayır). Hansı sahələrin az istifadə olunduğunu görmək üçün: <b>⇅ Work item layout</b> → <b>📊 Which fields are rarely used?</b> – tətbiq son 200 bileti yoxlayır və „Hide when empty“ üçün sahələri tövsiyə edir; <b>🙈 Open layout and hide</b> düzülüş səhifəsini açır. Bir neçə məkan üçün admin səhifəsində <b>📊 Fields</b> tabından istifadə edin: məkanı və növü seçin, sonra <b>Analyse fields</b>. Böyük pəncərədə yazışma (təsvir və bütün mesajlar) solda, şablonlar və cavab isə sağdadır. <b>⤢ Large window</b> paneli biletin üzərində açır; <b>🗂 Ticket fields</b> sağ tərəfdəki sahələri axtarış və redaktə ilə göstərir (mətn, rəqəm, tarix, siyahılar, Labels, Components, qiymətləndirmə). Böyük pəncərədə: solda yazışma, ortada şablonlar, sağda sahələr; hər sütun açılıb-söndürülür. Sahələr Jiradakı kimi qruplaşdırılıb (Your pinned fields, Details, More fields); 📍 sahəni sizin üçün bərkidir.</li>
@@ -2273,7 +3123,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Attach file</span><span class="btn pri">Reply to customer</span><span class="btn">Add internal note</span></div>
 <div class="box info"><b>Files on this ticket</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Resolved</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Biletdə olan faylları əlavə edin; keçid kimi göndərilir.</figcaption></figure>
-<h2 id="az-Latn-3">Administratorlar üçün</h2>
+<h2 id="az-Latn-4">Administratorlar üçün</h2>
 <h3>Şablonlar</h3>
 <ul>
 <li><b>＋ Yeni şablon əlavə et</b> və <b>✎ Redaktə et</b> həm tiketdə, həm də admin səhifəsində işləyir: ad, kateqoriya, dil, mətn, formatlama və Lat ⇄ Кир ilə.</li>
@@ -2304,12 +3154,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira administratorları:</b> əlavə olaraq şablonları, siyahıları, parametrləri və tərcümələri idarə edir.</li>
 <li><b>Features &amp; permissions (admin səhifəsi → 🔐):</b> hər funksiyanı açın və ya söndürün və Jira qruplarını seçin: tətbiqdən istifadə, biletdə şablon və siyahıların idarəsi, vaxt yazmaq, sahə alətləri. Qrup seçilməsə = standart. Jira administratorlarının həmişə hər şeyi var. Standart olaraq hər şey açıqdır.</li>
 </ul>
-<h2 id="az-Latn-4">Dillər</h2>
+<h2 id="az-Latn-5">Dillər</h2>
 <ul>
 <li><b>İnterfeys:</b> azərbaycan, özbək, qazax, serb, bosniya, monteneqro (hər biri latın və kiril), makedon, ingilis.</li>
 <li><b>Şablonlar və tərcümə:</b> Azərbaycan, özbək, qazax, serb, bosniya və monteneqro dilləri latın və kiril əlifbasında, həmçinin daha 19 dil, o cümlədən ingilis, rus, türk və alman.</li>
 </ul>
-<h2 id="az-Latn-5">Məxfilik və təhlükəsizlik</h2>
+<h2 id="az-Latn-6">Məxfilik və təhlükəsizlik</h2>
 <ul>
 <li>Tətbiq tamamilə Atlassian platformasında işləyir (Runs on Atlassian). Məlumatlar saytınızın Forge yaddaşında saxlanılır.</li>
 <li>Tərcümə Atlassian Forge AI-dan istifadə edir. Mətn Atlassian-dan kənara çıxmır.</li>
@@ -2323,9 +3173,59 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div class="reply"><span class="t cyr">Поштовани, успешно смо променили статус предмета <u>ЦЕОП-1042</u> у <b>Решен</b>.</span><span class="t lat">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Rešen</b>.</span></div>
   <div class="acts"><span class="btn swap">Lat ⇄ Ћир</span><span class="btn">🌐 EN</span><span class="btn pri">➤</span></div>
 </figure>
-</div></header><nav class="toc scroll"><div class="wrap row"><a href="#az-Cyrl-1">Сүрәтли башланғыҹ</a><a href="#az-Cyrl-2">Аҝентләр үчүн</a><a href="#az-Cyrl-3">Администраторлар үчүн</a><a href="#az-Cyrl-4">Дилләр</a><a href="#az-Cyrl-5">Мәхфилик вә тәһлүкәсизлик</a><a href="#az-Cyrl-legend">Әфсанә</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Һазыр ҹаваблара јени, мүтәрәгги јанашма</h3>
+</div></header><nav class="toc scroll"><div class="wrap row"><a href="#az-Cyrl-1">Функсијалар</a><a href="#az-Cyrl-2">Сүрәтли башланғыҹ</a><a href="#az-Cyrl-3">Аҝентләр үчүн</a><a href="#az-Cyrl-4">Администраторлар үчүн</a><a href="#az-Cyrl-5">Дилләр</a><a href="#az-Cyrl-6">Мәхфилик вә тәһлүкәсизлик</a><a href="#az-Cyrl-legend">Әфсанә</a></div></nav><main class="band"><div class="wrap doc"><h3>Multilingual · Translate &amp; Transliterate · Һазыр ҹаваблара јени, мүтәрәгги јанашма</h3>
 <p>Jira Service Management үчүн чохдилли вә ики әлифбалы һазыр ҹаваб шаблонлары. Бир кликлә һазыр ҹавабы әлавә един, ону латын ⇄ кирил әлифбасына чевирин вә ја тәрҹүмә един вә мүштәријә ҝөндәрин. <b>Һәр шеји ачыб-сөндүрмәк олар</b>, беләликлә һәр команда тәтбиги өз еһтијаҹларына ујғунлашдырыр.</p>
-<h2 id="az-Cyrl-1">Сүрәтли башланғыҹ</h2>
+<h2 id="az-Cyrl-1">Функсијалар</h2>
+<p>Тәтбигин етдији һәр шеј, көмәк етдији ишә ҝөрә груплашдырылыб.</p>
+<h3>✨ Өзү долан шаблонлар · Тәкмилләшдирилиб</h3>
+<p>Ҹавабы бир дәфә јазын, деталлары тикет долдурсун; һеч ким иш нөмрәләрини вә статуслары әл илә көчүрмүр.</p>
+<ul>
+<li>Сабит саһәләр: <code>{polje:İş nömrəsi}</code> тикетдән автоматик долдурулур.</li>
+<li>Дәјишән саһәләр: <code>{izbor:İş statusları}</code> әлавә едәндә сијаһы тәклиф едир, мәсәлән Гәбул едилди, Иҹрада, Һәлл едилди.</li>
+<li>Саһә јохдурса, бүтүн тикет саһәләриндә ахтарын вә дүзҝүнүнү бүтүн шаблонлар үчүн јадда сахлајын.</li>
+<li>Категоријалар үзрә шаблонлар, бир клик, ән чох истифадә олунанлар биринҹи.</li>
+</ul>
+<h3>🌐 Мүштәринин дилиндә ҹаваб верин · Јени</h3>
+<p>Тикетдән чыхмадан истәнилән дилдә ҹаваб верин, һәтта билмәдијиниз дилдә дә.</p>
+<ul>
+<li>Һәр шаблонун һәр дил үчүн версијасы; дүзҝүнү мүштәринин дил саһәсинә ҝөрә сечилир.</li>
+<li>Истәнилән ҹавабы Atlassian дахилиндә галан Atlassian Forge AI илә тәрҹүмә един.</li>
+<li>Аҝентләрин дүзәлишләри јадда галыр, администраторлар лүғәт апарыр.</li>
+<li>Истәнилән дил комбинасијасындан истифадә един, ја да бир дил лазымдырса тәкдилли режими сечин.</li>
+</ul>
+<h3>🔤 Ики әлифба, бир клик · Јени</h3>
+<p>Азәрбајҹан, серб вә латын вә кириллә јазылан диҝәр дилләр үчүн.</p>
+<ul>
+<li>Сечилмиш мәтни вә ја бүтүн ҹавабы латын вә кирил арасында дәјишин; кечидләр, е-маил вә нөмрәләр тохунулмаз галыр.</li>
+<li>⌨ дүјмәси илә ади латын клавиатурасында кирил, јунан, ҝүрҹү вә ја ермәни һәрфләри илә јазын.</li>
+<li>Администраторлар ⌨ дүјмәсиндәки клавиатуралары сечир.</li>
+<li>Шаблон адлары латын, кирил вә ја башга дилдә ола биләр.</li>
+</ul>
+<h3>🖥️ Иш јериниз сизин истәдијиниз кими · Јени</h3>
+<p>Бир тикет үчүн һәр шеј бир екранда, сизә раһат дүзүлүшдә.</p>
+<ul>
+<li>Сөһбәт, шаблонлар вә тикет саһәләри јан-јана олан бөјүк пәнҹәрә.</li>
+<li>Даһа ҝениш вә ја дар сүтунлар, бир сүрүшдүрмә золағы вә ја һәр сүтуна бир.</li>
+<li>Тикет саһәләринә бахын вә редактә един, долу вә ја бошлары ҝөстәрин, өз саһәләринизи јухарыја бәркидин.</li>
+<li>Сөһбәти көһнәдән вә ја јенидән, ја да јалныз сон месажы охујун.</li>
+</ul>
+<h3>⚡ Администраторлар үчүн даһа аз клик · Јени</h3>
+<p>Тикетдән бирбаша лазым олан ајара.</p>
+<ul>
+<li>Тәтбигин ајарлар сәһифәсини бир кликлә ачын.</li>
+<li>Саһәләри ҝөстәрмәк вә ја ҝизләтмәк үчүн саһәләрин дүзүлүшүнү (work item layout) ачын.</li>
+<li>Сон 200 тикетдә һансы саһәләрин надир долдурулдуғуна бахын вә онлары ҝизләдин.</li>
+<li>Тәтбигдән тәклиф ҝөндәрин вә ја хәта билдирин.</li>
+</ul>
+<h3>🛡️ Администратор нәзарәти · Тәкмилләшдирилиб</h3>
+<p>Тәтбиг командаја ујғунлашыр, әксинә јох.</p>
+<ul>
+<li>Истәнилән функсијаны һамы үчүн ачын вә ја сөндүрүн.</li>
+<li>Jira груплары үзрә кимин тәтбигдән истифадә етдијини, шаблонлары идарә етдијини, вахт гејд етдијини вә саһә аләтләриндән истифадә етдијини тәјин един.</li>
+<li>Шаблонлар, сијаһылар вә саһә ајарлары бүтүн вә ја јалныз бәзи лајиһәләрә аиддир.</li>
+<li>Canned Responses Pro, JSON вә ја CSV-дән идхал вә һәр шејин ҝери ихраҹы.</li>
+</ul>
+<h2 id="az-Cyrl-2">Сүрәтли башланғыҹ</h2>
 <ol>
 <li>Jira администратору <b>Apps → Progressive Canned Responses</b> сәһифәсини ачыр вә шаблонлар әлавә едир (вә ја онлары Canned Responses Pro, JSON вә ја CSV-дән идхал едир). Әввәлҹә админ сәһифәсинин јухарысында режими сечир: <b>🔤 Бир дил</b> (бир дилдә садә тәтбиг: инҝилис, алман, јапон вә ја һәр һансы диҝәр; дил, әлифба вә тәрҹүмә сечими олмадан) вә ја <b>🌐 Чохдилли</b> (бүтүн имканлар). Истәнилән вахт дәјишмәк олар.</li>
 <li>Аҝент тикети ачыр вә <b>Activity</b> бөлмәсиндә <b>📋 Canned Responses</b> табыны сечир.</li>
@@ -2333,7 +3233,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li>Лазым олса: сијаһыдан дәјәр сечин, мәтнин әлифбасыны дәјишин вә ја тәрҹүмә един.</li>
 <li><b>Мүштәријә ҹаваб вер</b> вә ја <b>Дахили гејд әлавә ет</b>.</li>
 </ol>
-<h2 id="az-Cyrl-2">Аҝентләр үчүн</h2>
+<h2 id="az-Cyrl-3">Аҝентләр үчүн</h2>
 <h3>Шаблон сечими</h3>
 <ul>
 <li><b>Јухары сыра, груплар үзрә (һәр шеј һәмишә ҝөрүнүр):</b> *Шаблонлар* (＋ Јени шаблон әлавә ет, ахтарыш, ▴ Шаблон сијаһысыны ҝизләт, ⊘ Сөндүрүлмүш шаблонлар, 🗑 Шаблонлары сил) · *Шаблонларын сырасы* (↕ Сырала: ән чох истифадә олунан әввәл / әлифба үзрә / мәним сырам, ✥ Шаблонлары әллә көчүр) · *Ҝөрүнүш* (Аа Форматлама (иконлар), 🏷 Шаблон адлары, Интерфејс дили) · *Ҹаваб дили* (Тәрҹүмә дили, Ҹаваб дили) · *Көмәк* (💡 Тәклиф ҝөндәр, ⇅ Билет саһәләринин дүзүлүшү, ⚙ Тәтбиг админи). Груп башлығына (▾/▸) кликләмәк ону јығыр вә ја ачыр; *Шаблонлар* бағлананда *Шаблонларын сырасы* вә шаблон сијаһысы да ҝизләнир. Һәр аҝентин сечими јадда сахланылыр. Таб <b>📋 Šabloni odgovora</b> адланыр (Comments јанында); билетин сағ тәрәфиндә, саһәләрин алтындакы <b>📋 Опен ҹаннед респонсес</b> дүјмәси бүтүн панели билетин үзәриндә бөјүк пәнҹәрәдә ачыр. Jira тәтбиг панелләрини һәмишә сағ сүтунун ашағысына гојур вә онлары көчүрмәјә иҹазә вермир. Даһа јухарыда олмасы үчүн <b>Details</b> вә <b>More fields</b> бөлмәләрини јығын (Jira буну һәр истифадәчи үчүн јадда сахлајыр). Һансы саһәләрин аз истифадә олундуғуну ҝөрмәк үчүн: <b>⇅ Wорк итем лајоут</b> → <b>📊 Wһиҹһ фиелдс аре рарелј усед?</b> – тәтбиг сон 200 билети јохлајыр вә „Һиде wһен емптј“ үчүн саһәләри төвсијә едир; <b>🙈 Опен лајоут анд һиде</b> дүзүлүш сәһифәсини ачыр. Бир нечә мәкан үчүн админ сәһифәсиндә <b>📊 Фиелдс</b> табындан истифадә един: мәканы вә нөвү сечин, сонра <b>Аналјсе фиелдс</b>. Бөјүк пәнҹәрәдә јазышма (тәсвир вә бүтүн месажлар) солда, шаблонлар вә ҹаваб исә сағдадыр. <b>⤢ Large window</b> панели билетин үзәриндә ачыр; <b>🗂 Ticket fields</b> сағ тәрәфдәки саһәләри ахтарыш вә редактә илә ҝөстәрир (мәтн, рәгәм, тарих, сијаһылар, Labels, Components, гијмәтләндирмә). Бөјүк пәнҹәрәдә: солда јазышма, ортада шаблонлар, сағда саһәләр; һәр сүтун ачылыб-сөндүрүлүр. Саһәләр Жирадакы кими груплашдырылыб (Your pinned fields, Details, More fields); 📍 саһәни сизин үчүн бәркидир.</li>
@@ -2402,7 +3302,7 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <figure class="fig"><div class="scr" aria-hidden="true"><div class="row"><span class="btn">📎 Attach file</span><span class="btn pri">Reply to customer</span><span class="btn">Add internal note</span></div>
 <div class="box info"><b>Files on this ticket</b><div class="row"><span class="cb"><i class="f-b">✓</i></span> uputstvo.pdf (200 KB)</div><div class="row"><span class="cb"></span> slika.png (1 KB)</div></div>
 <div class="txt">Poštovani, uspešno smo promenili status predmeta <u>CEOP-1042</u> u <b>Resolved</b>.<span class="f-b att">📎 <u>uputstvo.pdf</u></span></div><i class="cur c6"></i></div><figcaption>Билетдә олан фајллары әлавә един; кечид кими ҝөндәрилир.</figcaption></figure>
-<h2 id="az-Cyrl-3">Администраторлар үчүн</h2>
+<h2 id="az-Cyrl-4">Администраторлар үчүн</h2>
 <h3>Шаблонлар</h3>
 <ul>
 <li><b>＋ Јени шаблон әлавә ет</b> вә <b>✎ Редактә ет</b> һәм тикетдә, һәм дә админ сәһифәсиндә ишләјир: ад, категорија, дил, мәтн, форматлама вә Lat ⇄ Кир илә.</li>
@@ -2433,12 +3333,12 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 <li><b>Jira администраторлары:</b> әлавә олараг шаблонлары, сијаһылары, параметрләри вә тәрҹүмәләри идарә едир.</li>
 <li><b>Features &amp; permissions (админ сәһифәси → 🔐):</b> һәр функсијаны ачын вә ја сөндүрүн вә Jira групларыны сечин: тәтбигдән истифадә, билетдә шаблон вә сијаһыларын идарәси, вахт јазмаг, саһә аләтләри. Груп сечилмәсә = стандарт. Jira администраторларынын һәмишә һәр шеји вар. Стандарт олараг һәр шеј ачыгдыр.</li>
 </ul>
-<h2 id="az-Cyrl-4">Дилләр</h2>
+<h2 id="az-Cyrl-5">Дилләр</h2>
 <ul>
 <li><b>Интерфејс:</b> азәрбајҹан, өзбәк, газах, серб, боснија, монтенегро (һәр бири латын вә кирил), македон, инҝилис.</li>
 <li><b>Шаблонлар вә тәрҹүмә:</b> Азәрбајҹан, өзбәк, газах, серб, боснија вә монтенегро дилләри латын вә кирил әлифбасында, һәмчинин даһа 19 дил, о ҹүмләдән инҝилис, рус, түрк вә алман.</li>
 </ul>
-<h2 id="az-Cyrl-5">Мәхфилик вә тәһлүкәсизлик</h2>
+<h2 id="az-Cyrl-6">Мәхфилик вә тәһлүкәсизлик</h2>
 <ul>
 <li>Тәтбиг тамамилә Atlassian платформасында ишләјир (Runs on Atlassian). Мәлуматлар сајтынызын Forge јаддашында сахланылыр.</li>
 <li>Тәрҹүмә Atlassian Forge AI-дан истифадә едир. Мәтн Atlassian-дан кәнара чыхмыр.</li>
