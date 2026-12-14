@@ -48,6 +48,8 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <p>Per client and month: contracted, carried over, used, remaining, state.</p>
 <h2>6. Reports</h2>
 <p>Ready-made: invoice specification (one sheet per client, net/VAT/total), monthly summary, all tickets in detail, time check. Build your own with column order, invoice names, grouping, script (Latin/Cyrillic) and label language. Download as Excel, CSV or print/PDF, and <strong>save a frozen copy</strong> in the archive.</p>
+<p><strong>Report columns:</strong> remove a column with the <strong>×</strong> left of its name (↑ ↓ change the order); add a column in the row below the list: pick a group on the left (or <em>All fields</em>), then pick the field in "Add a field…".</p>
+<p><img alt="Remove column (×) and Add column" src="time-img/report-columns-en.png" /></p>
 <h2>7. On the ticket and before closing</h2>
 <p>The <strong>⏱ Instant Time</strong> panel shows time per level, work log, check result, category, amount and the client's remaining hours. Add <em>Validate details → Time check before closing</em> to a workflow transition to stop closing while time is missing or doesn't add up.</p>
 <h2>8. Language and keyboard</h2>
@@ -158,6 +160,63 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <ul>
 <li><strong>🌐 "Language, date and general" tab</strong> in Admin settings (right after Fields): interface languages, keyboards, where the counting month comes from and the billing period, currency and VAT. The Fields tab now has only which tickets count, time per level and the client.</li>
 <li><strong>📜 Show all on one page.</strong> For those who prefer scrolling: the button at the right above the tabs shows all admin settings on one page, one below the other. <strong>🗂 Back to tabs</strong> returns to tabs. The app remembers the choice per user.</li>
+</ul>
+<h2>v1.38</h2>
+<ul>
+<li><strong>Admin settings save themselves.</strong> Every change (e.g. removing a project so it shows "All projects") is saved automatically after 1.5 seconds and the button shows <strong>✓ Saved automatically</strong>. The <strong>💾 Save</strong> button is always active, at the top and bottom of every tab; it is yellow while saving.</li>
+</ul>
+<h2>v1.39</h2>
+<ul>
+<li><strong>One 💾 Save button</strong>, at the right above the content of each Admin settings tab, with its status next to it (Saving… / ✓ Saved automatically). The top row has only ➕ New Jira field and ↻ Reload fields.</li>
+</ul>
+<h2>v1.40</h2>
+<ul>
+<li><strong>Every section confirms the change.</strong> When you change something (e.g. projects), the top right corner of that section shows <strong>Saving…</strong>, then <strong>✓ Change saved</strong> (it disappears after a few seconds). If saving fails, a red <strong>Not saved</strong> with a <strong>Try again</strong> button appears.</li>
+</ul>
+<h2>v1.41</h2>
+<ul>
+<li><strong>↶ Undo in every section.</strong> After a change, <strong>↶ Undo</strong> appears at the top right of that section: it reverts the last change in that section (more clicks = more steps back) and the result is saved automatically.</li>
+<li><strong>↺ Reset to default</strong> left of 💾 Save resets only the current tab. It asks "Reset this tab to default settings?" first; if you change your mind, ↶ Undo in the sections brings the old values back.</li>
+</ul>
+<h2>v1.42</h2>
+<ul>
+<li><strong>📚 Saved setups</strong> (Admin settings, row above the tabs): type a name and click <strong>💾 Save as…</strong> to save the whole current configuration. Pick a setup from the list and click <strong>Apply</strong>; the app asks "Replace all current admin settings with this setup?". Applying saves automatically, and ↶ Undo in the sections brings back the previous values. All admins of the site see the setups (up to 20).</li>
+<li><strong>🔖 My filters</strong> (Overview → 🔎 Period and filters): save the chosen period and filters under a name, pick them later from the list, or click <strong>➕ New</strong> for empty filters. The list is personal (up to 30).</li>
+<li><strong>Who may save filters:</strong> everyone by default. In <strong>Admin settings → 🔐 Access → 🔖 Personal saved filters</strong> the admin picks users or Jira groups and the projects they may save filters for; turned off = nobody except admins.</li>
+</ul>
+<h2>v1.43</h2>
+<ul>
+<li><strong>▶ Show for the Timesheet too:</strong> the button block is the same for every table type, ▶ Show is always on top (reloads tickets from Jira), and ▶ Generate report in the Timesheet still recalculates the table.</li>
+<li><strong>⚖ Compare with work log</strong> (Timesheet, left panel, right under "Time from", when the source is time fields): one click adds Work log for comparison; below Total you get a ⚖ Work log row and a Difference row, and clicking a red difference lists only the tickets that differ.</li>
+<li><strong>Red differences:</strong> every non-zero difference between Work log and fields is shown as a bold red number (Work log vs fields, X×Y tables, ticket lists, Problems); zero stays plain.</li>
+</ul>
+<h2>v1.44</h2>
+<ul>
+<li><strong>Bottom space:</strong> the main and admin pages end with empty space, so a visible Windows taskbar does not hide the last fields.</li>
+<li><strong>Client (Admin → Fields):</strong> if the selected field is a date or number, or none is selected, a warning with a "Use Organizations" button appears; the list no longer offers date and number fields.</li>
+<li><strong>Field pickers (Admin):</strong> each list offers only fields that suit its purpose (time and rates: numbers; period: list or date; client: Organizations, user, list, text). The "All fields (N)" checkbox next to it lists every field; an unusual choice gets a marker.</li>
+</ul>
+<h2>v1.45</h2>
+<ul>
+<li><strong>Privacy:</strong> once a week the app asks Atlassian which user accounts were closed and removes their data: personal settings, the account ID in Ignore, the change log and Access rules, and replaces their name in archived reports with "—".</li>
+</ul>
+<h2>v1.46</h2>
+<ul>
+<li><strong>📑 Client report (monthly)</strong> (Reports → ready-made): sheets</li>
+<li><em>Overview</em> – support level × billing category, with total;</li>
+<li><em>List</em> – one row per level: a ticket with L1 and L2 time gets two rows; columns billing period, category, client, service type, level, ticket, reporter, date, summary, short description (labels as text: "General_questions." → "General questions."), note (that level's description fields + two-level note), hours; sorted by date, with an Excel filter;</li>
+<li><em>Invoice by level</em> – hours, hourly rate, net, VAT and total, billable only;</li>
+<li><em>Service type × level</em> – if a service type field is chosen;</li>
+<li><em>Contract by level</em> and <em>Contract usage by month</em> – if the contract start and contracted hours are set;</li>
+<li><em>Rule check</em> – tickets that break the rules (not in Word).
+  Only levels, columns and rows with a value are shown. With a billing period, only closed tickets of that period are included.</li>
+<li><strong>⬇ Word (.docx)</strong> in the download window (for every report): company header, title and period, the tables, an empty "Notes and comments" chapter for your text and the ticket list as an annex. Continue editing in Word.</li>
+<li><strong>Admin → 📑 Client report:</strong> support level field and option → level mapping (L1, L2, L3…), Split field and the values meaning "yes", service type field, up to 3 description fields per level, note text for two-level tickets, rules (Split has time on both levels; non-split only on its level; billing period = report month, empty/open/other month flagged; labels; summary; description per level), your company (Word header) and the contract per level (start month and contracted hours; rate = level default rate).</li>
+<li><strong>Problems → 📋 Report rules:</strong> pick a month and see which tickets break the rules that are on, and why, with a link to the ticket.</li>
+</ul>
+<h2>v1.47</h2>
+<ul>
+<li><strong>Columns:</strong> above the column list: "↑ ↓ change the order · ✕ removes the column"; ✕ has the tooltip "Remove column" and the add row starts with "➕ Add column:" (picture in chapter 6).</li>
 </ul></section><hr><section id="sr" lang="sr"><h1>Instant Time Preview &amp; Reporting — uputstvo (v1.0)</h1>
 <p>Vreme, provera i izveštaji za naplatu podrške u Jiri. Ništa nije zakucano: admin poveže svoja polja i pravila, a aplikacija radi sa njima.</p>
 <blockquote>
@@ -228,6 +287,10 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <ul>
 <li>Gotovi: <strong>Specifikacija za fakturu</strong> (list po klijentu, osnovica, PDV, ukupno), <strong>Mesečni zbirni</strong>, <strong>Svi tiketi detaljno</strong>, <strong>Provera vremena</strong>.</li>
 <li>Svoj izveštaj: kolone ovim redom, naziv na fakturi za svaku kolonu, grupisanje, list po klijentu, samo naplativo, PDV na dnu, decimalni sati, <strong>pismo</strong> (latinica/ćirilica) i jezik naziva kolona.</li>
+<li><strong>Kolone izveštaja:</strong> kolonu uklanjaš klikom na <strong>×</strong> levo od njenog naziva (strelice ↑ ↓ menjaju redosled), a novu kolonu dodaješ u redu ispod liste: levo izabereš grupu (ili <em>Sva polja</em>), pa u „Dodaj polje…“ izabereš polje.</li>
+</ul>
+<p><img alt="Ukloni kolonu (×) i Dodaj kolonu" src="docs/img/report-columns-sr.png" /></p>
+<ul>
 <li><strong>⬇ Preuzmi:</strong> Excel (.xlsx), CSV (; sa decimalnim zarezom ili , sa tačkom) ili štampa / PDF.</li>
 <li><strong>🗄 Sačuvaj ovaj izveštaj (arhiva):</strong> zamrznuto stanje, npr. ono što je poslato uz fakturu; kasnije izmene u Jiri ga ne menjaju.</li>
 </ul>
@@ -357,4 +420,61 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <ul>
 <li><strong>🌐 Kartica „Jezik, datum i opšte“</strong> u Admin podešavanjima (odmah posle Polja): jezici interfejsa, tastature, odakle se uzima mesec obračuna i fakturni period, valuta i PDV. Kartica Polja sada ima samo obuhvat tiketa, vreme po nivoima i klijenta.</li>
 <li><strong>📜 Sve na jednoj strani.</strong> Ko više voli da skroluje: dugme desno iznad kartica prikazuje sva admin podešavanja na jednoj strani, jedno ispod drugog. <strong>🗂 Nazad na kartice</strong> vraća kartice. Aplikacija pamti izbor za svakog korisnika.</li>
+</ul>
+<h2>v1.38</h2>
+<ul>
+<li><strong>Admin podešavanja se čuvaju sama.</strong> Svaka izmena (npr. uklonjen projekat, pa ostaje „Svi projekti“) čuva se automatski posle 1,5 sekunde, a pored dugmeta piše <strong>✓ Sačuvano automatski</strong>. Dugme <strong>💾 Sačuvaj</strong> je uvek aktivno i nalazi se na vrhu i dnu svake kartice; žuto je dok čuvanje traje.</li>
+</ul>
+<h2>v1.39</h2>
+<ul>
+<li><strong>Jedno dugme 💾 Sačuvaj</strong>, desno iznad sadržaja svake kartice u Admin podešavanjima, a pored njega stanje (Čuvam… / ✓ Sačuvano automatski). Gornji red ima samo ➕ Novo Jira polje i ↻ Ponovo učitaj polja.</li>
+</ul>
+<h2>v1.40</h2>
+<ul>
+<li><strong>Svaki odeljak potvrđuje izmenu.</strong> Kad nešto promeniš (npr. projekte), u gornjem desnom uglu tog odeljka piše <strong>Čuvam…</strong>, pa <strong>✓ Izmena je sačuvana</strong> (nestaje posle nekoliko sekundi). Ako čuvanje ne uspe, piše crveno <strong>Nije sačuvano</strong> i dugme <strong>Pokušaj ponovo</strong>.</li>
+</ul>
+<h2>v1.41</h2>
+<ul>
+<li><strong>↶ Poništi u svakom odeljku.</strong> Gore desno u odeljku koji si menjao pojavi se <strong>↶ Poništi</strong>: vraća poslednju izmenu baš u tom odeljku (više klikova = više koraka unazad), a vraćeno se odmah samo sačuva.</li>
+<li><strong>↺ Vrati podrazumevano</strong> levo od 💾 Sačuvaj vraća početna podešavanja samo za karticu na kojoj si. Pre toga pita „Vratiti podrazumevana podešavanja za ovu karticu?“; ako se predomisliš, ↶ Poništi u odeljcima vraća staro.</li>
+</ul>
+<h2>v1.42</h2>
+<ul>
+<li><strong>📚 Snimljena podešavanja</strong> (Admin podešavanja, red iznad kartica): upiši naziv i klikni <strong>💾 Sačuvaj kao…</strong> da sačuvaš celo trenutno podešavanje. Iz liste izaberi snimak i klikni <strong>Primeni</strong>; aplikacija pita „Zameniti sva trenutna admin podešavanja ovim snimkom?“. Primena se čuva sama, a ↶ Poništi u odeljcima vraća prethodno. Snimke vide svi admini sajta (do 20).</li>
+<li><strong>🔖 Moji filteri</strong> (Pregled → 🔎 Period i filteri): sačuvaj izabrani period i filtere pod imenom, kasnije ih izaberi iz liste ili klikni <strong>➕ Novi</strong> za prazne filtere. Lista je lična, za svakog korisnika (do 30).</li>
+<li><strong>Ko sme da snima filtere:</strong> podrazumevano svi. U <strong>Admin podešavanja → 🔐 Pristup → 🔖 Lični snimljeni filteri</strong> admin bira korisnike ili Jira grupe i projekte za koje smeju da snimaju; isključeno = niko osim admina.</li>
+</ul>
+<h2>v1.43</h2>
+<ul>
+<li><strong>▶ Prikaži i za Timesheet:</strong> blok dugmadi je isti za sve vrste tabela, ▶ Prikaži je uvek na vrhu (učitava tikete iz Jire), a ▶ Generiši izveštaj u Timesheetu i dalje preračunava tabelu.</li>
+<li><strong>⚖ Uporedi sa Work log</strong> (Timesheet, levi panel, odmah ispod „Vreme iz“, kad je izvor vremenska polja): jedan klik dodaje Work log za poređenje; ispod Ukupno se pojave red ⚖ Work log i red Razlika, a klik na crvenu razliku prikazuje samo tikete koji se razlikuju.</li>
+<li><strong>Crvene razlike:</strong> svaka razlika između Work loga i polja koja nije nula prikazana je crvenim podebljanim brojem (tabela Work log vs polja, X×Y tabele, liste tiketa, Problemi); nula ostaje obična.</li>
+</ul>
+<h2>v1.44</h2>
+<ul>
+<li><strong>Prostor na dnu:</strong> glavna i admin strana na kraju imaju prazan prostor, pa ni uključen Windows taskbar ne sakriva poslednja polja.</li>
+<li><strong>Klijent (Admin → Polja):</strong> ako je izabrano polje datum ili broj, ili nijedno, pojavi se upozorenje i dugme „Koristi Organizations“; lista više ne nudi polja tipa datum i broj.</li>
+<li><strong>Izbor polja (Admin):</strong> svaka lista nudi samo polja koja odgovaraju nameni (vreme i cene: brojevi; period: lista ili datum; klijent: Organizations, korisnik, lista, tekst). Polje „Sva polja (N)“ pored liste prikazuje sva polja; neuobičajeno izabrano polje dobija oznaku.</li>
+</ul>
+<h2>v1.45</h2>
+<ul>
+<li><strong>Privatnost:</strong> jednom nedeljno aplikacija pita Atlassian koji su korisnički nalozi zatvoreni i uklanja njihove podatke: lična podešavanja, account ID u Ignoriši, dnevniku izmena i pravilima Pristupa, a ime u arhiviranim izveštajima zamenjuje sa „—“.</li>
+</ul>
+<h2>v1.46</h2>
+<ul>
+<li><strong>📑 Izveštaj za klijenta (mesečni)</strong> (Izveštaji → gotovi izveštaji): listovi</li>
+<li><em>Pregled</em> – nivo podrške × kategorija naplate, sa ukupno;</li>
+<li><em>Lista</em> – jedan red po nivou: tiket sa L1 i L2 vremenom ima dva reda; kolone fakturni period, kategorija, klijent, vrsta održavanja, nivo, tiket, reporter, datum, naslov, kratak opis (labele kao tekst: „Opšta_pitanja.“ → „Opšta pitanja.“), napomena (polja opisa tog nivoa + tekst za dva nivoa), sati; sortirano po datumu, sa Excel filterom;</li>
+<li><em>Faktura po nivoima</em> – sati, cena sata, osnovica, PDV i ukupno, samo naplativo;</li>
+<li><em>Vrsta održavanja × nivo</em> – ako je izabrano polje vrste održavanja;</li>
+<li><em>Ugovor po nivoima</em> i <em>Utrošak ugovora po mesecima</em> – ako su upisani početak ugovora i ugovoreni sati;</li>
+<li><em>Provera pravila</em> – tiketi koji ne poštuju pravila (ne ulazi u Word).
+  Prikazuju se samo nivoi, kolone i redovi koji imaju vrednost. Sa fakturnim periodom ulaze samo zatvoreni tiketi tog perioda.</li>
+<li><strong>⬇ Word (.docx)</strong> u prozoru za preuzimanje (za svaki izveštaj): zaglavlje firme, naslov i period, tabele, prazno poglavlje „Napomene i komentari“ za vaš tekst i lista tiketa kao prilog. Dalje se uređuje u Word-u.</li>
+<li><strong>Admin → 📑 Izveštaj za klijenta:</strong> polje nivoa podrške i dodela opcija nivoima (L1, L2, L3…), polje Split i vrednosti koje znače „da“, polje vrste održavanja, do 3 polja opisa po nivou, tekst napomene kad tiket ima dva nivoa, pravila (Split ima vreme na oba nivoa; tiket koji nije Split ima vreme samo na svom nivou; fakturni period = mesec izveštaja, a prazan, otvoren tiket ili drugi mesec se označe; labele; summary; opis po nivou), vaša firma (zaglavlje Word-a) i ugovor po nivoima (početni mesec i ugovoreni sati; cena = podrazumevana cena nivoa).</li>
+<li><strong>Problemi → 📋 Pravila za izveštaj:</strong> izaberi mesec i vidi koji tiketi ne poštuju uključena pravila i zašto, sa linkom na tiket.</li>
+</ul>
+<h2>v1.47</h2>
+<ul>
+<li><strong>Kolone:</strong> iznad liste kolona piše „↑ ↓ menjaju redosled · ✕ uklanja kolonu“, ✕ ima opis „Ukloni kolonu“, a red za dodavanje počinje sa „➕ Dodaj kolonu:“ (slika u poglavlju 6).</li>
 </ul></section><footer><a href="index.html">Home</a> · <a href="time-uputstvo.html">Documentation</a> · <a href="time-privacy.html">Privacy policy</a> · <a href="time-terms.html">Terms of service</a> · <a href="sla.html">Support &amp; SLA</a> · <a href="https://cosacar70.atlassian.net/servicedesk/customer/portal/2">Support</a> · <a href="mailto:support@babazagaapps.com">support@babazagaapps.com</a><br><small>Baba Zaga Apps is an independent partner in the Atlassian Marketplace. Jira and Jira Service Management are trademarks of Atlassian; this app is not made or endorsed by Atlassian.</small></footer></body></html>
