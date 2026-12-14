@@ -1,0 +1,360 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>User guide – Instant Time Preview &amp; Reporting</title><style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:860px;margin:40px auto;padding:0 20px;line-height:1.6;color:#172B4D}h1,h2{color:#0F766E}a{color:#0F766E}header{display:flex;gap:14px;align-items:center;margin-bottom:24px}header img{width:56px;height:56px;border-radius:12px}footer{margin-top:40px;font-size:14px;color:#626F86}img{max-width:100%;border:1px solid #ddd;border-radius:6px}blockquote{background:#F0FDFA;border-left:4px solid #0F766E;margin:16px 0;padding:8px 16px}nav.lang a{margin-right:12px}</style></head><body><header><img src="time-logo-144.png" alt=""><div><strong>Instant Time Preview &amp; Reporting</strong><br><span>Time check · Billing · Reports · by Baba Zaga Apps</span></div></header><nav class="lang"><a href="#en">English</a><a href="#sr">Srpski</a></nav><section id="en" lang="en"><h1>Instant Time Preview &amp; Reporting — user guide (v1.0)</h1>
+<p>Time overview, time check and billing reports for support work in Jira. Nothing is hard-coded: the admin maps their own fields and rules.</p>
+<blockquote>
+<p>🛠 <strong>Need something specific?</strong> If you need a view, report or rule the app does not have, write to <strong>support@babazagaapps.com</strong> and describe in detail what you need (an example table, fields, how you calculate). We build it custom and send a quote at a fair price; good ideas often make it into the app for everyone.</p>
+</blockquote>
+<h2>1. Your fields, your rules (admin)</h2>
+<ul>
+<li><strong>Instant, no Admin needed:</strong> the main page detects fields by name and shows the quick table right away. A blue box lists what was detected; an admin clicks "Keep these settings" to save them.</li>
+<li><strong>⚙ Edit names and prices</strong> (above the table, admin): level names, rate field or fixed hourly rate, ➕ add any number field as a time row, currency, VAT and whether rates include VAT.</li>
+<li><strong>⚡ Quick setup (detect fields):</strong> on the main page (before setup) and in Admin settings. Finds fields by name: L1, L2… (time), V1, V2… (hourly rate), Period / Billing period, a billable choice (options starting with Yes/Da are billable), Time entry date (otherwise the resolution date) and Organizations. Shows what it found; one click saves and opens the tables. Fine-tune by hand afterwards.
+Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong> (or <strong>⚙ Admin settings</strong> on the main page).</li>
+<li><strong>🎯 Which tickets count:</strong> projects; only closed tickets (default), chosen statuses or all; extra JQL. On the main page, next to Load, each user picks one or more projects (remembered; within the admin list if the admin limited projects).</li>
+<li><strong>⏱ Time:</strong> as many support levels as you need. Each level has a time field (hours or minutes), an hourly rate field and a fallback rate. Official billing time comes from the fields or from the work log.</li>
+<li><strong>📅 Date:</strong> the counting month comes from a date field (e.g. Time entry date), resolution date, creation date or a select field. The <strong>billing period</strong> is a separate select field that must match the counting month.</li>
+<li><strong>💰 Financial:</strong> currency, VAT rate, rates <strong>without VAT</strong> (added on top) or <strong>with VAT included</strong>. Reports always show net, VAT and total.</li>
+<li><strong>👥 Client:</strong> the field that says who the work is for (e.g. Organizations).</li>
+<li><strong>☑ Billing categories:</strong> create your own (Regular billable, Extra billable, Not billed, Included in contract…), each billable or not, and link every option of your choice fields to a category.</li>
+<li><strong>🧾 Invoice names:</strong> each column shows the app name, the Jira field name and the <strong>name on the invoice</strong> side by side; per language: <code>en=Support L1; sr-Cyrl=Подршка</code>.</li>
+<li><strong>📦 Contracted hours:</strong> monthly hours per client, carry-over, warning threshold.</li>
+<li><strong>🔍 Check and access:</strong> allowed difference, rules for the check before closing, groups that may see the data.</li>
+</ul>
+<h2>2. Instant &amp; custom report (first tab)</h2>
+<p>Tab order: <strong>⚡ Instant &amp; custom report</strong>, <strong>📄 Monthly report</strong> (this month by default), 🔍 Time check, 📅 Billing period, 📦 Contracted hours, 🗒 Change log, <strong>⚙ Settings</strong> (admins: names, prices, VAT, link to all settings), ℹ About.</p>
+<ul>
+<li><strong>Filters on top / on the left</strong> (remembered per user): projects, period by, period, ticket status, match with the billing period field + value, group by, extra list columns, <strong>Show</strong>; prices <strong>excl. VAT</strong> / <strong>incl. VAT</strong> toggles, <strong>Export</strong>, <strong>Explanation</strong>. Saved with the table.</li>
+<li><strong>⚡ Quick table</strong> (first ready table, <em>Quick time overview</em>): <strong>Rows</strong> are time fields (L1 × L2 × L3, ✕ removes, ➕ adds), <strong>Columns</strong> are <em>Billable / Not billed</em> or any field (grouped: Time, Date, Money, Choice… or All fields). The <strong>Result</strong> shows ticket count, period and projects, a billing-period warning, the hours table with totals, "No values in this period" and the price table (rate/h excl. VAT, amount, rate/h incl. VAT, VAT, amount incl. VAT), billable only.</li>
+<li><strong>Statuses in the table:</strong> checkboxes (closed by default); below, <strong>Other statuses – not in the table</strong> with counts with/without values, time and an <strong>Include</strong> box.</li>
+<li><strong>Details – groups and ticket lists:</strong> by status, by any field (e.g. Labels), tickets with / without values, other statuses, in the period but not in the billing period and the other way round; lists show ticket, summary, closed date, status, chosen field, level times and the column.</li>
+<li><strong>Click a number = ticket list:</strong> every number or group is a link that lists exactly those tickets with a filter chip and "Show all". Labels are counted one by one.</li>
+<li><strong>In the billing period but not in the period:</strong> the billing-period field is set to the viewed month, but by closing date the ticket is not in it (still open or closed in another month); and the other way round.</li>
+<li><strong>⚖ Compare:</strong> boxes for hours and rate per level; values in parentheses are recalculated with your numbers, the others are the real Jira values. An empty box uses the real value.</li>
+<li><strong>Toolbar:</strong> New table, Rename, Share, Save, Save as copy, Delete, Edit names and prices (admin).</li>
+<li><strong>X / Y table:</strong> pick rows (client, agent, month, billing option, ticket…), columns (month, category…) and the values summed in the cells. Row and column totals included.</li>
+<li><strong>💰 Price table</strong> under the time table: same rows and columns, as amounts.</li>
+<li><strong>List of tickets</strong> with your columns in your order, grouping and subtotals.</li>
+<li>Fields are picked by group (Time, Date, Financial, Choice, Client and people, Ticket, Check) or from <strong>All fields</strong>. Ready-made tables can be changed and saved as personal or shared.</li>
+<li><strong>📅 Quick period:</strong> this month, last month, this week, last week, today, yesterday, a chosen day or month, or from–to; by counting date, resolution date or created date. Works in reports too; the report title shows the period.</li>
+<li><strong>➕ Filter by field:</strong> pick a field category (Time, Date, Money, Choice, People, Ticket), then the field and the values to include (up to 6).</li>
+<li><strong>Ready shared table</strong> <em>Clients and tickets · levels · time and price</em> is created as soon as the admin sets up levels: client and ticket rows, L1/L2… columns, billable and non-billable time, price table below, this month.</li>
+</ul>
+<h2>2a. 🗓 Timesheet</h2>
+<p>Left filter panel: work log (date of work, author) or time fields (counting date, assignee); days, weeks or months; period; weekends; users; projects; statuses; group by; categorize by. Applied filters show as chips with ✕ and Clear all; <strong>Generate report</strong> builds the grid with row and column totals.</p>
+<h2>3. Time check</h2>
+<p>Work log vs. time fields per ticket and per agent. <strong>🙈 Ignore</strong> accepts that exact difference; if the times change later, the ticket shows up again.</p>
+<h2>4. Billing period</h2>
+<p>Pick a month and check it: wrong period, empty period, and still-open tickets that won't be counted. Select tickets and set the suggested month, this month, next month or clear it. A confirmation shows every change first; changes go to Jira history and the app's change log.</p>
+<h2>5. Contracted hours</h2>
+<p>Per client and month: contracted, carried over, used, remaining, state.</p>
+<h2>6. Reports</h2>
+<p>Ready-made: invoice specification (one sheet per client, net/VAT/total), monthly summary, all tickets in detail, time check. Build your own with column order, invoice names, grouping, script (Latin/Cyrillic) and label language. Download as Excel, CSV or print/PDF, and <strong>save a frozen copy</strong> in the archive.</p>
+<h2>7. On the ticket and before closing</h2>
+<p>The <strong>⏱ Instant Time</strong> panel shows time per level, work log, check result, category, amount and the client's remaining hours. Add <em>Validate details → Time check before closing</em> to a workflow transition to stop closing while time is missing or doesn't add up.</p>
+<h2>8. Language and keyboard</h2>
+<p>Interface in English, Serbian (Latin/Cyrillic), Bosnian, Montenegrin, Croatian and Macedonian. <strong>⌨ ENG / LAT / ЋИР</strong> converts what you type.</p>
+<p>Runs on Atlassian (Forge): data never leaves Jira; searches run as the user, so everyone sees only tickets they may see.</p>
+<h2>🧭 Suggested views and 🔐 access (v1.13)</h2>
+<ul>
+<li><strong>Suggested views</strong> (button above the Table picker; opens by itself the first time): your site's fields grouped (★ recommended). "Show all fields in this group" lists every other Jira field of that kind; ➕ adds it to all field pickers. Below are models: Time overview, By support level, Billable / not billable, Value, Work log vs fields, Billing period. Pick "By:", period and extras, then <strong>Add</strong> (personal) or <strong>Add for everyone</strong> (admin).</li>
+<li><strong>All fields:</strong> every field picker has an "All fields" switch to use any Jira field (number as time in hours or as amount, date, choice, person, text). Remembered per user.</li>
+<li><strong>Admin → 🔐 Access:</strong> everything is open by default. Models and "All fields" can be turned off or limited to Jira groups and people. <strong>Teams</strong> = one or more Jira groups; a ticket's time goes to the assignee's team, a work log to its author's team; shown as the <strong>Team</strong> field. <strong>Who sees whose time:</strong> default + ordered rules (everyone's, own, own teams, selected teams). Jira admins always see everything.</li>
+</ul>
+<h2>🗓 Timesheet by support level (v1.14)</h2>
+<p>With support levels configured, Timesheet opens as rows by <strong>support level</strong> × <strong>columns</strong> Billable (h) / Non-billable (h) / Total (h), with the total row at the bottom (v1.15). "Columns" can be switched back to time (day/week/month) or any field; "then by" adds sub-groups with Σ. "Rows: group by" and "then by" accept any field. Every number opens its ticket list. "—" as assignee means the ticket has no assignee.</p>
+<p><strong>Field mode (v1.16):</strong> in Timesheet each time field has ➕ Add up, ⚖ Compare (not added; shown below Total with a "Difference (Σ − field)" row, green at 0, red otherwise), ➖ Subtract or ▦ New table. Work log defaults to Compare. Clicking a red difference lists only the tickets that differ, biggest first.</p>
+<h2>🗂 Tabs (v1.17)</h2>
+<ol>
+<li><strong>⚡ Overview:</strong> all tables in one place: ⚡ Quick / ▦ X×Y / ☰ List / 🗓 Timesheet, all saved as tables. 2. <strong>📄 Monthly report.</strong> 3. <strong>⚠ Problems:</strong> time check and billing period. 4. <strong>📦 Contracted hours</strong> (only when contracts exist). 5. <strong>⚙ Settings</strong> (admin, incl. change log). ℹ About is a button in the header.</li>
+</ol>
+<h2>📦 Clients: budget and prices (v1.18)</h2>
+<p><strong>Admin → Clients: budget and prices.</strong> Three ways (can be combined): <strong>⚡ Simple view</strong> – enter here once and save; <strong>🔗 Linked view</strong> – link a price field you already have in Jira (e.g. V1, V2); <strong>🛠 Pro view</strong> – create new number fields in Jira and let Quick setup link them. Budgets are always entered here. Per client: a budget in hours and/or amount (monthly or yearly, carry-over, alert at your % and at 100%) and special prices per level (empty = general level price). Price order: ticket price field → client price → general level price. Import from CSV: <code>Client;Budget h;Budget amount;L1;L2</code>. The <strong>📦 Client budgets</strong> tab shows used vs budget in hours and money, remaining and state; click Used for the tickets.</p>
+<h2>v1.21</h2>
+<ul>
+<li>Clickable numbers in tables line up under their column header, together with zeros.</li>
+<li>⭐ <strong>Value</strong> is now by support level: rows L1, L2…, columns Billable / Non-billable / Total with hours, net, VAT and gross, plus a total row.</li>
+<li>If tickets have no assignee (e.g. imported), ready tables grouped by agent group by project instead.</li>
+<li>All levels and Billable / Non-billable columns are shown by default even when zero, so nothing seems to vanish. The <strong>Hide zeros</strong> switch (Quick table and Timesheet) hides them.</li>
+<li><strong>Quick table by agent or team:</strong> pick agents (one, several or all) and teams in the filter bar. "Show by": <em>Combined</em> = one table; <em>Agent</em> / <em>Team</em> / any field (e.g. a user field "Resolved by") = one block per value, one under another, each with time by level and amount without and with VAT; Σ Total at the end. The agent comes from a ticket field (Assignee or the field you pick), because L1/L2 time is stored on the ticket.</li>
+<li><em>Agent</em> is the person the ticket is assigned to (Assignee). Jira has no separate "closed by" field (only the ticket history). If you need it, create a user field such as "Resolved by", let Jira Automation fill it on close, and pick it in "Show by".</li>
+<li><strong>Closed by:</strong> in the filters turn on "Closed by (from history, slower loading)" and pick <em>Closed by</em> in "Show by". The app reads from the ticket history who last moved the ticket to its closed status. Off by default; the setting is remembered per user.</li>
+<li>⭐ <strong>Work log vs fields</strong> now lists every ticket where time differs, including those without work log or without filled fields. When an X/Y table is empty, a note explains why and shows how many tickets the period has per check status.</li>
+</ul>
+<h2>Difference: work log vs fields (step by step)</h2>
+<p>The app compares the time entered in the level fields (L1, L2…) with the work log time of the same ticket. A difference means time was not entered the same in both places.</p>
+<p><strong>1. Where you see it.</strong> Overview → <strong>🗓 Timesheet</strong>, source "Fields". Work log is in <strong>Compare</strong> mode: it is not added to the sum; below Σ Total you get a "⚖ Work log" row and a <strong>Difference (Σ − Work log)</strong> row. Green <strong>0</strong> = everything matches. Red, e.g. <strong>+1:30 · 2 tickets</strong> = 1:30 more in the fields than in the work log, on 2 tickets.</p>
+<p><img alt="Difference row in the Timesheet" src="time-img/razlika-1-en.png" /></p>
+<p><strong>2. Click the red number</strong> to open a list of exactly those tickets, biggest difference first: Level 1, Level 2, Work log, Difference. Click the ticket key to open it in Jira and fix the time. <strong>Ignore</strong> accepts exactly that difference (e.g. contract time); if the time changes later, the ticket shows again. <strong>✕ Show all</strong> brings back all tickets.</p>
+<p><img alt="List of tickets that differ" src="time-img/razlika-2-en.png" /></p>
+<p><strong>3. Same elsewhere:</strong> the ⭐ ready table <strong>Work log vs fields</strong> (X/Y, every ticket with a difference, including those without work log) and <strong>⚠ Problems → Check</strong>. If a table is empty, a note shows how many tickets the period has per check status (Matches, Differs, No work log…).</p>
+<p>The allowed difference (tolerance in minutes) is set in Admin → 🔍 Check and access.
+- The Overview is split into separate sections (cards with a shadow): 📋 Table, 🧩 Table layout, 🔎 Period and filters, 📊 Result.</p>
+<h2>v1.22</h2>
+<ul>
+<li>Details – groups and ticket lists opens on <strong>By: Labels</strong> (field can be changed there); one view is always on.</li>
+<li>In Details, right of the buttons, tick boxes <strong>Closed</strong> and <strong>Open</strong> (by Jira status category: Done = closed). Both are on by default and filter only Details, not the totals above.</li>
+</ul>
+<h2>v1.23</h2>
+<ul>
+<li>Check: level fields with <strong>0</strong> count as empty. 0 in the fields and no work log = <strong>No time at all</strong>; 0 in the fields with a work log = <strong>Fields empty</strong>.</li>
+</ul>
+<h2>v1.24</h2>
+<ul>
+<li>Overview: settings on top in <strong>tabs</strong> 📋 Table · 🧩 Table layout · 🔎 Period and filters (one at a time), and right below them always <strong>📊 Result</strong>. Every change shows in the result right away; the <strong>Show</strong> button only reloads tickets from Jira.</li>
+</ul>
+<h2>v1.25</h2>
+<ul>
+<li>⭐ Ready tables are on their own row below the title, all visible (no "More views").</li>
+<li>The <strong>▶ Show</strong> button is always visible right below the tabs. It turns blue when you change something; clicking reloads tickets from Jira and refreshes the result (the result otherwise updates right away).</li>
+</ul>
+<h2>v1.26</h2>
+<ul>
+<li>When another table is open, a <strong>↩ Back to the start view</strong> button appears next to <strong>▶ Show</strong>: it returns to ⚡ Quick time overview (the start screen) and the 📋 Table tab. Clicking the first ⭐ Ready tables button does the same.</li>
+<li><strong>Client</strong> column: when no client field is chosen in the settings, the app uses the recognized field (e.g. JSM <strong>Organizations</strong>) automatically. Save it for good with "Keep these settings" or in Admin → Fields.</li>
+</ul>
+<h2>v1.27</h2>
+<ul>
+<li><strong>▶ Show</strong> is a real blue button, always visible below the tabs. When you change something it turns yellow with a dot (▶ Show •): clicking reloads tickets from Jira.</li>
+</ul>
+<h2>v1.28</h2>
+<ul>
+<li>The <strong>▶ Show</strong> row is a framed colored bar below the tabs: blue, yellow when something changed.</li>
+</ul>
+<h2>v1.29</h2>
+<ul>
+<li>After every change the <strong>▶ Show</strong> bar blinks for a few seconds (yellow ↔ orange), then stays yellow until you click Show.</li>
+</ul>
+<h2>v1.30</h2>
+<ul>
+<li>The <strong>▶ Show</strong> bar blinks all the time (once a second) to catch your eye: <strong>blue</strong> when nothing changed, <strong>yellow ↔ orange</strong> while changes (or a newly picked table) wait for Show.</li>
+<li>New <strong>✏️ Edit table</strong> button in the "Table:" row opens the 🧩 Table layout tab (rows, columns, table type). Period and filters are in 🔎 Period and filters. Every table can be changed, ready ones too: changing a ready table makes it your own copy; keep it with <strong>💾 Save</strong>.</li>
+</ul>
+<h2>v1.31</h2>
+<ul>
+<li><strong>✏️ Edit table</strong> and <strong>▶ Show</strong> are together in one framed, blinking block at the end of the "Table:" row (wraps on narrow screens). Hover a button for its explanation. The same block (Show) is also at the bottom of the 🧩 Table layout and 🔎 Period and filters tabs. The separate bar below is gone.</li>
+</ul>
+<h2>v1.32</h2>
+<ul>
+<li><strong>✏️ Edit table</strong> and <strong>▶ Show</strong> are stacked, same width, in the framed blinking block on the right of the 📋 Table section (next to the ready tables and the "Table:" row).</li>
+</ul>
+<h2>v1.33</h2>
+<ul>
+<li>In the 🧩 Table layout and 🔎 Period and filters tabs, next to <strong>▶ Show</strong>, there is a <strong>✓ Done – back to table</strong> button: it returns to the 📋 Table tab (your changes stay).</li>
+</ul>
+<h2>v1.34</h2>
+<ul>
+<li>In the 🧩 Table layout and 🔎 Period and filters tabs the blinking block is on the right of the section (like on the 📋 Table tab): <strong>▶ Show</strong> on top, <strong>✓ Done – back to table</strong> below, same width.</li>
+</ul>
+<h2>v1.35</h2>
+<ul>
+<li>The blinking block is the same everywhere: <strong>▶ Show</strong> always on top. Below it is <strong>✏️ Edit table</strong> on the 📋 Table tab, and <strong>✓ Done – back to table</strong> in the 🧩 Table layout and 🔎 Period and filters tabs.</li>
+</ul>
+<h2>v1.36</h2>
+<ul>
+<li><strong>⌨ Keyboards like in Canned Responses.</strong> The ⌨ button at the top cycles ENG → LAT → the script of each keyboard turned on. The admin picks keyboards in <strong>Admin settings → ⌨ Keyboards on the ⌨ button</strong>: Serbian (also Bosnian and Montenegrin), Macedonian, Russian, Ukrainian, Belarusian, Bulgarian, Uzbek, Kazakh, Azerbaijani, Greek, Georgian, Armenian. Serbian and Macedonian are on by default. Turn all off and the button is hidden.</li>
+<li>The keyboard is <strong>linked to the interface language</strong>: pick Cyrillic and it switches to ЋИР; Latin → LAT; English → ENG. You can still change it with the button.</li>
+<li><strong>🌐 Interface languages like in Canned Responses.</strong> Besides Serbian, Bosnian and Montenegrin (Latin and Cyrillic), Croatian, Macedonian and English, there are now <strong>Uzbek, Kazakh and Azerbaijani</strong>, each in Latin and Cyrillic (15 in total). In <strong>Admin settings → 🌐 Interface languages</strong> the admin picks which languages users see in the menu at the top; none turned on = all. A user whose language is turned off gets the closest one (e.g. Serbian Latin instead of Cyrillic) or English.</li>
+</ul>
+<h2>v1.37</h2>
+<ul>
+<li><strong>🌐 "Language, date and general" tab</strong> in Admin settings (right after Fields): interface languages, keyboards, where the counting month comes from and the billing period, currency and VAT. The Fields tab now has only which tickets count, time per level and the client.</li>
+<li><strong>📜 Show all on one page.</strong> For those who prefer scrolling: the button at the right above the tabs shows all admin settings on one page, one below the other. <strong>🗂 Back to tabs</strong> returns to tabs. The app remembers the choice per user.</li>
+</ul></section><hr><section id="sr" lang="sr"><h1>Instant Time Preview &amp; Reporting — uputstvo (v1.0)</h1>
+<p>Vreme, provera i izveštaji za naplatu podrške u Jiri. Ništa nije zakucano: admin poveže svoja polja i pravila, a aplikacija radi sa njima.</p>
+<blockquote>
+<p>🛠 <strong>Treba vam nešto posebno?</strong> Ako vam treba pregled, izveštaj ili pravilo koje aplikacija nema, pišite na <strong>support@babazagaapps.com</strong> i opišite što detaljnije šta vam treba (primer tabele, polja, kako računate). Napravićemo po meri i poslati ponudu po povoljnoj ceni; dobre ideje često uđu u aplikaciju za sve.</p>
+</blockquote>
+<h2>1. Vaša polja, vaša pravila (admin)</h2>
+<ul>
+<li><strong>Instant, bez Admina:</strong> čim otvorite Apps → Instant Time Preview &amp; Reporting, aplikacija sama prepozna polja po nazivu i odmah prikaže brzu tabelu. Plavi okvir kaže šta je prepoznato; admin klikne „Zadrži ova podešavanja" da ih trajno sačuva.</li>
+<li><strong>⚙ Uredi nazive i cene</strong> (iznad tabele, admin): nazivi nivoa, polje cene ili fiksna cena po satu, ➕ dodavanje bilo kog brojčanog polja kao reda vremena, valuta, PDV i da li cene već sadrže PDV.</li>
+<li>
+<p><strong>⚡ Brzo podešavanje (prepoznaj polja):</strong> na glavnoj strani (dok ništa nije podešeno) i u Admin podešavanjima. Aplikacija nađe polja po nazivu: L1, L2… (vreme), V1, V2… (cena sata), Period / Fakturni period, Naplaćuje se (opcije koje počinju sa „Da" se naplaćuju), Time entry date (ako ga nema, mesec po datumu rezolucije) i Organizations. Pokaže šta je našla; jednim klikom sačuvate i otvarate tabele. Sve se posle može doterati ručno.
+Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong> (ili dugme <strong>⚙ Admin podešavanja</strong> na glavnoj stranici).</p>
+</li>
+<li>
+<p><strong>🎯 Koji tiketi se računaju:</strong> projekti, samo zatvoreni tiketi (podrazumevano), izabrani statusi ili svi, plus dodatni JQL uslov. Na glavnoj strani, pored dugmeta Učitaj, svaki korisnik bira jedan ili više projekata (pamti se; ako je admin ograničio projekte, bira se unutar te liste).</p>
+</li>
+<li><strong>⏱ Vreme:</strong> nivoi podrške koliko vam treba (Nivo 1, Nivo 2…). Svaki nivo ima polje za vreme (sati ili minuti) i polje za cenu sata, i cenu kad je polje prazno. Zvanično vreme za naplatu je iz polja ili iz worklog-a.</li>
+<li><strong>📅 Datum:</strong> mesec obračuna se uzima iz polja sa datumom (npr. Time entry date), datuma rešavanja, datuma kreiranja ili izbornog polja. <strong>Fakturni period</strong> je posebno izborno polje koje mora da se poklapa sa mesecom obračuna.</li>
+<li><strong>💰 Finansije:</strong> valuta, stopa PDV-a, cene <strong>bez PDV-a</strong> (PDV se dodaje) ili <strong>sa uračunatim PDV-om</strong>. Izveštaji uvek pokazuju osnovicu, PDV i ukupno.</li>
+<li><strong>👥 Klijent:</strong> polje koje kaže za koga je rad (npr. Organizations).</li>
+<li><strong>☑ Kategorije naplate:</strong> pravite svoje (Redovno naplativo, Vanredno, Ne naplaćuje se, Po ugovoru…), svaka je naplativa ili nije. Zatim svaku opciju polja „Naplaćuje se” povežete sa kategorijom (<strong>↻ Učitaj opcije iz tiketa</strong> ili upišete ručno). Može više izbornih polja.</li>
+<li><strong>🧾 Nazivi za fakturu:</strong> svaka kolona ima naziv u aplikaciji, Jira naziv polja i <strong>naziv na fakturi</strong>, sve jedno pored drugog. Za druge jezike: <code>en=Support L1; sr-Cyrl=Подршка</code>.</li>
+<li><strong>📦 Ugovoreni sati:</strong> mesečni fond po klijentu, prenos neiskorišćenih sati, upozorenje na npr. 80%.</li>
+<li><strong>🔍 Provera i pristup:</strong> dozvoljena razlika (minuta ili %), pravila za proveru pre zatvaranja, grupe koje smeju da vide podatke.</li>
+<li><strong>➕ Novo Jira polje</strong> otvara Jira stranicu za polja; posle <strong>↻ Osveži listu polja</strong>.</li>
+</ul>
+<h2>2. Instant i prilagođeni izveštaj (prva kartica)</h2>
+<p>Redosled kartica: <strong>⚡ Instant i prilagođeni izveštaj</strong>, <strong>📄 Mesečni izveštaj</strong> (podrazumevano ovaj mesec), 🔍 Provera vremena, 📅 Fakturni period, 📦 Ugovoreni sati, 🗒 Dnevnik izmena, <strong>⚙ Podešavanja</strong> (samo admin: nazivi, cene, PDV, link na sva podešavanja), ℹ O aplikaciji.</p>
+<ul>
+<li><strong>Filteri gore / levo</strong> (dugmad ⬒ Gore i ◧ Levo, pamti se po korisniku): Projekti, Period po (datum obračuna / rezolucije / kreiranja), Period (ovaj mesec… ili od–do), Status tiketa, Uskladi sa poljem (fakturni period) + Vrednost (automatski po mesecu ili izabrana), Grupiši po, Dodatne kolone u listi tiketa, <strong>Prikaži</strong> (ponovo učita tikete). Cene: kućice <strong>Bez PDV-a</strong> / <strong>Sa PDV-om</strong>, <strong>⬇ Izvoz</strong> (Excel, CSV, PDF), <strong>ℹ Objašnjenje</strong>. Sve se čuva uz tabelu (💾 Sačuvaj).</li>
+<li><strong>⚡ Brza tabela</strong> (prva gotova tabela, <em>Brzi pregled vremena</em>): <strong>Redovi</strong> su polja vremena (L1 × L2 × L3, ✕ uklanja, ➕ dodaje), <strong>Kolone</strong> su <em>Naplativo / Ne naplaćuje se</em> ili bilo koje polje (grupisano: Vreme, Datum, Finansije, Izbor… ili Sva polja). Ispod je <strong>Rezultat</strong>: koliko tiketa, koji period i projekti, upozorenje ako fakturni period meseca ne odgovara tiketima, tabela sati sa ukupnim zbirom, „Bez vrednosti u ovom periodu" i tabela cena (cena/h bez PDV-a, iznos bez PDV-a, cena/h sa PDV-om, PDV, iznos sa PDV-om), samo za naplativo.</li>
+<li><strong>Statusi u tabeli:</strong> kućice za sve statuse u periodu, i one bez vremena, sa brojem „sa vremenom · bez" (podrazumevano su štiklirani zatvoreni). Ispod je <strong>Ostali statusi – nisu u tabeli</strong>: koliko tiketa sa i bez vrednosti, koliko vremena, i kućica <strong>Uključi</strong> koja ih dodaje u tabelu.</li>
+<li><strong>Detalji – grupe i liste tiketa:</strong> dugmad <em>Po statusima</em>, <em>Po: (bilo koje polje, npr. Labels)</em>, <em>Tiketi sa vrednostima</em>, <em>Tiketi bez vrednosti</em>, <em>Ostali statusi</em>, <em>U periodu, a nisu u fakturnom periodu</em>, <em>U fakturnom periodu, a nisu u periodu</em>. Lista prikazuje tiket (link), naziv, datum zatvaranja, status, izabrano polje, vremena po nivoima i kolonu (npr. Naplativo).</li>
+<li><strong>⚠ Problemi</strong> (odmah ispod opisa rezultata): worklog ≠ polja, bez vremena, bez worklog-a, bez opcije naplate, u periodu a nisu u fakturnom periodu, u fakturnom periodu a nisu u periodu, otvoreni u periodu. Klik na dugme prikazuje te tikete. Prvi prikaz je uvek brzi zbir; liste se otvaraju tek na klik.</li>
+<li><strong>Liste tiketa</strong> imaju kolone Ukupno (L1+L2…), Worklog i Razlika (worklog − polja; crveno kad nije 0) i red Σ na dnu; kod „Worklog ≠ polja" poređano od najveće razlike, sa dugmetom Ignoriši u svakom redu.</li>
+<li><strong>Polje naplate se povezuje samo:</strong> ako ga admin nikad nije podesio, aplikacija prepozna npr. „Naplaćuje se" (Da… = naplativo, Ne… = nenaplativo) i odmah ga koristi; plavi okvir nudi da se to trajno sačuva.</li>
+<li><strong>Klik na broj = lista tiketa:</strong> svaki broj ili grupa (brza tabela, cene, statusi, detalji, X/Y tabela, timesheet) je link; klik prikaže baš te tikete sa oznakom filtera (npr. „Labels: Zamena_statusa") i dugmetom „Prikaži sve". Kod Labels se svaka oznaka broji posebno.</li>
+<li><strong>U fakturnom periodu, a nisu u periodu:</strong> tiketi kojima je fakturni period postavljen na posmatrani mesec, a po zatvaranju ne ulaze u njega (još otvoreni ili zatvoreni u drugom mesecu). <strong>U periodu, a nisu u fakturnom periodu:</strong> po zatvaranju ulaze, a fakturni period je prazan ili drugi.</li>
+<li><strong>⚖ Uporedi:</strong> pojave se kućice za sate i cenu po nivou. Vrednosti u zagradi su izračunate sa brojevima koje ste uneli, brojevi van zagrade su stvarne vrednosti iz Jire. Prazna kućica koristi stvarnu vrednost. „Zatvori poređenje" vraća običan prikaz.</li>
+<li><strong>Traka iznad tabele:</strong> Nova tabela, Preimenuj, Podeli (zajednička za sve), Sačuvaj, Sačuvaj kao kopiju, Obriši, Uredi nazive i cene (admin).</li>
+<li><strong>Tabela X / Y:</strong> izaberete šta ide u redove (Y: klijent, agent, mesec, opcija naplate, tiket…), šta u kolone (X: mesec, kategorija, nivo…) i koje vrednosti se sabiraju (vreme po nivou, worklog, razlika, iznos, broj tiketa). Zbirovi reda i kolone su uvek prikazani.</li>
+<li><strong>💰 Tabela sa cenama</strong> se automatski prikazuje ispod tabele sa vremenom: isti redovi i kolone, ali iznosi.</li>
+<li><strong>Lista tiketa:</strong> kolone koje izaberete, ovim redom (↑ ↓ ✕), grupisanje i međuzbirovi.</li>
+<li>Polja se biraju po celinama: Vreme, Datum, Finansije, Izbor, Klijent i ljudi, Tiket, Provera ili <strong>Sva polja</strong>.</li>
+<li>Gotove tabele: <em>Vreme po opciji naplate (naplativo / ne)</em>, <em>Kategorija × mesec</em>, <em>Klijent × mesec</em>, <em>Agent × nivo podrške</em>. Izmenite i sačuvajte kao svoju (👤) ili zajedničku (👥, admin).</li>
+<li><strong>📅 Period (brzi izbor):</strong> ovaj mesec, prošli mesec, ova nedelja, prošla nedelja, danas, juče, izabrani dan, izabrani mesec ili od–do. Birate i po kom datumu: datum obračuna (iz podešavanja), datum rezolucije ili datum kreiranja. Isto važi u izveštajima, a naslov izveštaja prikazuje period (npr. „1.12.2026 – 31.12.2026").</li>
+<li><strong>➕ Filter po polju:</strong> izaberete kategoriju polja (Vreme, Datum, Finansije, Izbor, Ljudi, Tiket) pa polje, i vrednosti koje ulaze. Može do 6 takvih filtera.</li>
+<li><strong>Gotova zajednička tabela</strong> <em>Klijenti i tiketi · nivoi · vreme i cena</em> napravi se sama čim admin podesi nivoe: redovi su klijent pa tiket, kolone L1, L2…, ukupno, worklog, naplativo i nenaplativo, a ispod je tabela sa cenama. Period: ovaj mesec.</li>
+<li>Filteri: meseci, klijenti, agenti, kategorije, naplativo, provera, pretraga. Sati kao 1:30 ili 1,50.</li>
+</ul>
+<h2>2a. 🗓 Timesheet</h2>
+<p>Levi panel sa filterima: vreme iz worklog-a (dan rada, autor) ili iz polja vremena (datum obračuna, agent); kolone po danima, nedeljama ili mesecima; period; prikaži vikende; korisnici; projekti; statusi; grupiši po (korisnik ili bilo koje polje); kategorizuj po (npr. naplativo / nenaplativo). Gore su primenjeni filteri kao oznake sa ✕ i „Očisti sve"; <strong>▶ Napravi izveštaj</strong> pravi tabelu sa zbirovima po redu i koloni. Panel se skuplja dugmetom ⇤.</p>
+<h2>3. Provera vremena</h2>
+<ul>
+<li>Worklog svakog tiketa se poredi sa zbirom polja za vreme. Statusi: Slaže se, Ne slaže se, Polja prazna, Nema worklog-a, Nema vremena.</li>
+<li><strong>🙈 Ignoriši</strong> prihvata baš tu razliku na tom tiketu. Ako se vremena kasnije promene, tiket se ponovo prikazuje. <strong>↺ Vrati</strong> poništava.</li>
+<li><strong>Po agentu:</strong> worklog agenta naspram vremena iz polja na njegovim tiketima.</li>
+</ul>
+<h2>4. Fakturni period</h2>
+<p>Izaberete mesec → <strong>Proveri mesec</strong>. Lista prikazuje:
+- <strong>Pogrešan period:</strong> tiket zatvoren u ovom mesecu, a fakturni period je drugi (ili obrnuto),
+- <strong>Period prazan,</strong>
+- <strong>Još otvoren:</strong> nosi ovaj period ili ima rad u mesecu, a neće ući u obračun.</p>
+<p>Označite tikete i izaberite <strong>Postavi predlog</strong>, <strong>Postavi na ovaj mesec</strong>, <strong>Prebaci u sledeći mesec</strong> ili <strong>Isprazni</strong>. Pre upisa se vidi šta se menja (bilo → postalo) i traži potvrda. Svaka izmena ide u Jiru (istorija tiketa) i u <strong>🗒 Dnevnik izmena</strong>.</p>
+<h2>5. Ugovoreni sati</h2>
+<p>Po klijentu i mesecu: ugovoreno, preneto, potrošeno, preostalo i stanje (U redu / Skoro potrošeno / Prekoračeno).</p>
+<h2>6. Mesečni izveštaj (druga kartica)</h2>
+<ul>
+<li>Gotovi: <strong>Specifikacija za fakturu</strong> (list po klijentu, osnovica, PDV, ukupno), <strong>Mesečni zbirni</strong>, <strong>Svi tiketi detaljno</strong>, <strong>Provera vremena</strong>.</li>
+<li>Svoj izveštaj: kolone ovim redom, naziv na fakturi za svaku kolonu, grupisanje, list po klijentu, samo naplativo, PDV na dnu, decimalni sati, <strong>pismo</strong> (latinica/ćirilica) i jezik naziva kolona.</li>
+<li><strong>⬇ Preuzmi:</strong> Excel (.xlsx), CSV (; sa decimalnim zarezom ili , sa tačkom) ili štampa / PDF.</li>
+<li><strong>🗄 Sačuvaj ovaj izveštaj (arhiva):</strong> zamrznuto stanje, npr. ono što je poslato uz fakturu; kasnije izmene u Jiri ga ne menjaju.</li>
+</ul>
+<h2>7. Na tiketu i pre zatvaranja</h2>
+<ul>
+<li>Panel <strong>⏱ Instant Time</strong> na tiketu: vreme po nivoima, worklog, rezultat provere, kategorija, iznos i preostali sati klijenta.</li>
+<li><strong>Provera pre zatvaranja:</strong> u workflow-u dodajte pravilo <em>Validate details → Time check before closing (Instant Time Preview &amp; Reporting)</em>. Admin bira šta se proverava (vreme upisano, worklog se slaže, opcija naplate izabrana).</li>
+</ul>
+<h2>8. Jezik, pismo, tastatura</h2>
+<p>Jezik interfejsa: srpski (lat./ćir.), bosanski, crnogorski, hrvatski, makedonski, engleski. Dugme <strong>⌨ ENG / LAT / ЋИР</strong> pretvara tekst koji kucate (nazivi za fakturu, naslovi izveštaja, nazivi nivoa i kategorija).</p>
+<h2>Bezbednost</h2>
+<p>Radi samo na Atlassian-u (Forge, Runs on Atlassian): podaci ne izlaze iz Jire. Pretrage idu kao korisnik, pa svako vidi samo tikete koje sme.</p>
+<h2>🧭 Predloženi pregledi i 🔐 pristup (v1.13)</h2>
+<ul>
+<li><strong>Predloženi pregledi</strong> (dugme iznad izbora Tabela; otvara se samo prvi put): polja sajta složena po grupama (★ preporučena). Uz svaku grupu „Prikaži sva polja iz ove grupe“ nudi sva ostala Jira polja te vrste; ➕ ih dodaje u sve izbore polja. Ispod su modeli: Vremenski pregled, Po nivou podrške, Naplaćuje se / ne naplaćuje, Vrednost, Worklog vs polja, Fakturni period. Za svaki biraš „Po:“ (izvršilac, klijent, projekat, tim, labela…), period i dodatke (+ naplaćuje / ne, + vrednost, + worklog i razlika), pa <strong>Dodaj</strong> (lično) ili <strong>Dodaj za sve</strong> (admin).</li>
+<li><strong>Sva polja:</strong> u svakom izboru polja je prekidač „Sva polja“; uključen dodaje bilo koje Jira polje (broj kao vreme u satima ili kao iznos, datum, izbor, osoba, tekst). Pamti se po korisniku.</li>
+<li><strong>Admin → 🔐 Pristup:</strong> podrazumevano je sve otvoreno. Modeli i „Sva polja“ mogu da se isključe ili ograniče na Jira grupe i osobe. <strong>Timovi</strong> = jedna ili više Jira grupa; vreme tiketa ide timu izvršioca, worklog timu autora; pojavljuju se kao polje <strong>Tim</strong> (grupisanje, filter, Timesheet). <strong>Ko vidi čije vreme:</strong> podrazumevano + pravila po redu (vreme svih, samo svoje, svojih timova, izabranih timova). Jira admini uvek vide sve. Korisnik sa ograničenjem vidi oznaku 👁 pored dugmeta Učitaj.</li>
+</ul>
+<h2>🗓 Timesheet po nivoima (v1.14)</h2>
+<p>Kad postoje nivoi podrške, Timesheet se otvara kao: redovi po <strong>nivou podrške</strong> (L1, L2…), <strong>kolone</strong> Naplativo (h) / Ne naplaćuje se (h) / Ukupno (h), ukupan red dole (v1.15). U „Kolone“ možeš da vratiš vreme (dan/nedelja/mesec) ili izabereš bilo koje polje; „pa po (2. nivo)“ dodaje podgrupe sa Σ. U „Redovi: grupiši po“ i „pa po (2. nivo)“ može bilo koje polje (nivo, naplata, autor, tim, klijent, labela, uz „Sva polja“ i bilo koje Jira polje). Svaki broj se klikne za listu tiketa. Red „—“ kod izvršioca znači da tiket nema izvršioca.</p>
+<p><strong>Režim polja (v1.16):</strong> u Timesheetu, pored svakog vremenskog polja biraš ➕ Saberi (ulazi u zbir), ⚖ Poredi (ne ulazi u zbir; ispod Ukupno dobija svoj red i red „Razlika (Σ − polje)“, zeleno kad je 0, crveno kad nije), ➖ Oduzmi ili ▦ Nova tabela (posebna tabela ispod). Work log je podrazumevano ⚖ Poredi. Klik na crvenu razliku otvara samo tikete koji se razlikuju, od najveće razlike.</p>
+<h2>🗂 Tabovi (v1.17)</h2>
+<ol>
+<li><strong>⚡ Pregled:</strong> sve tabele na jednom mestu. Prikaz se bira gore: ⚡ Brza / ▦ X×Y / ☰ Lista / 🗓 Timesheet. Sve (i Timesheet) se čuva kao tabela: Sačuvaj, Podeli, Sačuvaj kao kopiju.</li>
+<li><strong>📄 Mesečni izveštaj:</strong> izveštaj, izvoz, arhiva.</li>
+<li><strong>⚠ Problemi:</strong> 🔍 Provera vremena (worklog ≠ polja, bez vremena…) i 📅 Fakturni period (ako postoji polje), sa ispravkom i Ignoriši.</li>
+<li><strong>📦 Ugovoreni sati:</strong> samo kad su ugovori uneti.</li>
+<li><strong>⚙ Podešavanja (admin):</strong> nazivi, cene, PDV, link na sva podešavanja i 🗒 dnevnik izmena.</li>
+</ol>
+<p>ℹ <strong>O aplikaciji</strong> je dugme u zaglavlju.</p>
+<h2>📦 Klijenti: budžet i cene (v1.18)</h2>
+<p><strong>Admin → Klijenti: budžet i cene.</strong> Tri načina za cene i budžet (mogu i zajedno): <strong>⚡ Simple view</strong> – upišeš ovde jednom i sačuvaš; <strong>🔗 Linked view</strong> – povežeš polje cene koje već imaš u Jiri (npr. V1, V2); <strong>🛠 Pro view</strong> – napraviš nova brojčana polja u Jiri, pa ih Brzo podešavanje sam poveže. Budžet se uvek upisuje ovde. Za svakog klijenta (naziv kao u polju za klijenta, npr. Organizations):
+- <strong>Budžet:</strong> sati i/ili iznos, mesečno ili godišnje, prenos neiskorišćenog, upozorenje na izabrani % (i uvek na 100%).
+- <strong>Cene klijenta po nivou:</strong> npr. L2 9.000. Prazno = važi opšta cena nivoa.
+- <strong>Redosled cene:</strong> polje cene na tiketu (V1, V2…) → cena klijenta → opšta cena nivoa.
+- <strong>Uvoz iz CSV-a:</strong> <code>Klijent;Budzet h;Budzet iznos;L1;L2</code> (zaglavlje sa nazivima nivoa), postojeći klijent se zamenjuje.</p>
+<p>Tab <strong>📦 Budžet klijenata</strong> (vidi se kad postoji bar jedan budžet): potrošeno naspram budžeta u satima i novcu, preostalo, stanje (U redu / Skoro potrošeno / 100% / Prekoračeno) i upozorenje na vrhu. Klik na Potrošeno prikazuje tikete. Panel na tiketu prikazuje stanje budžeta klijenta.</p>
+<h2>⭐ Gotove tabele (v1.19)</h2>
+<p>Iznad tabele je red <strong>⭐ Gotove tabele</strong>: aplikacija skenira polja sajta i za svaki model za koji postoje polja odmah napravi podešenu tabelu (Brza tabela, Po nivou podrške, Vremenski pregled, Vrednost, Worklog vs polja, Fakturni period, Klijent × mesec). Jedan klik je otvara sa podacima. Svaka izmena pravi tvoju kopiju (Sačuvaj). „🧭 Još pregleda…“ otvara Predložene preglede za varijante (po timu, labeli…). Ako je rezultat prazan, aplikacija objasni zašto.</p>
+<h2>v1.21</h2>
+<ul>
+<li>Brojevi na koje se klikne u tabelama stoje tačno ispod zaglavlja kolone, poravnati sa nulama.</li>
+<li>⭐ <strong>Vrednost</strong> je sada po nivoima podrške: redovi L1, L2…, kolone Naplativo / Nenaplativo / Ukupno, sa satima, neto, PDV i bruto iznosom i ukupnim redom.</li>
+<li>Ako tiketi nemaju agenta (npr. uvezeni), gotove tabele po agentu grupišu po projektu.</li>
+<li>Svi nivoi i kolone Naplativo / Nenaplativo se podrazumevano vide i kad su nula, da ništa ne „nestane“. Prekidač <strong>Sakrij nule</strong> (Brza tabela i Timesheet) ih sklanja.</li>
+<li><strong>Brza tabela po agentu ili timu:</strong> u traci filtera izaberi agente (jednog, više ili sve) i timove. „Prikaz po“: <em>Zbirno</em> = jedna tabela; <em>Agent</em> / <em>Tim</em> / bilo koje polje (npr. polje tipa korisnik „Rešio“) = jedan blok po vrednosti, jedan ispod drugog, svaki sa vremenom po nivoima i iznosom bez i sa PDV-om; na kraju Σ Ukupno. Agent se uzima iz polja tiketa (Assignee ili polje koje izabereš), jer je L1/L2 vreme upisano u tiket.</li>
+<li><em>Agent</em> je osoba kojoj je tiket dodeljen (Assignee). Jira nema posebno polje „ko je zatvorio“ (to je samo u istoriji tiketa). Ako vam treba, napravite polje tipa korisnik, npr. „Rešio“, neka ga Jira Automation popuni pri zatvaranju, i izaberite ga u „Prikaz po“.</li>
+<li><strong>Zatvorio:</strong> u filterima uključite „Ko je zatvorio (iz istorije, sporije učitavanje)“ i u „Prikaz po“ izaberite <em>Zatvorio</em>. Aplikacija iz istorije tiketa uzme ko je poslednji prebacio tiket u zatvoren status. Podrazumevano je isključeno; podešavanje se pamti po korisniku.</li>
+<li>⭐ <strong>Work log naspram polja</strong> sada prikazuje sve tikete gde se vreme razlikuje, uključujući one bez work loga ili bez popunjenih polja. Kad je X/Y tabela prazna, ispod piše zašto i koliko tiketa u periodu ima po statusu provere (slaže se, ne slaže se, nema work loga…).</li>
+</ul>
+<h2>Razlika: work log naspram polja (korak po korak)</h2>
+<p>Aplikacija poredi vreme upisano u polja nivoa (L1, L2…) sa vremenom iz work loga istog tiketa. Razlika znači da neko nije upisao vreme na oba mesta isto.</p>
+<p><strong>1. Gde se vidi razlika.</strong> Pregled → <strong>🗓 Timesheet</strong>, izvor „Polja“. Work log je u režimu <strong>Poredi</strong>: ne ulazi u zbir, nego se ispod reda Σ Ukupno prikazuje red „⚖ Work log“ i red <strong>Razlika (Σ − Work log)</strong>. Zeleno <strong>0</strong> = sve se slaže. Crveno, npr. <strong>+1:30 · 2 tiketa</strong> = u polja je upisano 1:30 više nego u work log, na 2 tiketa.</p>
+<p><img alt="Red Razlika u Timesheet-u" src="docs/img/razlika-1-sr.png" /></p>
+<p><strong>2. Klik na crveni broj</strong> otvara listu baš tih tiketa, najveća razlika prva: Nivo 1, Nivo 2, Work log, Razlika. Klik na ključ tiketa otvara tiket u Jiri da ispravite vreme. <strong>Ignoriši</strong> prihvata baš tu razliku (npr. dogovoreno vreme po ugovoru); ako se vreme kasnije promeni, tiket se ponovo prikazuje. <strong>✕ Prikaži sve</strong> vraća sve tikete.</p>
+<p><img alt="Lista tiketa koji se razlikuju" src="docs/img/razlika-2-sr.png" /></p>
+<p><strong>3. Isto na drugim mestima:</strong> ⭐ gotova tabela <strong>Work log naspram polja</strong> (X/Y, svaki tiket sa razlikom, i oni bez work loga) i tab <strong>⚠ Problemi → Provera</strong>. Ako je tabela prazna, ispod piše koliko tiketa period ima po statusu provere (Slaže se, Ne slaže se, Nema worklog-a…).</p>
+<p>Dozvoljena razlika (tolerancija u minutima) podešava se u Admin → 🔍 Provera i pristup.
+- Pregled je podeljen u odvojene sekcije (kartice sa senkom): 📋 Tabela, 🧩 Izgled tabele, 🔎 Period i filteri, 📊 Rezultat.</p>
+<h2>v1.22</h2>
+<ul>
+<li>Detalji – grupe i liste tiketa se otvaraju na <strong>Po: Oznake</strong> (polje se menja tu) i uvek je jedan pregled uključen.</li>
+<li>U Detaljima, desno od dugmadi, kvačice <strong>Zatvoreni</strong> i <strong>Otvoreni</strong> (po kategoriji statusa u Jiri: Done = zatvoren). Obe su podrazumevano uključene i filtriraju samo Detalje, a ne zbirove iznad.</li>
+</ul>
+<h2>v1.23</h2>
+<ul>
+<li>Provera: polja nivoa sa <strong>0</strong> računaju se kao prazna. Tiket sa 0 u poljima i bez work loga je <strong>Nema vremena</strong>; 0 u poljima, a ima work log, je <strong>Polja prazna</strong>.</li>
+</ul>
+<h2>v1.24</h2>
+<ul>
+<li>Pregled: gore su podešavanja u <strong>tabovima</strong> 📋 Tabela · 🧩 Izgled tabele · 🔎 Period i filteri (vidi se jedan po jedan), a odmah ispod je uvek <strong>📊 Rezultat</strong>. Svaka promena se odmah vidi u rezultatu; dugme <strong>Prikaži</strong> samo ponovo učitava tikete iz Jire.</li>
+</ul>
+<h2>v1.25</h2>
+<ul>
+<li>⭐ Gotove tabele su u svom redu ispod naslova i sve se vide (nema više „Još pregleda“).</li>
+<li>Dugme <strong>▶ Prikaži</strong> je uvek vidljivo odmah ispod tabova. Kad nešto promeniš, postane plavo; klik ponovo učita tikete iz Jire i osveži rezultat (rezultat se inače menja odmah).</li>
+</ul>
+<h2>v1.26</h2>
+<ul>
+<li>Kad otvoriš neku drugu tabelu, pored <strong>▶ Prikaži</strong> se pojavi dugme <strong>↩ Nazad na početni pregled</strong>: vraća na ⚡ Brzi pregled vremena (početni ekran) i tab 📋 Tabela. Isto radi i klik na prvo dugme u ⭐ Gotovim tabelama.</li>
+<li>Kolona <strong>Klijent</strong>: ako u podešavanjima nije izabrano polje klijenta, aplikacija sama koristi prepoznato polje (npr. JSM <strong>Organizations</strong>). Trajno se čuva klikom na „Zadrži ova podešavanja“ ili u Admin → Polja.</li>
+</ul>
+<h2>v1.27</h2>
+<ul>
+<li><strong>▶ Prikaži</strong> je pravo plavo dugme, uvek vidljivo ispod tabova. Kad nešto promeniš, postane žuto sa tačkom (▶ Prikaži •): klik ponovo učita tikete iz Jire.</li>
+</ul>
+<h2>v1.28</h2>
+<ul>
+<li>Red sa <strong>▶ Prikaži</strong> je uokvirena traka u boji ispod tabova: plava, a žuta kad nešto promeniš.</li>
+</ul>
+<h2>v1.29</h2>
+<ul>
+<li>Posle svake izmene traka sa <strong>▶ Prikaži</strong> nekoliko sekundi trepće (žuto ↔ narandžasto), pa ostaje žuta dok ne klikneš Prikaži.</li>
+</ul>
+<h2>v1.30</h2>
+<ul>
+<li>Traka sa <strong>▶ Prikaži</strong> stalno trepće (jednom u sekundi) da skrene pažnju: <strong>plavo</strong> kad nema izmena, <strong>žuto ↔ narandžasto</strong> dok izmene (ili izbor druge tabele) čekaju klik na Prikaži.</li>
+<li>Novo dugme <strong>✏️ Izmeni tabelu</strong> u redu „Tabela:“ otvara tab 🧩 Izgled tabele (redovi, kolone, vrsta tabele). Period i filteri su u 🔎 Period i filteri. Svaka tabela može da se menja, i gotove: kad promeniš gotovu tabelu, ona postaje tvoja kopija; sačuvaj je sa <strong>💾 Sačuvaj</strong>.</li>
+</ul>
+<h2>v1.31</h2>
+<ul>
+<li><strong>✏️ Izmeni tabelu</strong> i <strong>▶ Prikaži</strong> su zajedno u jednom uokvirenom bloku koji trepće, na kraju reda „Tabela:“ (na uskom ekranu prelazi u novi red). Zadrži miš na dugmetu za objašnjenje. Isti blok (Prikaži) je i na dnu tabova 🧩 Izgled tabele i 🔎 Period i filteri. Posebna traka ispod je uklonjena.</li>
+</ul>
+<h2>v1.32</h2>
+<ul>
+<li><strong>✏️ Izmeni tabelu</strong> i <strong>▶ Prikaži</strong> su jedno ispod drugog, iste širine, u uokvirenom bloku koji trepće desno u sekciji 📋 Tabela (pored gotovih tabela i reda „Tabela:“).</li>
+</ul>
+<h2>v1.33</h2>
+<ul>
+<li>U tabovima 🧩 Izgled tabele i 🔎 Period i filteri, pored <strong>▶ Prikaži</strong>, je dugme <strong>✓ Gotovo – nazad na tabelu</strong>: vraća na tab 📋 Tabela (izmene ostaju).</li>
+</ul>
+<h2>v1.34</h2>
+<ul>
+<li>U tabovima 🧩 Izgled tabele i 🔎 Period i filteri blok koji trepće je desno u sekciji (kao na tabu 📋 Tabela): <strong>▶ Prikaži</strong> gore, <strong>✓ Gotovo – nazad na tabelu</strong> ispod, iste širine.</li>
+</ul>
+<h2>v1.35</h2>
+<ul>
+<li>Blok koji trepće je svuda na istom mestu i isti: <strong>▶ Prikaži</strong> uvek gore. Ispod njega je <strong>✏️ Izmeni tabelu</strong> na tabu 📋 Tabela, a <strong>✓ Gotovo – nazad na tabelu</strong> u tabovima 🧩 Izgled tabele i 🔎 Period i filteri.</li>
+</ul>
+<h2>v1.36</h2>
+<ul>
+<li><strong>⌨ Tastature kao u Šablonima.</strong> Dugme ⌨ gore ide redom ENG → LAT → pismo svake uključene tastature. Admin bira tastature u <strong>Admin podešavanja → ⌨ Tastature na dugmetu ⌨</strong>: srpska (važi i za bosanski i crnogorski), makedonska, ruska, ukrajinska, beloruska, bugarska, uzbečka, kazaška, azerbejdžanska, grčka, gruzijska, jermenska. Podrazumevano su uključene srpska i makedonska. Kad sve isključi, dugme se ne prikazuje.</li>
+<li>Tastatura je <strong>vezana za jezik interfejsa</strong>: kad izabereš ćirilicu, dugme se prebaci na ЋИР; latinicu → LAT; engleski → ENG. Posle možeš ručno da menjaš dugmetom.</li>
+<li><strong>🌐 Jezici interfejsa kao u Šablonima.</strong> Pored srpskog, bosanskog i crnogorskog (latinica i ćirilica), hrvatskog, makedonskog i engleskog, sada i <strong>uzbečki, kazaški i azerbejdžanski</strong>, svaki na latinici i ćirilici (ukupno 15). Admin u <strong>Admin podešavanja → 🌐 Jezici interfejsa</strong> bira koje jezike korisnici vide u izborniku gore; ništa uključeno = svi. Korisnik čiji je jezik isključen dobija najbliži (npr. srpski latinicu umesto ćirilice) ili engleski.</li>
+</ul>
+<h2>v1.37</h2>
+<ul>
+<li><strong>🌐 Kartica „Jezik, datum i opšte“</strong> u Admin podešavanjima (odmah posle Polja): jezici interfejsa, tastature, odakle se uzima mesec obračuna i fakturni period, valuta i PDV. Kartica Polja sada ima samo obuhvat tiketa, vreme po nivoima i klijenta.</li>
+<li><strong>📜 Sve na jednoj strani.</strong> Ko više voli da skroluje: dugme desno iznad kartica prikazuje sva admin podešavanja na jednoj strani, jedno ispod drugog. <strong>🗂 Nazad na kartice</strong> vraća kartice. Aplikacija pamti izbor za svakog korisnika.</li>
+</ul></section><footer><a href="index.html">Home</a> · <a href="time-uputstvo.html">Documentation</a> · <a href="time-privacy.html">Privacy policy</a> · <a href="time-terms.html">Terms of service</a> · <a href="sla.html">Support &amp; SLA</a> · <a href="https://cosacar70.atlassian.net/servicedesk/customer/portal/2">Support</a> · <a href="mailto:support@babazagaapps.com">support@babazagaapps.com</a><br><small>Baba Zaga Apps is an independent partner in the Atlassian Marketplace. Jira and Jira Service Management are trademarks of Atlassian; this app is not made or endorsed by Atlassian.</small></footer></body></html>
