@@ -7,7 +7,11 @@
 <ul>
 <li><strong>Instant, no Admin needed:</strong> the main page detects fields by name and shows the quick table right away. A blue box lists what was detected; an admin clicks "Keep these settings" to save them.</li>
 <li><strong>⚙ Edit names and prices</strong> (above the table, admin): level names, rate field or fixed hourly rate, ➕ add any number field as a time row, currency, VAT and whether rates include VAT.</li>
-<li><strong>⚡ Quick setup (detect fields):</strong> on the main page (before setup) and in Admin settings. Finds fields by name: L1, L2… (time), V1, V2… (hourly rate), Period / Billing period, a billable choice (options starting with Yes/Da are billable), Time entry date (otherwise the resolution date) and Organizations. Shows what it found; one click saves and opens the tables. Fine-tune by hand afterwards.
+<li><strong>⚡ Quick setup (detect fields):</strong> the app finds your fields by name, so you don't have to pick anything by hand.</li>
+<li><strong>Where the button is:</strong> on the main page (before anything is set up), in Admin settings and in Admin → 📦 Clients: budget and prices (in the blue box "How to enter prices and budgets", next to "➕ New Jira field").</li>
+<li><strong>What it detects:</strong> L1, L2, L3… = time per support level; V1, V2, V3… = hourly rate per level; Period / Billing period = billing period; a billable choice field (options starting with "Yes"/"Da" are billable, "No"/"Ne" are not); Time entry date = the date for the month (otherwise the resolution date); Organizations = client.</li>
+<li><strong>What happens:</strong> it shows what it found; one click saves it and opens the tables. You can fine-tune everything by hand afterwards, and "All fields" also lists fields it did not recognise.</li>
+<li><strong>Three ways to enter prices (can be combined):</strong> ⚡ <em>Simple view</em> – enter prices once in Admin → Clients: budget and prices; 🔗 <em>Linked view</em> – link a price field you already have in Jira (e.g. V1, V2), shown as "✓ linked: V1"; 🛠 <em>Pro view</em> – create a new number field for each level's price (the suggested name is next to the level), add it to the ticket screens and click Quick setup so the app links it. Price order: price field on the ticket → client price → general level price.
 Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong> (or <strong>⚙ Admin settings</strong> on the main page).</li>
 <li><strong>🎯 Which tickets count:</strong> projects; only closed tickets (default), chosen statuses or all; extra JQL. On the main page, next to Load, each user picks one or more projects (remembered; within the admin list if the admin limited projects).</li>
 <li><strong>⏱ Time:</strong> as many support levels as you need. Each level has a time field (hours or minutes), an hourly rate field and a fallback rate. Official billing time comes from the fields or from the work log.</li>
@@ -47,9 +51,35 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <h2>5. Contracted hours</h2>
 <p>Per client and month: contracted, carried over, used, remaining, state.</p>
 <h2>6. Reports</h2>
-<p>Ready-made: invoice specification (one sheet per client, net/VAT/total), monthly summary, all tickets in detail, time check. Build your own with column order, invoice names, grouping, script (Latin/Cyrillic) and label language. Download as Excel, CSV or print/PDF, and <strong>save a frozen copy</strong> in the archive.</p>
+<p>Ready-made: invoice specification (one sheet per client, net/VAT/total), monthly summary, all tickets in detail, time check. Build your own with column order, invoice names, grouping, script (Latin/Cyrillic) and label language. <strong>⬇ Download</strong> opens the download window right on the page, below the button (✕ Close hides it): Excel, Word, CSV or print/PDF. You can also <strong>save a frozen copy</strong> in the archive. For the client report see chapter 6a.</p>
 <p><strong>Report columns:</strong> remove a column with the <strong>×</strong> left of its name (↑ ↓ change the order); add a column in the row below the list: pick a group on the left (or <em>All fields</em>), then pick the field in "Add a field…".</p>
 <p><img alt="Remove column (×) and Add column" src="time-img/report-columns-en.png" /></p>
+<h2>6a. 📑 Client report, Word and letterhead (step by step)</h2>
+<p>The ready-made <strong>"Client report (monthly)"</strong> (Reports → ready-made) builds what you send to the client with the invoice: an overview by support level, the ticket list (one row per level), the invoice by level with VAT, service type and contract usage. Only what exists is shown, without empty rows and zeros.</p>
+<p><strong>1. Setup (once, Admin → 📑 Client report)</strong>
+- The <strong>support level field</strong> and which option means which level (e.g. Operational → Level 1, Technical → Level 2, Management and administration → Level 3).
+- The <strong>Split</strong> field and the values meaning "yes" (ticket with time on two levels), the <strong>service type</strong> field, up to 3 <strong>description fields</strong> per level and the note text for tickets with two levels.
+- <strong>Your company</strong> (name and address, for Word without a letterhead) and the <strong>contract per level</strong> (start month and contracted hours).</p>
+<p><strong>2. Rules before the report (ready-made and your own)</strong>
+- <strong>Ready-made rules:</strong> Split has time on both levels; a non-split ticket has time only on its own level; billing period = report month; labels filled; summary filled; description per level. For each choose <strong>Off</strong>, <strong>⚠ Warning</strong> or <strong>⛔ Error</strong>. New users start with all rules off; "All on" switches them on as warnings.
+- <strong>🧩 Your own rules:</strong> "If [field] [is / is not / is filled / is empty] then [field] must be [filled / empty / equal / different / greater than 0]", with a name shown in the list of problems. Examples: <em>If "Billable" is "Yes – extra" then "L2" must be greater than 0</em>; <em>always "Service type" must be filled</em>.
+- <strong>⚠ Warning</strong> only lists the ticket in Problems → 📋 Report rules. <strong>⛔ Error</strong> also leaves the ticket out of the client report until it is fixed in Jira. Both are also on the "Rule check" sheet in Excel (that sheet does not go into Word).</p>
+<p><strong>3. 🖼 Letterhead (once, Admin → 📑 Client report → Letterhead)</strong>
+- Upload a <strong>header</strong> (top of the page) and, if you like, a <strong>footer</strong> (bottom of the page) as an image: PNG or JPG up to 160 KB. A wide image works best, e.g. 2000 × 250 px for the header and 2000 × 110 px for the footer.
+- In Word they are on every page; on the print / PDF at the start and the end. With a letterhead, the company name and address are not repeated in Word.
+- Example header and footer (invented company):</p>
+<p><img alt="Example header" src="time-img/memo-header-primer-en.png" /></p>
+<p><img alt="Example footer" src="time-img/memo-footer-primer-en.png" /></p>
+<p><strong>4. 📝 Document details (every month, in the download window)</strong>
+- After <strong>⬇ Download</strong> the download window opens right on the page. In "📝 Document details (specification attached to the invoice)" fill in the <strong>invoice number</strong>, the <strong>date</strong>, extra fields the admin adds (e.g. Contract no., Purchase order), the <strong>text at the top</strong> and the <strong>text at the bottom</strong> (note, signature).
+- In the text you can use: {month} (period), {client}, {hours} (total hours), {amount} (incl. VAT), {net}, {invoice} (invoice number) and {date}.
+- <strong>Template per client:</strong> type a name (e.g. the client's name) and click 💾 Save template. When the report has one client, its template loads by itself and the next invoice number is suggested (2026-041 → 2026-042). After a download the template remembers the last number, so next month you only change what is different.
+- Example text at the top: <em>Dear Sir or Madam, please find attached the specification of support services for {month}: {hours} hours in total, {amount}.</em>
+- Example text at the bottom: <em>If you have any questions about this specification, we are happy to help. Kind regards, [name and role]</em>
+- The document is a "Specification attached to invoice no. …", not a tax invoice. The details go into Word, the print and Excel (first sheet "Document").</p>
+<p><strong>5. Download:</strong> ⬇ Word (.docx), ⬇ Excel (.xlsx), CSV or print / PDF. Word can be edited further; the "Notes and comments" chapter is left empty for your text, and the ticket list goes at the end as an annex.</p>
+<p>This is the first page of the Word document with a letterhead, document details and the texts at the top and bottom (invented data):</p>
+<p><img alt="Example Word document with a letterhead" src="time-img/memo-primer-en.png" /></p>
 <h2>7. On the ticket and before closing</h2>
 <p>The <strong>⏱ Instant Time</strong> panel shows time per level, work log, check result, category, amount and the client's remaining hours. Add <em>Validate details → Time check before closing</em> to a workflow transition to stop closing while time is missing or doesn't add up.</p>
 <h2>8. Language and keyboard</h2>
@@ -217,6 +247,23 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <h2>v1.47</h2>
 <ul>
 <li><strong>Columns:</strong> above the column list: "↑ ↓ change the order · ✕ removes the column"; ✕ has the tooltip "Remove column" and the add row starts with "➕ Add column:" (picture in chapter 6).</li>
+</ul>
+<h2>v1.48</h2>
+<ul>
+<li><strong>Download fix:</strong> the Download button no longer shows "Unable to open modal". The download window (Excel, Word, CSV, print / PDF) opens right on the page, below the button, and closes with ✕ Close.</li>
+</ul>
+<h2>v1.49</h2>
+<ul>
+<li><strong>🖼 Letterhead (Admin → Client report):</strong> upload your letterhead once as an image: a header (top of the page) and, if you like, a footer (bottom of the page). PNG or JPG up to 160 KB, a wide image works best (e.g. 2000 × 250 px). In Word it is on every page; on the print / PDF at the start and the end. With a letterhead, the company name and address are not repeated in Word.</li>
+<li><strong>📝 Document details (download window):</strong> invoice number, date, extra fields the admin adds (e.g. Contract no., Purchase order), text at the top and text at the bottom (note, signature). In the text you can use {month} (period), {client}, {hours}, {amount} (incl. VAT), {net}, {invoice} and {date}. The document is a "Specification attached to invoice no. …", not a tax invoice. It goes into Word, Excel (first sheet "Document") and the print.</li>
+<li><strong>Text template per client:</strong> type a name (e.g. the client's name) and 💾 Save template. When the report has one client, its template loads by itself and the next invoice number is suggested (2026-041 → 2026-042). After a download the template remembers the last number.</li>
+<li><strong>🧩 Your own rules (Admin → Client report):</strong> "If [field] [is / is not / is filled / is empty] then [field] must be [filled / empty / equal / different / greater than 0]", with a name shown in the list of problems. Example: If "Billable" is "Yes – extra" then "L2" must be greater than 0.</li>
+<li><strong>Rule severity:</strong> every rule, also the ready-made ones, is Off, ⚠ Warning (the ticket is only listed in Problems → Report rules) or ⛔ Error (the ticket is left out of the client report until fixed). New users start with all rules off; "All on" switches them on as warnings.</li>
+</ul>
+<h2>v1.50</h2>
+<ul>
+<li><strong>Tidier downloads:</strong> the Excel sheet name is the report name (the period is in the sheet title, nothing is cut off); a one-table CSV starts directly with the column header, with no title or blank line; the document date is written as 14.12.2026.; the "Document" part (Word, Excel, print) appears only when you fill in an invoice number, an extra field or a text.</li>
+<li><strong>Word:</strong> in a column with decimals all numbers have 2 decimals (3.00 instead of 3). <strong>Guide:</strong> new chapter 6a with an example letterhead and a longer ⚡ Quick setup part in chapter 1.</li>
 </ul></section><hr><section id="sr" lang="sr"><h1>Instant Time Preview &amp; Reporting — uputstvo (v1.0)</h1>
 <p>Vreme, provera i izveštaji za naplatu podrške u Jiri. Ništa nije zakucano: admin poveže svoja polja i pravila, a aplikacija radi sa njima.</p>
 <blockquote>
@@ -226,8 +273,12 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <ul>
 <li><strong>Instant, bez Admina:</strong> čim otvorite Apps → Instant Time Preview &amp; Reporting, aplikacija sama prepozna polja po nazivu i odmah prikaže brzu tabelu. Plavi okvir kaže šta je prepoznato; admin klikne „Zadrži ova podešavanja" da ih trajno sačuva.</li>
 <li><strong>⚙ Uredi nazive i cene</strong> (iznad tabele, admin): nazivi nivoa, polje cene ili fiksna cena po satu, ➕ dodavanje bilo kog brojčanog polja kao reda vremena, valuta, PDV i da li cene već sadrže PDV.</li>
+<li><strong>⚡ Brzo podešavanje (prepoznaj polja):</strong> aplikacija sama pronađe vaša polja po nazivu, pa ne morate ništa da birate ručno.</li>
+<li><strong>Gde je dugme:</strong> na glavnoj strani (dok ništa nije podešeno), u Admin podešavanjima i u Admin → 📦 Klijenti: budžet i cene (u plavom okviru „Kako uneti cene i budžet“, pored „➕ Novo Jira polje“).</li>
+<li><strong>Šta prepoznaje:</strong> L1, L2, L3… = vreme po nivou podrške; V1, V2, V3… = cena sata po nivou; Period / Fakturni period = fakturni period; Naplaćuje se = izbor naplate (opcije koje počinju sa „Da“ se naplaćuju, sa „Ne“ ne); Time entry date = datum za mesec (ako ga nema, uzima se datum rezolucije); Organizations = klijent.</li>
+<li><strong>Šta se desi:</strong> prikaže šta je našla, jednim klikom sačuvate i otvarate tabele. Sve se posle može doterati ručno, a „Sva polja“ prikazuje i polja koja nisu prepoznata.</li>
 <li>
-<p><strong>⚡ Brzo podešavanje (prepoznaj polja):</strong> na glavnoj strani (dok ništa nije podešeno) i u Admin podešavanjima. Aplikacija nađe polja po nazivu: L1, L2… (vreme), V1, V2… (cena sata), Period / Fakturni period, Naplaćuje se (opcije koje počinju sa „Da" se naplaćuju), Time entry date (ako ga nema, mesec po datumu rezolucije) i Organizations. Pokaže šta je našla; jednim klikom sačuvate i otvarate tabele. Sve se posle može doterati ručno.
+<p><strong>Tri načina za cene (mogu i zajedno):</strong> ⚡ <em>Simple view</em> – cene upišete jednom u Admin → Klijenti: budžet i cene; 🔗 <em>Linked view</em> – povežete polje cene koje već imate u Jiri (npr. V1, V2), pa piše „✓ povezano: V1“; 🛠 <em>Pro view</em> – napravite novo brojčano polje za cenu svakog nivoa (predloženi naziv stoji pored nivoa), dodate ga na ekrane tiketa i kliknete Brzo podešavanje da ga aplikacija poveže. Redosled cene: polje cene na tiketu → cena klijenta → opšta cena nivoa.
 Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong> (ili dugme <strong>⚙ Admin podešavanja</strong> na glavnoj stranici).</p>
 </li>
 <li>
@@ -291,9 +342,35 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 </ul>
 <p><img alt="Ukloni kolonu (×) i Dodaj kolonu" src="docs/img/report-columns-sr.png" /></p>
 <ul>
-<li><strong>⬇ Preuzmi:</strong> Excel (.xlsx), CSV (; sa decimalnim zarezom ili , sa tačkom) ili štampa / PDF.</li>
+<li><strong>⬇ Preuzmi:</strong> prozor za preuzimanje otvara se na samoj stranici, ispod dugmeta (✕ Zatvori ga sklanja): Excel (.xlsx), Word (.docx), CSV (; sa decimalnim zarezom ili , sa tačkom) ili štampa / PDF. Za izveštaj klijentu vidi poglavlje 6a.</li>
 <li><strong>🗄 Sačuvaj ovaj izveštaj (arhiva):</strong> zamrznuto stanje, npr. ono što je poslato uz fakturu; kasnije izmene u Jiri ga ne menjaju.</li>
 </ul>
+<h2>6a. 📑 Izveštaj za klijenta, Word i memorandum (korak po korak)</h2>
+<p>Gotov izveštaj <strong>„Izveštaj za klijenta (mesečni)“</strong> (Mesečni izveštaj → gotovi izveštaji) pravi ono što se šalje klijentu uz fakturu: pregled po nivoima podrške, listu tiketa (jedan red po nivou), fakturu po nivoima sa PDV-om, vrstu održavanja i potrošnju ugovora. Prikazuje se samo ono što postoji, bez praznih redova i nula.</p>
+<p><strong>1. Podešavanje (jednom, Admin → 📑 Izveštaj za klijenta)</strong>
+- <strong>Polje nivoa podrške</strong> i koja opcija znači koji nivo (npr. Operativna → Nivo 1, Tehnička → Nivo 2, Menadžment i administracija → Nivo 3).
+- <strong>Split</strong> polje i vrednosti koje znače „da“ (tiket sa vremenom na dva nivoa), <strong>vrsta održavanja</strong>, do 3 <strong>polja opisa</strong> po nivou i tekst napomene kad tiket ima dva nivoa.
+- <strong>Vaša firma</strong> (naziv i adresa, za Word bez memoranduma) i <strong>ugovor po nivoima</strong> (početni mesec i ugovoreni sati).</p>
+<p><strong>2. Pravila pre izveštaja (gotova i sopstvena)</strong>
+- <strong>Gotova pravila:</strong> Split ima vreme na oba nivoa; tiket koji nije Split ima vreme samo na svom nivou; fakturni period = mesec izveštaja; labele popunjene; summary popunjen; opis po nivou. Za svako izaberete <strong>Isključeno</strong>, <strong>⚠ Upozorenje</strong> ili <strong>⛔ Greška</strong>. Novi korisnici počinju sa svim pravilima isključenim; „Uključi sva“ ih uključi kao upozorenja.
+- <strong>🧩 Sopstvena pravila:</strong> „Ako [polje] [je / nije / je popunjeno / je prazno] onda [polje] mora biti [popunjeno / prazno / jednako / različito / veće od 0]“, sa nazivom koji se vidi u listi problema. Primeri: <em>Ako „Naplaćuje se“ je „Da – vanredno“ onda „L2“ mora biti veće od 0</em>; <em>uvek „Vrsta održavanja“ mora biti popunjeno</em>.
+- <strong>⚠ Upozorenje</strong> samo prikaže tiket u Problemi → 📋 Pravila za izveštaj. <strong>⛔ Greška</strong> tiket i izostavi iz izveštaja za klijenta dok se ne ispravi u Jiri. Oba se vide i na listu „Provera pravila“ u Excel-u (taj list ne ide u Word).</p>
+<p><strong>3. 🖼 Memorandum (jednom, Admin → 📑 Izveštaj za klijenta → Memorandum)</strong>
+- Učitajte <strong>zaglavlje</strong> (vrh strane) i, ako želite, <strong>podnožje</strong> (dno strane) kao sliku: PNG ili JPG do 160 KB. Najbolje je široka slika, npr. 2000 × 250 px za zaglavlje i 2000 × 110 px za podnožje.
+- U Word-u su na svakoj strani, a na štampi / PDF-u na početku i na kraju. Kad postoji memorandum, naziv i adresa firme se u Word-u ne ponavljaju.
+- Primer zaglavlja i podnožja (izmišljena firma):</p>
+<p><img alt="Primer zaglavlja" src="docs/img/memo-header-primer-sr.png" /></p>
+<p><img alt="Primer podnožja" src="docs/img/memo-footer-primer-sr.png" /></p>
+<p><strong>4. 📝 Podaci za dokument (svaki mesec, u prozoru za preuzimanje)</strong>
+- Posle <strong>⬇ Preuzmi</strong> otvara se prozor za preuzimanje na samoj stranici. U delu „📝 Podaci za dokument (specifikacija uz fakturu)“ upišite <strong>broj fakture</strong>, <strong>datum</strong>, dodatna polja koja admin doda (npr. Broj ugovora, Narudžbenica), <strong>tekst na početku</strong> i <strong>tekst na kraju</strong> (napomena, potpis).
+- U tekstu možete da koristite zamene: {month} (period), {client}, {hours} (ukupno sati), {amount} (iznos sa PDV-om), {net} (osnovica), {invoice} (broj fakture) i {date}.
+- <strong>Šablon po klijentu:</strong> upišite naziv (npr. naziv klijenta) i kliknite 💾 Sačuvaj šablon. Kad izveštaj ima jednog klijenta, njegov šablon se sam učita, a broj fakture se predloži kao sledeći (2026-041 → 2026-042). Posle preuzimanja šablon sam zapamti poslednji broj, pa sledećeg meseca menjate samo ono što je drugačije.
+- Primer teksta na početku: <em>Poštovani, u prilogu dostavljamo specifikaciju usluga podrške za period {month}: ukupno {hours} sati, iznos {amount}.</em>
+- Primer teksta na kraju: <em>Za sva pitanja u vezi sa specifikacijom stojimo vam na raspolaganju. S poštovanjem, [ime i funkcija]</em>
+- Dokument je „Specifikacija uz fakturu br. …“, a ne poreska faktura. Podaci idu u Word, na štampu i u Excel (prvi list „Dokument“).</p>
+<p><strong>5. Preuzimanje:</strong> ⬇ Word (.docx), ⬇ Excel (.xlsx), CSV ili štampa / PDF. Word se dalje može menjati; poglavlje „Napomene i komentari“ je ostavljeno prazno za vaš tekst, a lista tiketa ide na kraj kao prilog.</p>
+<p>Ovako izgleda prva strana Word dokumenta sa memorandumom, podacima za dokument i tekstom na početku i na kraju (izmišljeni podaci):</p>
+<p><img alt="Primer Word dokumenta sa memorandumom" src="docs/img/memo-primer-sr.png" /></p>
 <h2>7. Na tiketu i pre zatvaranja</h2>
 <ul>
 <li>Panel <strong>⏱ Instant Time</strong> na tiketu: vreme po nivoima, worklog, rezultat provere, kategorija, iznos i preostali sati klijenta.</li>
@@ -477,4 +554,21 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <h2>v1.47</h2>
 <ul>
 <li><strong>Kolone:</strong> iznad liste kolona piše „↑ ↓ menjaju redosled · ✕ uklanja kolonu“, ✕ ima opis „Ukloni kolonu“, a red za dodavanje počinje sa „➕ Dodaj kolonu:“ (slika u poglavlju 6).</li>
+</ul>
+<h2>v1.48</h2>
+<ul>
+<li><strong>Ispravka preuzimanja:</strong> dugme Preuzmi više ne javlja „Unable to open modal“. Prozor za preuzimanje (Excel, Word, CSV, štampa / PDF) otvara se na samoj stranici, ispod dugmeta, i zatvara se sa ✕ Zatvori.</li>
+</ul>
+<h2>v1.49</h2>
+<ul>
+<li><strong>🖼 Memorandum (Admin → Izveštaj za klijenta):</strong> učitaj memorandum jednom, kao sliku: zaglavlje (vrh strane) i, ako želiš, podnožje (dno strane). PNG ili JPG do 160 KB, najbolje široka slika (npr. 2000 × 250 px). U Word-u je na svakoj strani, a na štampi / PDF-u na početku i na kraju. Kad postoji memorandum, naziv i adresa firme se u Word-u ne ponavljaju.</li>
+<li><strong>📝 Podaci za dokument (prozor za preuzimanje):</strong> broj fakture, datum, dodatna polja koja admin doda (npr. Broj ugovora, Narudžbenica), tekst na početku i tekst na kraju (napomena, potpis). U tekstu možeš da koristiš {month} (period), {client}, {hours}, {amount} (iznos sa PDV-om), {net}, {invoice} i {date}. Dokument je „Specifikacija uz fakturu br. …“, nije poreska faktura. Ide u Word, u Excel (prvi list „Dokument“) i na štampu.</li>
+<li><strong>Šablon teksta po klijentu:</strong> upiši naziv (npr. naziv klijenta) i 💾 Sačuvaj šablon. Kad izveštaj ima jednog klijenta, njegov šablon se sam učita, a broj fakture se predloži kao sledeći (2026-041 → 2026-042). Posle preuzimanja šablon sam zapamti poslednji broj.</li>
+<li><strong>🧩 Sopstvena pravila (Admin → Izveštaj za klijenta):</strong> „Ako [polje] [je / nije / je popunjeno / je prazno] onda [polje] mora biti [popunjeno / prazno / jednako / različito / veće od 0]“, sa nazivom koji se vidi u listi problema. Primer: Ako „Naplaćuje se“ je „Da – vanredno“ onda „L2“ mora biti veće od 0.</li>
+<li><strong>Težina pravila:</strong> svako pravilo, i gotova, je Isključeno, ⚠ Upozorenje (tiket se samo prikaže u Problemi → Pravila za izveštaj) ili ⛔ Greška (tiket ne ulazi u izveštaj za klijenta dok se ne ispravi). Novi korisnici počinju sa svim pravilima isključenim; dugme „Uključi sva“ ih uključi kao upozorenja.</li>
+</ul>
+<h2>v1.50</h2>
+<ul>
+<li><strong>Uređena preuzimanja:</strong> ime lista u Excel-u je naziv izveštaja (period je u naslovu lista, ne odseca se); CSV sa jednom tabelom počinje odmah zaglavljem kolona, bez naslova i praznog reda; datum dokumenta je u obliku 14.12.2026.; deo „Dokument“ (Word, Excel, štampa) pojavljuje se samo kad upišeš broj fakture, dodatno polje ili tekst.</li>
+<li><strong>Word:</strong> u koloni sa decimalama svi brojevi imaju 2 decimale (3,00 umesto 3). <strong>Uputstvo:</strong> novo poglavlje 6a sa primerom memoranduma i prošireno ⚡ Brzo podešavanje u poglavlju 1.</li>
 </ul></section><footer><a href="index.html">Home</a> · <a href="time-uputstvo.html">Documentation</a> · <a href="time-privacy.html">Privacy policy</a> · <a href="time-terms.html">Terms of service</a> · <a href="sla.html">Support &amp; SLA</a> · <a href="https://cosacar70.atlassian.net/servicedesk/customer/portal/2">Support</a> · <a href="mailto:support@babazagaapps.com">support@babazagaapps.com</a><br><small>Baba Zaga Apps is an independent partner in the Atlassian Marketplace. Jira and Jira Service Management are trademarks of Atlassian; this app is not made or endorsed by Atlassian.</small></footer></body></html>
