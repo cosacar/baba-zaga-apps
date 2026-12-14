@@ -68,7 +68,13 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 - <strong>🧩 Your own rules:</strong> "If [field] [is / is not / is filled / is empty] then [field] must be [filled / empty / equal / different / greater than 0]", with a name shown in the list of problems. Examples: <em>If "Billable" is "Yes – extra" then "L2" must be greater than 0</em>; <em>always "Service type" must be filled</em>.
 - <strong>⚠ Warning</strong> only lists the ticket in Problems → 📋 Report rules. <strong>⛔ Error</strong> also leaves the ticket out of the client report until it is fixed in Jira. Both are also on the "Rule check" sheet in Excel (that sheet does not go into Word).</p>
 <p><strong>3. 🖼 Letterhead (once, Admin → 📑 Client report → Letterhead)</strong>
-- Upload a <strong>header</strong> (top of the page) and, if you like, a <strong>footer</strong> (bottom of the page) as an image: PNG or JPG up to 160 KB. A wide image works best, e.g. 2000 × 250 px for the header and 2000 × 110 px for the footer.
+- Upload a <strong>header</strong> (top of the page) and, if you like, a <strong>footer</strong> (bottom of the page) as an image.
+- <strong>Technical requirements:</strong>
+  - format: PNG (a transparent background is fine) or JPG;
+  - file size: up to 160 KB per image (if bigger, save it as JPG or narrower);
+  - dimensions: header 2000 × 250 px (width:height about 8:1), footer 2000 × 110 px;
+  - in Word the image spans the full text width (26 cm on landscape A4, about 190 dpi at 2000 px) and is at most 3.5 cm tall; a taller image is scaled down, a smaller one is not enlarged;
+  - margins: if you want them, leave white space left and right in the image itself.
 - In Word they are on every page; on the print / PDF at the start and the end. With a letterhead, the company name and address are not repeated in Word.
 - Example header and footer (invented company):</p>
 <p><img alt="Example header" src="time-img/memo-header-primer-en.png" /></p>
@@ -76,6 +82,7 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <p><strong>4. 📝 Document details (every month, in the download window)</strong>
 - After <strong>⬇ Download</strong> the download window opens right on the page. In "📝 Document details (specification attached to the invoice)" fill in the <strong>invoice number</strong>, the <strong>date</strong>, extra fields the admin adds (e.g. Contract no., Purchase order), the <strong>text at the top</strong> and the <strong>text at the bottom</strong> (note, signature).
 - In the text you can use: {month} (period), {client}, {hours} (total hours), {amount} (incl. VAT), {net}, {invoice} (invoice number) and {date}.
+- <strong>Alignment:</strong> next to "Text at the top" and "Text at the bottom" choose ⬅ Left, ↔ Centre, ➡ Right or ☰ Justified (aligned on both sides, as in Word); next to "Letterhead image" left, centre or right (matters when the image is narrower than the page). You see it in the preview at once; it goes into Word and the print and is remembered with the client's template.
 - <strong>Template per client:</strong> type a name (e.g. the client's name) and click 💾 Save template. When the report has one client, its template loads by itself and the next invoice number is suggested (2026-041 → 2026-042). After a download the template remembers the last number, so next month you only change what is different.
 - Example text at the top: <em>Dear Sir or Madam, please find attached the specification of support services for {month}: {hours} hours in total, {amount}.</em>
 - Example text at the bottom: <em>If you have any questions about this specification, we are happy to help. Kind regards, [name and role]</em>
@@ -272,6 +279,7 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <ul>
 <li><strong>ℹ explanations:</strong> next to the name of every tab and section (main page and Admin) there is an ℹ. Click it for what it is for, each element and what it does, and which guide chapter to read. Each tab starts with "ℹ What is on this tab and how to use it".</li>
 <li><strong>⚡ Quick setup:</strong> also detects a price field without a level number ("Price", "Rate", "Cena", "Satnica") and says when a price has no level (e.g. V3 without L3). Details in chapter 1.</li>
+<li><strong>Download window:</strong> "📝 Document details" is always open and framed in blue, right below the buttons; the date is typed as 14.12.2026.</li>
 </ul></section><hr><section id="sr" lang="sr"><h1>Instant Time Preview &amp; Reporting — uputstvo (v1.0)</h1>
 <p>Vreme, provera i izveštaji za naplatu podrške u Jiri. Ništa nije zakucano: admin poveže svoja polja i pravila, a aplikacija radi sa njima.</p>
 <blockquote>
@@ -367,7 +375,13 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 - <strong>🧩 Sopstvena pravila:</strong> „Ako [polje] [je / nije / je popunjeno / je prazno] onda [polje] mora biti [popunjeno / prazno / jednako / različito / veće od 0]“, sa nazivom koji se vidi u listi problema. Primeri: <em>Ako „Naplaćuje se“ je „Da – vanredno“ onda „L2“ mora biti veće od 0</em>; <em>uvek „Vrsta održavanja“ mora biti popunjeno</em>.
 - <strong>⚠ Upozorenje</strong> samo prikaže tiket u Problemi → 📋 Pravila za izveštaj. <strong>⛔ Greška</strong> tiket i izostavi iz izveštaja za klijenta dok se ne ispravi u Jiri. Oba se vide i na listu „Provera pravila“ u Excel-u (taj list ne ide u Word).</p>
 <p><strong>3. 🖼 Memorandum (jednom, Admin → 📑 Izveštaj za klijenta → Memorandum)</strong>
-- Učitajte <strong>zaglavlje</strong> (vrh strane) i, ako želite, <strong>podnožje</strong> (dno strane) kao sliku: PNG ili JPG do 160 KB. Najbolje je široka slika, npr. 2000 × 250 px za zaglavlje i 2000 × 110 px za podnožje.
+- Učitajte <strong>zaglavlje</strong> (vrh strane) i, ako želite, <strong>podnožje</strong> (dno strane) kao sliku.
+- <strong>Tehnički zahtevi:</strong>
+  - format: PNG (može i sa providnom pozadinom) ili JPG;
+  - veličina fajla: najviše 160 KB po slici (ako je veća, sačuvajte je kao JPG ili uže);
+  - dimenzije: zaglavlje 2000 × 250 px (širina:visina oko 8:1), podnožje 2000 × 110 px;
+  - u Word-u slika zauzme celu širinu teksta (26 cm na A4 položeno, oko 190 dpi pri 2000 px) i visoka je najviše 3,5 cm; viša slika se smanji, manja se ne uvećava;
+  - margine: ako ih želite, ostavite belinu levo i desno u samoj slici.
 - U Word-u su na svakoj strani, a na štampi / PDF-u na početku i na kraju. Kad postoji memorandum, naziv i adresa firme se u Word-u ne ponavljaju.
 - Primer zaglavlja i podnožja (izmišljena firma):</p>
 <p><img alt="Primer zaglavlja" src="docs/img/memo-header-primer-sr.png" /></p>
@@ -375,6 +389,7 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <p><strong>4. 📝 Podaci za dokument (svaki mesec, u prozoru za preuzimanje)</strong>
 - Posle <strong>⬇ Preuzmi</strong> otvara se prozor za preuzimanje na samoj stranici. U delu „📝 Podaci za dokument (specifikacija uz fakturu)“ upišite <strong>broj fakture</strong>, <strong>datum</strong>, dodatna polja koja admin doda (npr. Broj ugovora, Narudžbenica), <strong>tekst na početku</strong> i <strong>tekst na kraju</strong> (napomena, potpis).
 - U tekstu možete da koristite zamene: {month} (period), {client}, {hours} (ukupno sati), {amount} (iznos sa PDV-om), {net} (osnovica), {invoice} (broj fakture) i {date}.
+- <strong>Poravnanje:</strong> pored „Tekst na vrhu“ i „Tekst na dnu“ birate ⬅ Levo, ↔ Sredina, ➡ Desno ili ☰ Obostrano (poravnato sa obe strane, kao u Word-u); pored „Slika memoranduma“ levo, sredina ili desno (važi kad je slika uža od strane). Izbor se vidi odmah u pregledu, ide u Word i štampu i pamti se sa šablonom klijenta.
 - <strong>Šablon po klijentu:</strong> upišite naziv (npr. naziv klijenta) i kliknite 💾 Sačuvaj šablon. Kad izveštaj ima jednog klijenta, njegov šablon se sam učita, a broj fakture se predloži kao sledeći (2026-041 → 2026-042). Posle preuzimanja šablon sam zapamti poslednji broj, pa sledećeg meseca menjate samo ono što je drugačije.
 - Primer teksta na početku: <em>Poštovani, u prilogu dostavljamo specifikaciju usluga podrške za period {month}: ukupno {hours} sati, iznos {amount}.</em>
 - Primer teksta na kraju: <em>Za sva pitanja u vezi sa specifikacijom stojimo vam na raspolaganju. S poštovanjem, [ime i funkcija]</em>
@@ -587,4 +602,5 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <ul>
 <li><strong>ℹ objašnjenja:</strong> pored naziva svake kartice i sekcije (glavna strana i Admin) je ℹ. Klik otvara prozor: čemu služi, svaki element i šta radi, i koje poglavlje uputstva da pročitate. Na vrhu svake kartice piše „ℹ Šta je na ovoj kartici i kako se koristi“.</li>
 <li><strong>⚡ Brzo podešavanje:</strong> prepoznaje i polje cene bez broja nivoa („Cena“, „Satnica“, „Price“, „Rate“) i javlja kad cena nema svoj nivo (npr. V3 bez L3). Detalji u poglavlju 1.</li>
+<li><strong>Prozor za preuzimanje:</strong> „📝 Podaci za dokument“ su uvek otvoreni i uokvireni plavo, odmah ispod dugmadi; datum se upisuje kao 14.12.2026.</li>
 </ul></section><footer><a href="index.html">Home</a> · <a href="time-uputstvo.html">Documentation</a> · <a href="time-privacy.html">Privacy policy</a> · <a href="time-terms.html">Terms of service</a> · <a href="sla.html">Support &amp; SLA</a> · <a href="https://cosacar70.atlassian.net/servicedesk/customer/portal/2">Support</a> · <a href="mailto:support@babazagaapps.com">support@babazagaapps.com</a><br><small>Baba Zaga Apps is an independent partner in the Atlassian Marketplace. Jira and Jira Service Management are trademarks of Atlassian; this app is not made or endorsed by Atlassian.</small></footer></body></html>
