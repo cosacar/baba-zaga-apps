@@ -82,6 +82,7 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <p><strong>4. 📝 Document details (every month, in the download window)</strong>
 - After <strong>⬇ Download</strong> the download window opens right on the page. In "📝 Document details (specification attached to the invoice)" fill in the <strong>invoice number</strong>, the <strong>date</strong>, extra fields the admin adds (e.g. Contract no., Purchase order), the <strong>text at the top</strong> and the <strong>text at the bottom</strong> (note, signature).
 - In the text you can use: {month} (period), {client}, {hours} (total hours), {amount} (incl. VAT), {net}, {invoice} (invoice number) and {date}.
+- <strong>Blue "📝 Invoice no. and text" button:</strong> next to ⬇ Download (Monthly report) it opens the window with these details ready; inside the window the same button next to the title shows or hides them (remembered).
 - <strong>Alignment:</strong> next to "Text at the top" and "Text at the bottom" choose ⬅ Left, ↔ Centre, ➡ Right or ☰ Justified (aligned on both sides, as in Word); next to "Letterhead image" left, centre or right (matters when the image is narrower than the page). You see it in the preview at once; it goes into Word and the print and is remembered with the client's template.
 - <strong>Template per client:</strong> type a name (e.g. the client's name) and click 💾 Save template. When the report has one client, its template loads by itself and the next invoice number is suggested (2026-041 → 2026-042). After a download the template remembers the last number, so next month you only change what is different.
 - Example text at the top: <em>Dear Sir or Madam, please find attached the specification of support services for {month}: {hours} hours in total, {amount}.</em>
@@ -275,6 +276,11 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <li><strong>Tidier downloads:</strong> the Excel sheet name is the report name (the period is in the sheet title, nothing is cut off); a one-table CSV starts directly with the column header, with no title or blank line; the document date is written as 14.12.2026.; the "Document" part (Word, Excel, print) appears only when you fill in an invoice number, an extra field or a text.</li>
 <li><strong>Word:</strong> in a column with decimals all numbers have 2 decimals (3.00 instead of 3). <strong>Guide:</strong> new chapter 6a with an example letterhead and a longer ⚡ Quick setup part in chapter 1.</li>
 </ul>
+<h2>v1.52</h2>
+<ul>
+<li><strong>Download window:</strong> the blue "📝 Invoice no. and text" button next to the title shows or hides the document details (remembered); the form is compact (template, invoice number, date, extra fields and letterhead in one row; top and bottom text one line high, growing as you type).</li>
+<li><strong>Monthly report:</strong> the blue "📝 Invoice no. and text" button next to ⬇ Download opens the window with the document details ready.</li>
+</ul>
 <h2>v1.51</h2>
 <ul>
 <li><strong>ℹ explanations:</strong> next to the name of every tab and section (main page and Admin) there is an ℹ. Click it for what it is for, each element and what it does, and which guide chapter to read. Each tab starts with "ℹ What is on this tab and how to use it".</li>
@@ -389,6 +395,7 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <p><strong>4. 📝 Podaci za dokument (svaki mesec, u prozoru za preuzimanje)</strong>
 - Posle <strong>⬇ Preuzmi</strong> otvara se prozor za preuzimanje na samoj stranici. U delu „📝 Podaci za dokument (specifikacija uz fakturu)“ upišite <strong>broj fakture</strong>, <strong>datum</strong>, dodatna polja koja admin doda (npr. Broj ugovora, Narudžbenica), <strong>tekst na početku</strong> i <strong>tekst na kraju</strong> (napomena, potpis).
 - U tekstu možete da koristite zamene: {month} (period), {client}, {hours} (ukupno sati), {amount} (iznos sa PDV-om), {net} (osnovica), {invoice} (broj fakture) i {date}.
+- <strong>Plavo dugme „📝 Broj fakture i tekst“:</strong> pored dugmeta ⬇ Preuzmi (Mesečni izveštaj) odmah otvara prozor sa ovim podacima; u samom prozoru isto dugme pored naslova prikazuje ili sakriva podatke (izbor se pamti).
 - <strong>Poravnanje:</strong> pored „Tekst na vrhu“ i „Tekst na dnu“ birate ⬅ Levo, ↔ Sredina, ➡ Desno ili ☰ Obostrano (poravnato sa obe strane, kao u Word-u); pored „Slika memoranduma“ levo, sredina ili desno (važi kad je slika uža od strane). Izbor se vidi odmah u pregledu, ide u Word i štampu i pamti se sa šablonom klijenta.
 - <strong>Šablon po klijentu:</strong> upišite naziv (npr. naziv klijenta) i kliknite 💾 Sačuvaj šablon. Kad izveštaj ima jednog klijenta, njegov šablon se sam učita, a broj fakture se predloži kao sledeći (2026-041 → 2026-042). Posle preuzimanja šablon sam zapamti poslednji broj, pa sledećeg meseca menjate samo ono što je drugačije.
 - Primer teksta na početku: <em>Poštovani, u prilogu dostavljamo specifikaciju usluga podrške za period {month}: ukupno {hours} sati, iznos {amount}.</em>
@@ -597,6 +604,11 @@ Jira settings → Apps → <strong>Instant Time Preview &amp; Reporting</strong>
 <ul>
 <li><strong>Uređena preuzimanja:</strong> ime lista u Excel-u je naziv izveštaja (period je u naslovu lista, ne odseca se); CSV sa jednom tabelom počinje odmah zaglavljem kolona, bez naslova i praznog reda; datum dokumenta je u obliku 14.12.2026.; deo „Dokument“ (Word, Excel, štampa) pojavljuje se samo kad upišeš broj fakture, dodatno polje ili tekst.</li>
 <li><strong>Word:</strong> u koloni sa decimalama svi brojevi imaju 2 decimale (3,00 umesto 3). <strong>Uputstvo:</strong> novo poglavlje 6a sa primerom memoranduma i prošireno ⚡ Brzo podešavanje u poglavlju 1.</li>
+</ul>
+<h2>v1.52</h2>
+<ul>
+<li><strong>Prozor za preuzimanje:</strong> plavo dugme „📝 Broj fakture i tekst“ pored naslova prikazuje ili sakriva podatke za dokument (izbor se pamti); obrazac je zbijen (šablon, broj fakture, datum, dodatna polja i memorandum u jednom redu; tekst gore i dole visine jednog reda, raste dok kucate).</li>
+<li><strong>Mesečni izveštaj:</strong> plavo dugme „📝 Broj fakture i tekst“ pored ⬇ Preuzmi otvara prozor sa spremnim podacima za dokument.</li>
 </ul>
 <h2>v1.51</h2>
 <ul>
